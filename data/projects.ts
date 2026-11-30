@@ -2544,8 +2544,9 @@ const _projectsRaw: Project[] = [
     year: "2025",
     yearLabel: "’25",
     scope: "Live music · Los Angeles",
-    heroImage: "/photos/renegade.png",
-    heroImageAlt: "Club Renegade, red-lit warehouse DJ set",
+    heroImage: "/photos/renegade/cover-fred-again.jpg",
+    heroImageAlt: "Fred again.. leaning out of the truck beneath the Club Renegade neon sign",
+    heroImagePosition: "center 30%",
     outcome:
       "Event production for Renegade, from a battery-powered skate park show to a night of fights and live music.",
     caseStudy: {
@@ -2579,9 +2580,10 @@ const _projectsRaw: Project[] = [
         secondary: { label: "Visit renegade.website", href: "https://www.renegade.website/" },
       },
       heroAspectRatio: "3 / 2",
-      heroImage: "/photos/renegade/hero.png",
+      heroImage: "/photos/renegade/cover-fred-again.jpg",
       heroImageAlt:
-        "Renegade, a red-lit warehouse dancefloor in New York City",
+        "Fred again.. leaning out of the truck beneath the Club Renegade neon sign",
+      heroImagePosition: "center 30%",
       sections: [
         {
           kind: "block",
@@ -2593,16 +2595,58 @@ const _projectsRaw: Project[] = [
                 "Renegade is a music and nightlife series that started in New York. PHNTM has produced events with Renegade in Los Angeles, handling the practical work of putting a show into spaces built for something else.",
               ],
             },
+          ],
+        },
+        {
+          kind: "bleed",
+          src: "/photos/renegade/venice-aerial.jpg",
+          alt: "Aerial view of the crowd gathered around the bowls at Venice Beach Skate Park at sunset",
+        },
+        {
+          kind: "block",
+          label: "",
+          prose: [
             {
               runs: [
                 "At Venice Beach Skate Park, Chase & Status played to a crowd gathered around the bowls. We arranged the sound around the park and worked with SOLARPUNKS and Pure Filth Sound on a battery-powered system that ran without diesel generators.",
               ],
             },
+          ],
+        },
+        {
+          kind: "duo",
+          variant: "v",
+          left: {
+            src: "/photos/renegade/neon-sign.jpg",
+            alt: "The Club Renegade neon sign hanging from truss against palm trees at dusk",
+          },
+          right: {
+            src: "/photos/renegade/sunglasses.jpg",
+            alt: "The Club Renegade sign reflected in a guest's sunglasses",
+          },
+        },
+        {
+          kind: "block",
+          label: "",
+          prose: [
             {
               runs: [
                 "For FNT x Renegade at The Bike Shed, we managed production and event operations and worked with Harley-Davidson as presenting partner. A boxing ring sat inside the motorcycle venue for a night of fights, DJs and live performances by Kal Banx and YG. We coordinated the show schedule, technical setup and brand partnerships, including a motorcycle reveal during the event.",
               ],
             },
+          ],
+        },
+        {
+          kind: "bleed",
+          src: "/photos/renegade/lasers.jpg",
+          alt: "Red lasers fanning out over a costumed crowd beneath a chandelier",
+        },
+        {
+          kind: "trio",
+          items: [
+            { src: "/photos/renegade/park-stage.jpg", alt: "A Club Renegade DJ set in a park amphitheater, hands raised in the crowd" },
+            { src: "/photos/renegade/bridge-crowd.jpg", alt: "A packed daytime Club Renegade crowd beneath a bridge" },
+            { src: "/photos/renegade/warehouse.jpg", alt: "A warehouse crowd facing the Club Renegade truck stage" },
           ],
         },
         {
