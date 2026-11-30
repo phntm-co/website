@@ -913,19 +913,17 @@ const _projectsRaw: Project[] = [
     year: "2019",
     yearLabel: "’19",
     scope: "Shanghai Fashion Week",
-    heroImage: "/photos/reebok-other-side.jpg",
-    heroImageAlt:
-      "Reebok runway show with mirrored stage and beams of light",
+    heroImage: "/photos/reebok-other-side/cover-runway.jpg",
+    heroImageAlt: "A model in white walks the mirrored Reebok runway through fanned beams of light",
     outcome:
       "A runway and performance set for Reebok at Shanghai Fashion Week, built around light and reflection.",
     caseStudy: {
       title: "Reebok: The Other Side",
       lede: "A runway show for Reebok at Shanghai Fashion Week, with mirrored sets, changing light and live performances.",
       eyebrowRight: "Shanghai Fashion Week · Shanghai",
-      heroAspectRatio: "1242 / 821",
-      heroImage: "/photos/reebok-other-side/hero.jpg",
-      heroImageAlt:
-        "A lone model walks a mirrored runway between monoliths under radial beams of light",
+      heroAspectRatio: "3 / 2",
+      heroImage: "/photos/reebok-other-side/cover-runway.jpg",
+      heroImageAlt: "A model in white walks the mirrored Reebok runway through fanned beams of light",
       meta: [
         {
           key: "Client",
@@ -2513,9 +2511,9 @@ const _projectsRaw: Project[] = [
           ],
         },
         {
-          kind: "bleed",
-          src: "/photos/mode-festival/laser-ring.jpg",
-          alt: "A ring of rainbow laser light cutting through haze in a MODE installation",
+          kind: "vrow",
+          film: { videoId: "1232543729", hash: "d445d672f1", title: "MODE 2026 \u00b7 Recap 1" },
+          photo: { src: "/photos/mode-festival/spheres.jpg", alt: "Visitors walking through an arch of pink mirrored spheres on Nicollet Mall" },
         },
         {
           kind: "block",
@@ -2526,12 +2524,37 @@ const _projectsRaw: Project[] = [
                 "The streets became places to take photographs. Visitors walked through a mirror maze, looked through a pavilion of lenses, and shared images on a digital Memory Wall. Nearby, three floors of City Center held light and sound installations and photography exhibitions. Classes, workshops, and photo walks ran alongside the art, with music and After Dark events extending the program into the evening.",
               ],
             },
+          ],
+        },
+        {
+          kind: "duo",
+          variant: "h",
+          left: { src: "/photos/mode-festival/gallery.jpg", alt: "A visitor pointing at the MODE Photographers Gallery screens" },
+          right: { src: "/photos/mode-festival/laser-ring.jpg", alt: "A ring of rainbow laser light cutting through haze in a MODE installation" },
+        },
+        {
+          kind: "block",
+          label: "",
+          prose: [
             {
               runs: [
                 "Our work connected the festival's design to the practical demands of running it across a city. We developed the identity with Physical Education, planned the sites and installations, and coordinated venues, permits, partners, and crews. Free outdoor areas let people explore without a pass, while ticketed sessions offered more time with photographers and their work. The festival recorded 12,257 visitors to its free areas over three days.",
               ],
             },
           ],
+        },
+        {
+          kind: "trio",
+          items: [
+            { src: "/photos/mode-festival/umbrella.jpg", alt: "A model with a clear umbrella among hanging gold and silver reflector discs" },
+            { src: "/photos/mode-festival/tubes.jpg", alt: "Diagonal light tubes receding through haze in a MODE light installation" },
+            { src: "/photos/mode-festival/speaker.jpg", alt: "A photographer speaking on stage in front of an iceberg image" },
+          ],
+        },
+        {
+          kind: "vrow",
+          film: { videoId: "1232543630", hash: "88abb46951", title: "MODE 2026 \u00b7 Recap 2" },
+          photo: { src: "/photos/mode-festival/mirrors.jpg", alt: "Photographers reflected in a convex mirror at the MODE mirror maze" },
         },
         {
           kind: "poster",
@@ -2807,8 +2830,8 @@ const _projectsRaw: Project[] = [
     year: "2026",
     yearLabel: "’26",
     scope: "Food festival",
-    heroImage: "/photos/tenderfest.png",
-    heroImageAlt: "TenderFest, festival entrance",
+    heroImage: "/photos/tenderfest/navy-pier-aerial.jpg",
+    heroImageAlt: "TenderFest tents and crowds on Navy Pier beside Lake Michigan",
     outcome: "Festival design and production for TenderFest's 2026 events in Los Angeles and Chicago.",
     caseStudy: {
       title: "TenderFest",
@@ -2840,8 +2863,8 @@ const _projectsRaw: Project[] = [
         primary: { label: "Follow @tenderfest", href: "https://www.instagram.com/tenderfest/" },
       },
       heroAspectRatio: "3 / 2",
-      heroImage: "/photos/tenderfest.png",
-      heroImageAlt: "TenderFest, festival entrance",
+      heroImage: "/photos/tenderfest/navy-pier-aerial.jpg",
+      heroImageAlt: "TenderFest tents and crowds on Navy Pier beside Lake Michigan",
       sections: [
         {
           kind: "block",
@@ -2853,17 +2876,53 @@ const _projectsRaw: Project[] = [
                 "TenderFest brings chefs, restaurants, and chicken tender fans together for a day of food and competition. In 2026, we produced its events at The Wallis in Beverly Hills and Navy Pier in Chicago, working with the TenderFest team on the brand, site design, programming, and operations.",
               ],
             },
+          ],
+        },
+        {
+          kind: "bleed",
+          src: "/photos/tenderfest/inflatable-chicken.jpg",
+          alt: "A giant inflatable TenderFest chicken above the entry line at Navy Pier, Chicago",
+        },
+        {
+          kind: "block",
+          label: "",
+          prose: [
             {
               runs: [
                 "At the center of each event was the conTENDER Cup, with chefs competing for the judges' pick and guests voting for a separate crowd favorite. Around it were restaurant stalls, sauce tastings, music, and partner experiences. In Chicago, guests could visit the Sauce Vault or take home a Heinz bottle dipped in wax.",
               ],
             },
+          ],
+        },
+        {
+          kind: "trio",
+          items: [
+            { src: "/photos/tenderfest/la-chickens.jpg", alt: "TenderFest chickens and roller-skating performers on the red carpet in Beverly Hills" },
+            { src: "/photos/tenderfest/la-stilt-walker.jpg", alt: "A stilt walker and chicken mascot beside a Heinz TenderFest sculpture at The Wallis" },
+            { src: "/photos/tenderfest/la-vip.jpg", alt: "Two VIP guests tasting tenders in front of the Chimmelier stall in Los Angeles" },
+          ],
+        },
+        {
+          kind: "duo",
+          variant: "h",
+          left: { src: "/photos/tenderfest/heinz-box.jpg", alt: "A TenderFest tasting box with four Heinz sauces" },
+          right: { src: "/photos/tenderfest/chicago-performers.jpg", alt: "Two TenderFest performers posing on a flower-lined wall in Chicago" },
+        },
+        {
+          kind: "block",
+          label: "",
+          prose: [
             {
               runs: [
                 "We managed the production behind each stop, from vendor coordination and site plans to hosts, judges, crews, and sponsor installations. The brand and event format stayed consistent while the restaurants and lineup changed with the city. Chef Jaz of Jitlada won the Los Angeles Cup; Manny's Deli took the title in Chicago, where we worked with Live Nation.",
               ],
             },
           ],
+        },
+        {
+          kind: "bleed",
+          src: "/photos/tenderfest/chicago-crowd.jpg",
+          alt: "Fans cheering at the barrier during the conTENDER Cup in Chicago",
         },
       ],
     },
