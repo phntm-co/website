@@ -22,12 +22,12 @@ export const metadata: Metadata = {
     absolute: "PHNTM — An Experience Company",
   },
   description:
-    "PHNTM designs, builds, and runs the biggest live moments in entertainment across Moments, Platforms, and Venues.",
+    "PHNTM creates live shows, brand experiences, festivals, and the spaces that host them, working with brands and artists from the first idea through delivery.",
   alternates: { canonical: "/" },
   openGraph: {
     title: "PHNTM — An Experience Company",
     description:
-      "PHNTM designs, builds, and runs the biggest live moments in entertainment.",
+      "PHNTM creates live shows, brand experiences, festivals, and the spaces that host them, working with brands and artists from the first idea through delivery.",
     url: "/",
     type: "website",
   },
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "PHNTM — An Experience Company",
     description:
-      "PHNTM designs, builds, and runs the biggest live moments in entertainment.",
+      "PHNTM creates live shows, brand experiences, festivals, and the spaces that host them, working with brands and artists from the first idea through delivery.",
   },
 };
 
@@ -56,6 +56,21 @@ export default function HomePage() {
               Est. 2018
             </div>
           </div>
+          <div className="home-hero__intro" data-reveal data-reveal-d="1">
+            <p className="lede home-hero__lede">
+              We create live shows, brand experiences, festivals, and the spaces
+              that host them. We work with brands and artists from the first idea
+              through design, production, and delivery.
+            </p>
+            <div className="home-hero__links">
+              <Link className="alink" href="/work">
+                Explore our work <span className="arw">→</span>
+              </Link>
+              <Link className="alink" href="/contact">
+                Tell us about your project <span className="arw">→</span>
+              </Link>
+            </div>
+          </div>
           <Reel videoId="1099088752" hash="d5befdf3a1" />
         </section>
 
@@ -65,8 +80,12 @@ export default function HomePage() {
         >
           <div className="seclabel" data-reveal>
             <span>What we do</span>
-            <span className="r">From Idea to Live</span>
+            <span className="r">From idea to opening day</span>
           </div>
+          <p className="lede home-intro" data-reveal>
+            Creative, design, technology, and production, working together from
+            the start.
+          </p>
           <WhatWeDo />
         </section>
 
@@ -75,7 +94,7 @@ export default function HomePage() {
           style={{ paddingBottom: "clamp(40px,6vw,80px)" }}
         >
           <div className="seclabel" data-reveal>
-            <span>Select works</span>
+            <span>Selected work</span>
             <span className="r">A few we love</span>
           </div>
           <div className="work-grid">
@@ -103,6 +122,9 @@ export default function HomePage() {
             <span>Where we do it</span>
             <span className="r">Three scales</span>
           </div>
+          <p className="lede home-intro" data-reveal>
+            The work takes different forms.
+          </p>
           <div className="scalelist">
             <div className="scalerow scalerow--link" data-reveal>
               <span className="n">01</span>
@@ -116,8 +138,8 @@ export default function HomePage() {
                 </Link>
               </span>
               <span className="ds">
-                One night that has to land: a launch, a show, a reveal. We design,
-                build, and run it end to end, with no second take.
+                Shows, launches, and campaigns built around a specific occasion
+                or idea.
               </span>
               <span className="ex">
                 <Link href="/moments/coca-cola-y3000-sphere">Coca-Cola Y3000</Link>
@@ -139,8 +161,8 @@ export default function HomePage() {
                 </Link>
               </span>
               <span className="ds">
-                A moment worth repeating, turned into a property you own and we
-                operate to last.
+                Festivals, tours, and event series designed to return and develop
+                over time.
               </span>
               <span className="ex">
                 <Link href="/platforms/mode-festival">MODE</Link>
@@ -162,8 +184,8 @@ export default function HomePage() {
                 </Link>
               </span>
               <span className="ds">
-                When the experience is the building, we run the technology behind
-                it, so every night delivers for years.
+                Spaces built for live experiences, with the technology and
+                systems to support them.
               </span>
               <span className="ex">
                 <Link href="/venues/riot-games-arena">Riot Games Arena</Link>

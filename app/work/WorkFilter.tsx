@@ -9,7 +9,7 @@ type Sort = "none" | "az" | "year";
 
 const SORTS: { id: Exclude<Sort, "none">; label: string }[] = [
   { id: "az", label: "A–Z" },
-  { id: "year", label: "Newest" },
+  { id: "year", label: "Newest first" },
 ];
 
 function sortProjects(items: Project[], mode: Sort): Project[] {
@@ -41,7 +41,7 @@ export function WorkFilter({ projects }: { projects: Project[] }) {
       <div className="filterbar">
         <div className="filterbar__chips">
           <Link className="chip" href="/work" aria-current="page">
-            All
+            All work
           </Link>
           <Link className="chip" href="/moments">
             Moments

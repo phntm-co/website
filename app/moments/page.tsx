@@ -4,12 +4,12 @@ import { ScaleIndexPage } from "@/components/ScaleIndexPage";
 export const metadata: Metadata = {
   title: "Moments",
   description:
-    "One-night launches, shows, and reveals designed, built, and run end to end by PHNTM.",
+    "Shows, launches, and campaigns built around a specific occasion or idea, from event design and production to filmed content.",
   alternates: { canonical: "/moments" },
   openGraph: {
     title: "Moments · PHNTM",
     description:
-      "One-night launches, shows, and reveals designed, built, and run end to end by PHNTM.",
+      "Shows, launches, and campaigns built around a specific occasion or idea, from event design and production to filmed content.",
     url: "/moments",
     type: "website",
   },

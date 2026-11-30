@@ -14,25 +14,25 @@ const ROWS: Row[] = [
     n: "01",
     nm: "Vision & Strategy",
     verb: "We create the idea",
-    ds: "The core idea, and the strategy that makes it worth doing.",
+    ds: "We develop the idea and a clear plan for the audience, the space, and the project.",
   },
   {
     n: "02",
     nm: "Experience Design",
     verb: "We design it together",
-    ds: "Show design, staging, and content that shapes how the night unfolds and how the room feels.",
+    ds: "We design the stage, environment, and content around how people will experience them.",
   },
   {
     n: "03",
     nm: "Production & Technology",
     verb: "We make it real",
-    ds: "We produce the event and build the technology that runs it: staging, displays, and real-time systems.",
+    ds: "We produce the event and coordinate the build, from staging and fabrication to lighting, sound, and video.",
   },
   {
     n: "04",
     nm: "Delivery & Operations",
     verb: "We make it work, live",
-    ds: "Technical direction and live command, plus the operation that keeps a venue running for years.",
+    ds: "We manage the crew, technical systems, and show on site. For venues, we help put the systems and operating process in place for ongoing use.",
   },
 ];
 

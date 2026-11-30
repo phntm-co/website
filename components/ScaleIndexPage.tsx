@@ -12,18 +12,18 @@ const SCALE_COPY: Record<
 > = {
   moments: {
     headline: "Moments.",
-    lede: "One night that has to land: a launch, a show, a reveal. Designed, built, and run end to end.",
-    eyebrowRight: "One night. No second take.",
+    lede: "Shows, launches, and campaigns built around a specific occasion or idea. Our work spans event design and production, filmed content, and the technology that connects them.",
+    eyebrowRight: "Shows · Launches · Campaigns",
   },
   platforms: {
     headline: "Platforms.",
-    lede: "A moment worth repeating, turned into a property you own and we operate to last.",
-    eyebrowRight: "Built to repeat.",
+    lede: "Festivals, tours, and event series built to return. We work with partners on the concept, design, and production, then develop the experience from one edition to the next.",
+    eyebrowRight: "Festivals · Tours · Series",
   },
   venues: {
     headline: "Venues.",
-    lede: "When the experience is the building, we run the technology behind it so every night delivers for years.",
-    eyebrowRight: "The building is the show.",
+    lede: "Spaces built for live experiences. We design and integrate the lighting, video, and technical systems, then help the people running the venue put them to work.",
+    eyebrowRight: "Spaces · Systems",
   },
 };
 

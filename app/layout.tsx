@@ -14,7 +14,7 @@ import { GA_MEASUREMENT_ID, isGaEnabled } from "@/lib/analytics";
 import { SITE_URL } from "@/lib/paths";
 
 const SITE_DESCRIPTION =
-  "PHNTM designs, builds, and runs the biggest live moments in entertainment.";
+  "PHNTM creates live shows, brand experiences, festivals, and the spaces that host them, working with brands and artists from the first idea through delivery.";
 
 export const metadata: Metadata = {
   title: {
