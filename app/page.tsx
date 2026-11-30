@@ -82,10 +82,6 @@ export default function HomePage() {
             <span>What we do</span>
             <span className="r">From idea to opening day</span>
           </div>
-          <p className="lede home-intro" data-reveal>
-            Creative, design, technology, and production, working together from
-            the start.
-          </p>
           <WhatWeDo />
         </section>
 
@@ -122,9 +118,6 @@ export default function HomePage() {
             <span>Where we do it</span>
             <span className="r">Three scales</span>
           </div>
-          <p className="lede home-intro" data-reveal>
-            The work takes different forms.
-          </p>
           <div className="scalelist">
             <div className="scalerow scalerow--link" data-reveal>
               <span className="n">01</span>
