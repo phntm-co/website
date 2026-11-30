@@ -28,36 +28,45 @@ export default function ContactPage() {
         <div className="contact__in">
           <div className="contact__col">
             <div className="eyebrow" data-reveal>
-              <span>Contact</span>
+              <span>Stay connected</span>
               <span className="rule"></span>
             </div>
-            <h1 className="contact__h" data-reveal>
-              Tell us what you&apos;re working on.
-            </h1>
-            <a className="btn contact__mail" href="mailto:hello@phntm.com" data-reveal data-reveal-d="1">
-              Email hello@phntm.com <span className="arw">→</span>
-            </a>
-
-            <div className="contact__more" data-reveal>
-              <Link className="contact__work" href="/about#careers">
-                Work with us <span className="arw">→</span>
+            <nav className="connect">
+              <a
+                href="https://www.instagram.com/phntm/"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-reveal
+              >
+                Instagram
+              </a>
+              <a
+                href="https://www.linkedin.com/company/phntmla"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-reveal
+              >
+                LinkedIn
+              </a>
+              <a href="#" data-copy-email="hello@phntm.com" data-reveal>
+                Email Us
+              </a>
+              <Link href="/about#careers" data-reveal>
+                Careers
               </Link>
-              <nav className="contact__links mono" aria-label="Elsewhere">
-                <a href="https://www.instagram.com/phntm/" target="_blank" rel="noopener noreferrer">
-                  Instagram
-                </a>
-                <a href="https://www.linkedin.com/company/phntmla" target="_blank" rel="noopener noreferrer">
-                  LinkedIn
-                </a>
-                <a href="https://open.spotify.com/user/31m5yidlwkpej4whlmusas66e4om" target="_blank" rel="noopener noreferrer">
-                  Frequencies
-                </a>
-              </nav>
-            </div>
+              <a
+                href="https://open.spotify.com/user/31m5yidlwkpej4whlmusas66e4om"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-reveal
+              >
+                Frequencies
+              </a>
+            </nav>
           </div>
         </div>
       </main>
-      <Footer hideCta />
+      <Footer />
     </div>
   );
 }

@@ -842,21 +842,13 @@ button.caprow {
 .contact-page .site-head .site-nav a:hover { color: var(--night-ink); }
 .contact-page .menu-btn { color: var(--night-ink); }
 .contact { position: relative; overflow: hidden; flex: 1 1 auto; display: flex; align-items: center; min-height: calc(100vh - 64px); padding-block: clamp(40px,6vw,96px); }
-/* Same treatment as the PHNTM HQ app selector: 150px lattice, 1200px drift (8 periods, seamless), masked toward the top right. */
-.contact__pattern { position: absolute; inset: 0; pointer-events: none; background: url("/brand/pattern-quiet-dark-seamless.svg") 0 0 / 150px auto repeat; opacity: 0.55; -webkit-mask-image: radial-gradient(ellipse 70% 60% at 85% 10%, #000 0%, rgba(0,0,0,0.35) 45%, transparent 80%); mask-image: radial-gradient(ellipse 70% 60% at 85% 10%, #000 0%, rgba(0,0,0,0.35) 45%, transparent 80%); animation: contact-drift 120s linear infinite; }
+/* Same pattern + drift as the PHNTM HQ app selector (150px lattice, 1200px drift = 8 periods, seamless); the mask reaches further down the page. */
+.contact__pattern { position: absolute; inset: 0; pointer-events: none; background: url("/brand/pattern-quiet-dark-seamless.svg") 0 0 / 150px auto repeat; opacity: 0.55; -webkit-mask-image: radial-gradient(ellipse 95% 140% at 85% 0%, #000 0%, rgba(0,0,0,0.5) 50%, transparent 95%); mask-image: radial-gradient(ellipse 95% 140% at 85% 0%, #000 0%, rgba(0,0,0,0.5) 50%, transparent 95%); animation: contact-drift 120s linear infinite; }
 @keyframes contact-drift { from { background-position: 0 0; } to { background-position: 1200px 0; } }
 @media (prefers-reduced-motion: reduce) { .contact__pattern { animation: none; } }
 .contact__in { position: relative; z-index: 1; width: 100%; max-width: var(--maxw); margin: 0 auto; padding-inline: var(--gutter); }
 .contact .eyebrow { color: var(--night-gray); margin-bottom: clamp(26px,4vw,48px); }
 .contact .eyebrow .rule { background: var(--night-hair); }
-.contact__h { font-size: clamp(36px, 5.6vw, 84px); font-weight: 600; letter-spacing: -0.035em; line-height: 1; color: var(--night-ink); max-width: 14ch; }
-.contact__mail { margin-top: clamp(28px, 3.4vw, 44px); }
-.contact__more { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 20px 40px; margin-top: clamp(56px, 7vw, 104px); padding-top: 22px; border-top: 1px solid var(--night-hair); max-width: 900px; }
-.contact__work { display: inline-flex; align-items: center; gap: 10px; font-size: 18px; font-weight: 600; letter-spacing: -0.01em; color: var(--night-ink); transition: opacity var(--dur-fast) var(--ease); }
-.contact__work:hover { opacity: 0.6; }
-.contact__links { display: flex; flex-wrap: wrap; gap: 10px 28px; color: var(--night-gray); }
-.contact__links a { color: var(--night-gray); width: max-content; transition: color var(--dur-fast) var(--ease); }
-.contact__links a:hover { color: var(--night-ink); }
 .connect { display: flex; flex-direction: column; }
 .connect a { display: block; white-space: nowrap; font-size: clamp(28px, 4.8vw, 60px); font-weight: 600; letter-spacing: -0.035em; line-height: 1.22; color: var(--night-ink); transition: opacity var(--dur-fast) var(--ease); width: max-content; max-width: 100%; }
 .connect a:hover { opacity: 0.55; }
