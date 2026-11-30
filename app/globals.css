@@ -842,8 +842,8 @@ button.caprow {
 .contact-page .site-head .site-nav a:hover { color: var(--night-ink); }
 .contact-page .menu-btn { color: var(--night-ink); }
 .contact { position: relative; overflow: hidden; flex: 1 1 auto; display: flex; align-items: center; min-height: calc(100vh - 64px); padding-block: clamp(40px,6vw,96px); }
-/* Same pattern + drift as the PHNTM HQ app selector (150px lattice, 1200px drift = 8 periods, seamless); the mask reaches further down the page. */
-.contact__pattern { position: absolute; inset: 0; pointer-events: none; background: url("/brand/pattern-quiet-dark-seamless.svg") 0 0 / 150px auto repeat; opacity: 0.55; -webkit-mask-image: radial-gradient(ellipse 95% 140% at 85% 0%, #000 0%, rgba(0,0,0,0.5) 50%, transparent 95%); mask-image: radial-gradient(ellipse 95% 140% at 85% 0%, #000 0%, rgba(0,0,0,0.5) 50%, transparent 95%); animation: contact-drift 120s linear infinite; }
+/* Same pattern + drift as the PHNTM HQ app selector (150px lattice, 1200px drift = 8 periods, seamless); the mask reaches further down the page. Vertical "round" fits whole rows so the bottom row is never sliced. */
+.contact__pattern { position: absolute; inset: 0; pointer-events: none; background: url("/brand/pattern-quiet-dark-seamless.svg") 0 0 / 150px auto; background-repeat: repeat round; opacity: 0.55; -webkit-mask-image: radial-gradient(ellipse 95% 140% at 85% 0%, #000 0%, rgba(0,0,0,0.5) 50%, transparent 95%); mask-image: radial-gradient(ellipse 95% 140% at 85% 0%, #000 0%, rgba(0,0,0,0.5) 50%, transparent 95%); animation: contact-drift 120s linear infinite; }
 @keyframes contact-drift { from { background-position: 0 0; } to { background-position: 1200px 0; } }
 @media (prefers-reduced-motion: reduce) { .contact__pattern { animation: none; } }
 .contact__in { position: relative; z-index: 1; width: 100%; max-width: var(--maxw); margin: 0 auto; padding-inline: var(--gutter); }
