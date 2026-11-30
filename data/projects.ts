@@ -2568,8 +2568,8 @@ const _projectsRaw: Project[] = [
         },
               {
           kind: "ctaBand",
-          heading: "2027 is going to be bigger than ever.",
-          sub: "MODE's first edition in 2026 filled six blocks of Nicollet Mall and ten venues with installations, exhibitions, classes and photo walks, and welcomed 12,257 visitors to its free areas. Big announcements for 2027 are on the way.",
+          heading: "Big announcements are coming for 2027.",
+          sub: "MODE's first edition in 2026 filled six blocks of Nicollet Mall and ten venues with installations, exhibitions, classes and photo walks, and welcomed 12,257 visitors to its free areas. Next year, it grows.",
           primary: { label: "Visit modefestival.com", href: "https://modefestival.com" },
         },
       ],
@@ -2691,8 +2691,8 @@ const _projectsRaw: Project[] = [
         },
               {
           kind: "ctaBand",
-          heading: "2027 is going to be bigger than ever.",
-          sub: "So far, Renegade has taken over Venice Beach Skate Park with a battery-powered show and turned The Bike Shed into a night of fights, DJs and live performances. In 2027, expect Renegades popping up all over.",
+          heading: "Renegade is going everywhere in 2027.",
+          sub: "So far, Renegade has taken over Venice Beach Skate Park with a battery-powered show and turned The Bike Shed into a night of fights, DJs and live performances. Next, Renegades popping up in cities all over.",
           primary: { label: "@renegade.nyc", href: "https://www.instagram.com/renegade.nyc/" },
           secondary: { label: "renegade.website", href: "https://www.renegade.website/" },
         },
@@ -2933,8 +2933,8 @@ const _projectsRaw: Project[] = [
         },
               {
           kind: "ctaBand",
-          heading: "2027 is going to be bigger than ever.",
-          sub: "In 2026, TenderFest brought the conTENDER Cup to The Wallis in Beverly Hills and Navy Pier in Chicago, with chefs, restaurants, sauce tastings and partners including Heinz. In 2027, TenderFest goes on a full national tour.",
+          heading: "Next stop: a full national tour.",
+          sub: "In 2026, TenderFest brought the conTENDER Cup to The Wallis in Beverly Hills and Navy Pier in Chicago, with chefs, restaurants, sauce tastings and partners including Heinz. In 2027, the conTENDER Cup hits the road, city by city.",
           primary: { label: "Follow @tenderfest", href: "https://www.instagram.com/tenderfest/" },
         },
       ],
@@ -3076,7 +3076,7 @@ const _projectsRaw: Project[] = [
               {
           kind: "ctaBand",
           heading: "CAMP relaunches in 2027.",
-          sub: "CAMP pairs a celebrated restaurant with a room built around its menu: projection, sound, live music, dance and an interactive floor, all timed to the kitchen's service. Its debut brought Alchemist to Las Vegas for Super Bowl weekend. In 2027 it returns bigger than ever, with dinner served as a show.",
+          sub: "CAMP pairs a celebrated restaurant with a room built around its menu: projection, sound, live music, dance and an interactive floor, all timed to the kitchen's service. Its debut brought Alchemist to Las Vegas for Super Bowl weekend. Next year it comes back with a new room, a new menu, and dinner served as a show.",
           primary: { label: "Follow @its.just.camp", href: "https://www.instagram.com/its.just.camp/" },
         },
       ],
