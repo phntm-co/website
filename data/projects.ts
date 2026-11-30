@@ -2566,6 +2566,12 @@ const _projectsRaw: Project[] = [
           alt: "MODE 2026 lineup, Vince Staples, Tycho, Cory Wong, and dozens of photographers across three days in Minneapolis",
           href: "https://modefestival.com",
         },
+              {
+          kind: "ctaBand",
+          heading: "2027 is going to be bigger than ever.",
+          sub: "MODE's first edition in 2026 filled six blocks of Nicollet Mall and ten venues with installations, exhibitions, classes and photo walks, and welcomed 12,257 visitors to its free areas. Big announcements for 2027 are on the way.",
+          primary: { label: "Visit modefestival.com", href: "https://modefestival.com" },
+        },
       ],
     },
   },
@@ -2683,9 +2689,10 @@ const _projectsRaw: Project[] = [
             { src: "/photos/renegade/warehouse.jpg", alt: "A warehouse crowd facing the Club Renegade truck stage" },
           ],
         },
-        {
+              {
           kind: "ctaBand",
-          heading: "Follow Renegade for the next event.",
+          heading: "2027 is going to be bigger than ever.",
+          sub: "So far, Renegade has taken over Venice Beach Skate Park with a battery-powered show and turned The Bike Shed into a night of fights, DJs and live performances. In 2027, expect Renegades popping up all over.",
           primary: { label: "@renegade.nyc", href: "https://www.instagram.com/renegade.nyc/" },
           secondary: { label: "renegade.website", href: "https://www.renegade.website/" },
         },
@@ -2830,8 +2837,8 @@ const _projectsRaw: Project[] = [
     year: "2026",
     yearLabel: "’26",
     scope: "Food festival",
-    heroImage: "/photos/tenderfest/navy-pier-aerial.jpg",
-    heroImageAlt: "TenderFest tents and crowds on Navy Pier beside Lake Michigan",
+    heroImage: "/photos/tenderfest/inflatable-chicken.jpg",
+    heroImageAlt: "A giant inflatable TenderFest chicken above the entry line at Navy Pier, Chicago",
     outcome: "Festival design and production for TenderFest's 2026 events in Los Angeles and Chicago.",
     caseStudy: {
       title: "TenderFest",
@@ -2863,8 +2870,8 @@ const _projectsRaw: Project[] = [
         primary: { label: "Follow @tenderfest", href: "https://www.instagram.com/tenderfest/" },
       },
       heroAspectRatio: "3 / 2",
-      heroImage: "/photos/tenderfest/navy-pier-aerial.jpg",
-      heroImageAlt: "TenderFest tents and crowds on Navy Pier beside Lake Michigan",
+      heroImage: "/photos/tenderfest/inflatable-chicken.jpg",
+      heroImageAlt: "A giant inflatable TenderFest chicken above the entry line at Navy Pier, Chicago",
       sections: [
         {
           kind: "block",
@@ -2880,8 +2887,8 @@ const _projectsRaw: Project[] = [
         },
         {
           kind: "bleed",
-          src: "/photos/tenderfest/inflatable-chicken.jpg",
-          alt: "A giant inflatable TenderFest chicken above the entry line at Navy Pier, Chicago",
+          src: "/photos/tenderfest/navy-pier-aerial.jpg",
+          alt: "TenderFest tents and crowds on Navy Pier beside Lake Michigan",
         },
         {
           kind: "block",
@@ -2923,6 +2930,12 @@ const _projectsRaw: Project[] = [
           kind: "bleed",
           src: "/photos/tenderfest/chicago-crowd.jpg",
           alt: "Fans cheering at the barrier during the conTENDER Cup in Chicago",
+        },
+              {
+          kind: "ctaBand",
+          heading: "2027 is going to be bigger than ever.",
+          sub: "In 2026, TenderFest brought the conTENDER Cup to The Wallis in Beverly Hills and Navy Pier in Chicago, with chefs, restaurants, sauce tastings and partners including Heinz. In 2027, TenderFest goes on a full national tour.",
+          primary: { label: "Follow @tenderfest", href: "https://www.instagram.com/tenderfest/" },
         },
       ],
     },
@@ -2979,6 +2992,10 @@ const _projectsRaw: Project[] = [
         {
           label: "Dates",
           value: "February 8–10, 2024",
+        },
+        {
+          label: "Returns",
+          value: "2027",
         },
       ],
       cta: {
@@ -3055,6 +3072,12 @@ const _projectsRaw: Project[] = [
             src: "/photos/camp/duo-galaxy.jpg",
             alt: "The dining room set within a deep violet starfield projection",
           },
+        },
+              {
+          kind: "ctaBand",
+          heading: "CAMP relaunches in 2027.",
+          sub: "CAMP pairs a celebrated restaurant with a room built around its menu: projection, sound, live music, dance and an interactive floor, all timed to the kitchen's service. Its debut brought Alchemist to Las Vegas for Super Bowl weekend. In 2027 it returns bigger than ever, with dinner served as a show.",
+          primary: { label: "Follow @its.just.camp", href: "https://www.instagram.com/its.just.camp/" },
         },
       ],
     },
