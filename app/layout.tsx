@@ -1,10 +1,12 @@
 import "./globals.css";
+import "./eggs.css";
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import { Suspense } from "react";
 import { SiteEffects } from "@/components/SiteEffects";
 import { Preloader } from "@/components/Preloader";
 import { PageTransition } from "@/components/PageTransition";
+import { EasterEggs } from "@/components/eggs/EasterEggs";
 import { JsonLd } from "@/components/JsonLd";
 import { Analytics } from "@vercel/analytics/next";
 import { GoogleAnalytics } from "@/components/GoogleAnalytics";
@@ -86,6 +88,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         <Suspense fallback={null}>
           <PageTransition />
         </Suspense>
+        <EasterEggs />
         <Analytics />
       </body>
     </html>

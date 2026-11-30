@@ -85,7 +85,7 @@ export default function ContactPage() {
           </div>
         </div>
       </main>
-      <Footer variant="dark" />
+      <Footer />
     </div>
   );
 }
