@@ -2450,8 +2450,8 @@ const _projectsRaw: Project[] = [
     year: "2026",
     yearLabel: "’26",
     scope: "Photography festival · Flickr",
-    heroImage: "/photos/mode-festival.webp",
-    heroImageAlt: "MODE Festival by Flickr in downtown Minneapolis",
+    heroImage: "/photos/mode-festival/cover-silhouette.jpg",
+    heroImageAlt: "A visitor in silhouette inside a blue laser light installation at MODE",
     outcome:
       "Photography, art, and live programming across downtown Minneapolis, created with Flickr.",
     caseStudy: {
@@ -2497,8 +2497,8 @@ const _projectsRaw: Project[] = [
         },
       },
       heroAspectRatio: "3 / 2",
-      heroImage: "/photos/mode-festival/hero.webp",
-      heroImageAlt: "MODE Festival by Flickr in downtown Minneapolis",
+      heroImage: "/photos/mode-festival/cover-silhouette.jpg",
+      heroImageAlt: "A visitor in silhouette inside a blue laser light installation at MODE",
       sections: [
         {
           kind: "block",
@@ -2510,6 +2510,17 @@ const _projectsRaw: Project[] = [
                 "MODE brought photographers together to learn, make images, and explore Minneapolis. Its first edition ran September 18–20, 2026, across six blocks of Nicollet Mall and ten venues. We worked with Flickr on the festival's identity, site design, installations, programming, and production.",
               ],
             },
+          ],
+        },
+        {
+          kind: "bleed",
+          src: "/photos/mode-festival/laser-ring.jpg",
+          alt: "A ring of rainbow laser light cutting through haze in a MODE installation",
+        },
+        {
+          kind: "block",
+          label: "",
+          prose: [
             {
               runs: [
                 "The streets became places to take photographs. Visitors walked through a mirror maze, looked through a pavilion of lenses, and shared images on a digital Memory Wall. Nearby, three floors of City Center held light and sound installations and photography exhibitions. Classes, workshops, and photo walks ran alongside the art, with music and After Dark events extending the program into the evening.",
@@ -2544,8 +2555,8 @@ const _projectsRaw: Project[] = [
     year: "2025",
     yearLabel: "’25",
     scope: "Live music · Los Angeles",
-    heroImage: "/photos/renegade/cover-fred-again.jpg",
-    heroImageAlt: "Fred again.. leaning out of the truck beneath the Club Renegade neon sign",
+    heroImage: "/photos/renegade/sunglasses.jpg",
+    heroImageAlt: "The Club Renegade sign reflected in a guest's sunglasses",
     heroImagePosition: "center 30%",
     outcome:
       "Event production for Renegade, from a battery-powered skate park show to a night of fights and live music.",
@@ -2580,9 +2591,9 @@ const _projectsRaw: Project[] = [
         secondary: { label: "Visit renegade.website", href: "https://www.renegade.website/" },
       },
       heroAspectRatio: "3 / 2",
-      heroImage: "/photos/renegade/cover-fred-again.jpg",
+      heroImage: "/photos/renegade/sunglasses.jpg",
       heroImageAlt:
-        "Fred again.. leaning out of the truck beneath the Club Renegade neon sign",
+        "The Club Renegade sign reflected in a guest's sunglasses",
       heroImagePosition: "center 30%",
       sections: [
         {
@@ -2621,8 +2632,8 @@ const _projectsRaw: Project[] = [
             alt: "The Club Renegade neon sign hanging from truss against palm trees at dusk",
           },
           right: {
-            src: "/photos/renegade/sunglasses.jpg",
-            alt: "The Club Renegade sign reflected in a guest's sunglasses",
+            src: "/photos/renegade/cover-fred-again.jpg",
+            alt: "Fred again.. leaning out of the truck beneath the Club Renegade neon sign",
           },
         },
         {
