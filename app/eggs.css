@@ -115,6 +115,7 @@
   .fo2 { grid-template-columns:repeat(2,minmax(0,1fr)); } .fo2__t--wide { grid-column:1/-1; } .fo2__icons { justify-content:space-around; }
   .fo2-strip .eg-ico { width:36px; height:36px; padding:5px; } .fo2-strip .fo-portal { width:48px; height:48px; }
   .fo .fo2-tog { align-items:flex-start; }
+  .fo2-tog__l > span { display:block; text-wrap:balance; }
 }
 @media (prefers-reduced-motion:reduce) { .fx-freq i, .fx-rgb i { animation:none !important; } }
 
