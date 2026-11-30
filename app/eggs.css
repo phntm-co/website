@@ -119,11 +119,17 @@
 @media (prefers-reduced-motion:reduce) { .fx-freq i, .fx-rgb i { animation:none !important; } }
 
 /* ===== 01 PHNTM VIEW · x-ray ===== */
-.xr{position:fixed;inset:0;z-index:250;pointer-events:none;display:none;overflow:hidden;color:#ffffff;background:#000000 radial-gradient(rgba(255,255,255,.13) 1px,transparent 1.3px) 0 0/24px 24px;--x:50vw;--y:50vh;--r:0px;transition:--r .55s var(--ease);clip-path:circle(var(--r) at var(--x) var(--y))}
+.xr{position:fixed;inset:0;z-index:250;pointer-events:none;display:none;overflow:hidden;color:#ffffff;--lr:200px}
 .is-view .xr{display:block}
-.xr.is-lens{--r:clamp(170px,19vw,280px)}
-.xr.is-full{--r:200vmax}
-.xr__doc{position:absolute;left:0;top:0;width:100%}
+/* lens: a round window moved with transform only; the x-ray inside is counter-translated */
+.xr__lens{position:absolute;left:0;top:0;width:calc(var(--lr)*2);height:calc(var(--lr)*2);border-radius:50%;overflow:hidden;will-change:transform;opacity:0;transition:opacity .25s}
+.xr.is-lens .xr__lens{opacity:1}
+.xr__vp{position:absolute;left:0;top:0;width:100vw;height:100vh;background:#000000 radial-gradient(rgba(255,255,255,.13) 1px,transparent 1.3px) 0 0/24px 24px;will-change:transform}
+.xr.is-wide .xr__lens{transform:none!important;width:100vw;height:100vh;border-radius:0;opacity:1}
+.xr.is-wide .xr__vp{transform:none!important}
+/* video embeds would swallow pointer events and drop the lens */
+.is-view iframe,.is-view video{pointer-events:none}
+.xr__doc{position:absolute;left:0;top:0;width:100%;will-change:transform}
 .xr__grid{position:absolute}.xr__grid i{position:absolute;top:0;bottom:0;background:rgba(255,255,255,.035);border-left:1px solid rgba(255,255,255,.12);border-right:1px solid rgba(255,255,255,.12)}
 .xr__b{position:absolute;box-sizing:border-box;border:1px solid rgba(255,255,255,.45)}
 .xr__b--box{border:1px dashed rgba(255,255,255,.14)}
@@ -134,7 +140,7 @@
 .xr__t{position:absolute;box-sizing:border-box;margin:0;color:rgba(255,255,255,.06);white-space:pre-wrap;overflow-wrap:break-word;outline:1px solid rgba(255,255,255,.2);outline-offset:0}
 .xr__lb{position:absolute;width:auto!important;height:auto!important;margin:6px 0 0 6px;line-height:1.4;white-space:nowrap;font-family:var(--font-mono);font-size:9px;letter-spacing:.08em;text-transform:uppercase;color:#000000;background:#ffffff;padding:2px 6px}
 .xr__lb--soft{margin:0;background:transparent;color:#ffffff;padding:0}
-.eg-reticle{position:fixed;z-index:400;left:0;top:0;pointer-events:none;opacity:0;transition:opacity .2s;color:#ffffff}
+.eg-reticle{position:fixed;z-index:400;left:0;top:0;pointer-events:none;opacity:0;transition:opacity .2s;color:#ffffff;will-change:transform}
 .eg-reticle.on{opacity:1}
 .eg-reticle i{position:absolute;left:-10px;top:-10px;width:20px;height:20px;background:linear-gradient(#ffffff,#ffffff) 50% 0/1px 100% no-repeat,linear-gradient(#ffffff,#ffffff) 0 50%/100% 1px no-repeat}
 .eg-reticle b{position:absolute;left:0;top:0;width:calc(2*clamp(170px,19vw,280px));height:calc(2*clamp(170px,19vw,280px));translate:-50% -50%;border-radius:50%;border:1px solid rgba(255,255,255,.5)}
@@ -149,7 +155,6 @@
 .xr__hov .t,.xr__hov .b{left:50%;width:0;border-left:1px dashed rgba(255,255,255,.6)}.xr__hov .t{bottom:100%}.xr__hov .b{top:100%}
 .xr__hov s b{left:50%;top:50%;translate:-50% -50%;background:#000;color:#fff;border:1px solid rgba(255,255,255,.5)}
 .xr__scan{position:absolute;left:0;right:0;top:0;height:1px;background:#fff;box-shadow:0 0 24px 4px rgba(255,255,255,.35);opacity:0;pointer-events:none}
-.xr.is-boot{--r:200vmax!important;animation:xrBoot 1.5s var(--ease) both}
 .xr.is-boot .xr__doc{animation:xrPrint 1.1s cubic-bezier(.6,0,.3,1) both}
 .xr.is-boot .xr__scan{animation:xrScan 1.1s cubic-bezier(.6,0,.3,1) both}
 @keyframes xrPrint{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0 0 0 0)}}
@@ -161,16 +166,15 @@
 .xr-rule__y{position:absolute;top:28px;bottom:44px;left:0;width:28px;background:repeating-linear-gradient(180deg,rgba(255,255,255,.28) 0 1px,transparent 1px 10px) 0 0/4px 100% repeat-y,repeating-linear-gradient(180deg,rgba(255,255,255,.4) 0 1px,transparent 1px 50px) 0 0/8px 100% repeat-y;-webkit-mask:linear-gradient(180deg,transparent,#000 48px,#000 calc(100% - 48px),transparent);mask:linear-gradient(180deg,transparent,#000 48px,#000 calc(100% - 48px),transparent);overflow:hidden}
 .xr-rule__x span{position:absolute;top:11px;translate:-50% 0}
 .xr-rule__y span{position:absolute;left:11px;writing-mode:vertical-rl;rotate:180deg;translate:0 50%}
-.xr-rule__x i{position:absolute;top:0;width:1px;height:14px;background:#fff;margin-left:-28px}
-.xr-rule__y i{position:absolute;left:0;height:1px;width:14px;background:#fff;margin-top:-28px}
+.xr-rule__x i{position:absolute;top:0;left:0;width:1px;height:14px;background:#fff;margin-left:-28px;will-change:transform}
+.xr-rule__y i{position:absolute;left:0;top:0;height:1px;width:14px;background:#fff;margin-top:-28px;will-change:transform}
 .xr-rule__c{position:absolute;left:8px;top:8px;width:12px;height:12px;background:linear-gradient(#fff,#fff) 50% 0/1px 100% no-repeat,linear-gradient(#fff,#fff) 0 50%/100% 1px no-repeat;opacity:.6}
-.xr-tick{position:fixed;left:50%;bottom:14px;translate:-50% 0;z-index:260;display:none;gap:22px;padding:8px 16px;border-radius:999px;background:rgba(0,0,0,.72);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.14);font-family:var(--font-mono);font-size:9px;letter-spacing:.14em;color:rgba(255,255,255,.5);white-space:nowrap;overflow:hidden;pointer-events:none;max-width:calc(100% - 40px)}
+.xr-tick{position:fixed;left:50%;bottom:14px;translate:-50% 0;z-index:260;display:none;gap:22px;padding:8px 16px;border-radius:999px;background:rgba(0,0,0,.86);border:1px solid rgba(255,255,255,.14);font-family:var(--font-mono);font-size:9px;letter-spacing:.14em;color:rgba(255,255,255,.5);white-space:nowrap;overflow:hidden;pointer-events:none;max-width:calc(100% - 40px)}
 .xr-tick span:first-child{color:#fff}
 .is-view .xr-tick{display:flex;animation:xrFade .9s var(--ease) both}
 @media (max-width:700px){.xr-tick span:nth-child(n+5){display:none}.xr-rule{display:none!important}.xr-tick{bottom:10px;gap:14px;padding:7px 12px;font-size:8px}}
 @media (pointer:coarse){
   .eg-reticle{display:none}
-  .xr{--r:120px}
   .fq__seg button[data-s="file"]{display:none}
   .ix__strip button{min-height:56px}
   .ix__h{font-size:10px}
@@ -205,6 +209,8 @@
 .egl .btn{color:var(--paper);font-weight:600;letter-spacing:-.01em}
 .egl .btn:hover{color:var(--ink)}
 .egl .mono{font-size:11px;letter-spacing:.14em}
+/* the layer's panels set display:flex, which would otherwise beat the hidden attribute */
+.egl [hidden]{display:none!important}
 .egl.is-out{opacity:0;transition:opacity .3s}
 @keyframes eglIn{from{opacity:0}}
 html.egl-open{overflow:hidden}

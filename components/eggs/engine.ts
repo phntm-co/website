@@ -87,10 +87,15 @@ function install(): Eggs {
     return api;
   };
 
-  /* ===== 01 PHNTM VIEW · x-ray of the whole page ===== */
+  /* ===== 01 PHNTM VIEW · x-ray of the whole page =====
+   * The lens is a round window that moves with a compositor-only transform; the x-ray inside it
+   * is painted once and counter-translated, so following the cursor never repaints the page. */
   var viewOn = false, full = false;
   var xr = document.createElement("div"); xr.className = "xr"; xr.setAttribute("aria-hidden", "true");
-  var doc = document.createElement("div"); doc.className = "xr__doc"; xr.appendChild(doc); document.body.appendChild(xr);
+  var lens = document.createElement("div"); lens.className = "xr__lens";
+  var vp = document.createElement("div"); vp.className = "xr__vp";
+  var doc = document.createElement("div"); doc.className = "xr__doc";
+  vp.appendChild(doc); lens.appendChild(vp); xr.appendChild(lens); document.body.appendChild(xr);
   var BOX = "header.site-head,main section,footer,.media,.reel,.work-card,.seclabel,.eg-ico,.fo-portal,.fo2__t,.fo2-tog,.fo4-wm,.fo-meta";
   var LABEL = "header.site-head,main section,footer,.media,.reel,.fo-portal";
   var TEXT = "h1,h2,h3,p,.seclabel span,.site-nav a,.nav-contact,.media__tag,.eg-foot__mail,.fo-meta>*,.fo2-tog__l,.fo2__name,.fo2__hint,.alink";
@@ -140,89 +145,146 @@ function install(): Eggs {
       (L > 4 ? '<s class="l" style="width:' + L + 'px"><b>' + L + "</b></s>" : "") + (R > 4 ? '<s class="r" style="width:' + R + 'px"><b>' + R + "</b></s>" : "") +
       (T > 4 ? '<s class="t" style="height:' + T + 'px"><b>' + T + "</b></s>" : "") + (B > 4 ? '<s class="b" style="height:' + B + 'px"><b>' + B + "</b></s>" : "");
   }
-  function sync() { doc.style.transform = "translate(" + -scrollX + "px," + -scrollY + "px)"; }
+  function sync() { doc.style.transform = "translate3d(" + -scrollX + "px," + -scrollY + "px,0)"; }
   var rulers = document.createElement("div"); rulers.className = "xr-rule"; rulers.setAttribute("aria-hidden", "true");
   rulers.innerHTML = '<div class="xr-rule__x"><i></i></div><div class="xr-rule__y"><i></i></div><div class="xr-rule__c"></div>';
   var tick = document.createElement("div"); tick.className = "xr-tick"; tick.setAttribute("aria-hidden", "true");
-  var scan = document.createElement("div"); scan.className = "xr__scan"; xr.appendChild(scan);
+  var scan = document.createElement("div"); scan.className = "xr__scan"; vp.appendChild(scan);
   document.body.appendChild(rulers); document.body.appendChild(tick);
+  var rx = rulers.querySelector(".xr-rule__x"), ry = rulers.querySelector(".xr-rule__y"), rxi = null, ryi = null;
   function rulerMarks() {
     var w = innerWidth, h = innerHeight, sx = "", sy = "";
     for (var x = 0; x < w; x += 100) sx += '<span style="left:' + x + 'px">' + (x + Math.round(scrollX)) + "</span>";
     var oy = scrollY % 100; for (var y = -oy; y < h; y += 100) sy += '<span style="top:' + y + 'px">' + Math.round(y + scrollY) + "</span>";
-    rulers.querySelector(".xr-rule__x").innerHTML = '<i></i>' + sx; rulers.querySelector(".xr-rule__y").innerHTML = '<i></i>' + sy;
-    rulers.querySelector(".xr-rule__y").style.backgroundPositionY = -oy + "px";
+    rx.innerHTML = '<i></i>' + sx; ry.innerHTML = '<i></i>' + sy; rxi = rx.querySelector("i"); ryi = ry.querySelector("i");
+    ry.style.backgroundPositionY = -oy + "px";
+    rxi.style.transform = "translateX(" + px + "px)"; ryi.style.transform = "translateY(" + py + "px)";
   }
-  var t0 = 0, frames = 0, fps = 60, lastF = 0, tRaf = 0, nodes = 0;
+  var t0 = 0, frames = 0, fps = 60, lastF = 0, tRaf = 0, nodes = 0, lastTick = 0;
   function ticker(now) {
     frames++; if (now - lastF > 500) { fps = Math.round(frames * 1000 / (now - lastF)); frames = 0; lastF = now; }
-    var el = Math.floor((now - t0) / 1000), sd = Math.round(scrollY / Math.max(1, document.documentElement.scrollHeight - innerHeight) * 100);
-    tick.innerHTML = "<span>PHNTM VIEW</span><span>VIEWPORT " + innerWidth + "×" + innerHeight + "</span><span>SCROLL " + String(sd).padStart(3, "0") + "%</span><span>NODES " + nodes + "</span><span>FPS " + fps + "</span><span>T+" + String(Math.floor(el / 60)).padStart(2, "0") + ":" + String(el % 60).padStart(2, "0") + "</span><span>" + (full ? "FULL · X" : "LENS · X") + "</span>";
+    if (now - lastTick > 250) {
+      lastTick = now;
+      var el = Math.floor((now - t0) / 1000), sd = Math.round(scrollY / Math.max(1, document.documentElement.scrollHeight - innerHeight) * 100);
+      tick.innerHTML = "<span>PHNTM VIEW</span><span>VIEWPORT " + innerWidth + "×" + innerHeight + "</span><span>SCROLL " + String(sd).padStart(3, "0") + "%</span><span>NODES " + nodes + "</span><span>FPS " + fps + "</span><span>T+" + String(Math.floor(el / 60)).padStart(2, "0") + ":" + String(el % 60).padStart(2, "0") + "</span><span>" + (full ? "FULL · X" : "LENS · X") + "</span>";
+    }
     tRaf = requestAnimationFrame(ticker);
   }
-  function place(x, y) {
-    rulers.querySelector(".xr-rule__x i").style.left = x + "px"; rulers.querySelector(".xr-rule__y i").style.top = y + "px"; xr.style.setProperty("--x", x + "px"); xr.style.setProperty("--y", y + "px"); }
+  /* lens geometry: radius matches the design's clamp(170px,19vw,280px); 120px on touch */
+  var LR = 200, px = innerWidth / 2, py = innerHeight / 2, pend = false, morphing = null;
+  var COARSE = matchMedia("(pointer:coarse)").matches;
+  function lensR() { LR = COARSE ? 120 : Math.max(170, Math.min(280, innerWidth * 0.19)); xr.style.setProperty("--lr", LR + "px"); }
+  function place() {
+    lens.style.transform = "translate3d(" + (px - LR) + "px," + (py - LR) + "px,0)";
+    vp.style.transform = "translate3d(" + (LR - px) + "px," + (LR - py) + "px,0)";
+    if (rxi) rxi.style.transform = "translateX(" + px + "px)";
+    if (ryi) ryi.style.transform = "translateY(" + py + "px)";
+    ret.style.transform = "translate3d(" + px + "px," + py + "px,0)";
+  }
+  var lastHitTest = 0;
+  function apply() {
+    pend = false; if (!viewOn) return;
+    var now = performance.now(); if (now - lastHitTest < 40) return; lastHitTest = now;
+    var el = document.elementFromPoint(px, py);
+    measure(el && el.closest ? el.closest(BOX) : null);
+    ret.querySelector("span").textContent = (el ? name(el).toUpperCase() : "") + "  " + Math.round(px + scrollX) + "," + Math.round(py + scrollY);
+  }
+  /* move the lens immediately (transforms only); element hit-testing waits for the next frame */
+  function point(x, y) { px = x; py = y; if (!xr.classList.contains("is-lens")) xr.classList.add("is-lens"); if (!ret.classList.contains("on")) ret.classList.add("on"); place(); if (!pend) { pend = true; requestAnimationFrame(apply); } }
+  /* grow the lens into the full x-ray (or shrink back) with a one-off clip animation */
+  function setWide(on) { xr.classList.toggle("is-wide", on); }
+  function morph(toFull, dur) {
+    if (morphing) { morphing.cancel(); morphing = null; }
+    var big = Math.hypot(innerWidth, innerHeight) + 40;
+    setWide(true);
+    if (RM) { if (!toFull) setWide(false); place(); return; }
+    var a = lens.animate([{ clipPath: "circle(" + (toFull ? LR : big) + "px at " + px + "px " + py + "px)" }, { clipPath: "circle(" + (toFull ? big : LR) + "px at " + px + "px " + py + "px)" }], { duration: dur || 550, easing: "cubic-bezier(.16,1,.3,1)" });
+    morphing = a;
+    var done = function () { if (morphing !== a) return; morphing = null; if (!toFull && !full) { setWide(false); place(); } };
+    a.onfinish = done;
+    setTimeout(function () { if (morphing === a) { a.cancel(); done(); } }, (dur || 550) + 150);
+  }
   function view(on) {
     var next = on === undefined ? !viewOn : !!on;
     if (next === viewOn && !next) return;
     viewOn = next;
     root.classList.toggle("is-view", viewOn); mode.classList.toggle("on", viewOn);
-    if (viewOn) { build(); rulerMarks(); nodes = document.querySelectorAll("body *").length; t0 = lastF = performance.now(); cancelAnimationFrame(tRaf); tRaf = requestAnimationFrame(ticker); place(innerWidth / 2, innerHeight / 2); xr.classList.add("is-lens"); if (!RM) { xr.classList.add("is-boot"); setTimeout(function () { xr.classList.remove("is-boot"); }, 1500); } E.toast(matchMedia("(pointer:coarse)").matches ? "PHNTM View on. Drag to move the lens. Double-tap the logo to exit." : "PHNTM View on. Press X to see everything."); }
-    else { full = false; cancelAnimationFrame(tRaf); measure(null); hovEl = null; xr.classList.remove("is-lens", "is-full", "is-boot"); ret.classList.remove("on"); }
+    if (viewOn) {
+      lensR(); build(); rulerMarks(); nodes = document.querySelectorAll("body *").length; t0 = lastF = performance.now(); cancelAnimationFrame(tRaf); tRaf = requestAnimationFrame(ticker);
+      if (px < 0 || px > innerWidth || py < 0 || py > innerHeight) { px = innerWidth / 2; py = innerHeight / 2; }
+      place(); xr.classList.add("is-lens"); ret.querySelector("b").style.cssText = "width:" + LR * 2 + "px;height:" + LR * 2 + "px";
+      if (!RM) { setWide(true); xr.classList.add("is-boot"); setTimeout(function () { xr.classList.remove("is-boot"); if (viewOn && !full) morph(false, 700); }, 1150); }
+      E.toast(COARSE ? "PHNTM View on. Drag to move the lens. Double-tap the logo to exit." : "PHNTM View on. Press X to see everything.");
+    }
+    else { full = false; if (morphing) { morphing.cancel(); morphing = null; } cancelAnimationFrame(tRaf); measure(null); hovEl = null; xr.classList.remove("is-lens", "is-wide", "is-boot"); ret.classList.remove("on", "full"); }
     emit();
   }
-  document.addEventListener("pointermove", function (e) {
-    if (!viewOn) return; place(e.clientX, e.clientY); xr.classList.add("is-lens"); ret.classList.add("on");
-    ret.style.transform = "translate(" + e.clientX + "px," + e.clientY + "px)"; ret.classList.toggle("full", full);
-    var el = document.elementFromPoint(e.clientX, e.clientY), tag = el ? name(el).toUpperCase() : "";
-    measure(el && el.closest ? el.closest(BOX) : null);
-    ret.querySelector("span").textContent = tag + "  " + Math.round(e.clientX + scrollX) + "," + Math.round(e.clientY + scrollY);
-  });
-  function touchLens(x, y) { place(x, y); xr.classList.add("is-lens"); var el = document.elementFromPoint(x, y); measure(el && el.closest ? el.closest(BOX) : null); }
-  document.addEventListener("pointerdown", function (e) { if (viewOn && e.pointerType !== "mouse") touchLens(e.clientX, e.clientY); });
-  document.addEventListener("touchmove", function (e) { if (!viewOn || !e.touches[0]) return; touchLens(e.touches[0].clientX, e.touches[0].clientY); }, { passive: true });
+  document.addEventListener("pointermove", function (e) { if (viewOn) point(e.clientX, e.clientY); }, { passive: true });
+  document.addEventListener("pointerdown", function (e) { if (viewOn && e.pointerType !== "mouse") point(e.clientX, e.clientY); });
+  document.addEventListener("touchmove", function (e) { if (viewOn && e.touches[0]) point(e.touches[0].clientX, e.touches[0].clientY); }, { passive: true });
   document.documentElement.addEventListener("pointerleave", function () { if (viewOn && !full) { xr.classList.remove("is-lens"); ret.classList.remove("on"); } });
   window.addEventListener("scroll", function () { if (viewOn) { sync(); rulerMarks(); } }, { passive: true });
-  var rz; window.addEventListener("resize", function () { if (!viewOn) return; clearTimeout(rz); rz = setTimeout(function () { build(); rulerMarks(); }, 200); });
+  var rz; window.addEventListener("resize", function () { if (!viewOn) return; clearTimeout(rz); rz = setTimeout(function () { lensR(); build(); rulerMarks(); place(); }, 200); });
   document.addEventListener("keydown", function (e) {
     if (!viewOn || document.querySelector(".egl")) return;
     var tg = e.target; if (tg && (tg.tagName === "INPUT" || tg.tagName === "TEXTAREA" || tg.isContentEditable)) return;
-    if (e.key === "x" || e.key === "X") { full = !full; xr.classList.toggle("is-full", full); ret.classList.toggle("full", full); }
+    if (e.key === "x" || e.key === "X") { full = !full; ret.classList.toggle("full", full); morph(full); }
     if (e.key === "Escape") view(false);
   });
   mode.querySelector("button").addEventListener("click", function () { view(false); });
 
-  /* ===== 02 COLOR MODE · a cursor that paints letters, which fade back to ink ===== */
+  /* ===== 02 COLOR MODE · a cursor that paints letters, which fade back to ink =====
+   * Every visible text node on the site is split into letters. The original text node stays in
+   * place (emptied) so React can still update or remove it; a MutationObserver mirrors those
+   * changes and wraps any text that appears later (new pages, dynamic content). */
   var rgbOn = false;
-  var RGB_SEL = "[data-rgb],main h1,main h2,main h3,main p,main .nm";
-  var RECS = [];
-  function wrap(el) {
-    if (el.hasAttribute("data-rgbw") || el.closest(".egl,.xr")) return;
-    el.setAttribute("data-rgbw", "");
-    var w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, null), list = [], n;
-    while ((n = w.nextNode())) { if (/\S/.test(n.nodeValue) && !(n.parentElement && n.parentElement.closest("svg,script,style,.rl"))) list.push(n); }
-    list.forEach(function (tn) {
-      var frag = document.createDocumentFragment(), made = [];
-      tn.nodeValue.split(/(\s+)/).forEach(function (wd) {
-        if (!wd) return;
-        if (/^\s+$/.test(wd)) { var s = document.createTextNode(wd); frag.appendChild(s); made.push(s); return; }
-        var rw = document.createElement("span"); rw.className = "rw";
-        for (var ch of wd) { var rl = document.createElement("span"); rl.className = "rl"; rl.textContent = ch; rw.appendChild(rl); }
-        frag.appendChild(rw); made.push(rw);
-      });
-      if (!made.length || !tn.parentNode) return;
-      tn.parentNode.insertBefore(frag, tn); tn.parentNode.removeChild(tn);
-      RECS.push({ orig: tn, made: made, host: el });
+  var EXCL = "script,style,noscript,svg,textarea,input,select,option,iframe,canvas,video,template,.egl,.xr,.xr-rule,.xr-tick,.eg-toast,.eg-mode,.eg-reticle,.preloader,.page-transition,.toast,.fo-found,.ix-zoom,.mm-zoom,[data-no-rgb],.rt,nextjs-portal";
+  var RECS = new Set();
+  function fill(rt, text) {
+    rt.textContent = "";
+    text.split(/(\s+)/).forEach(function (wd) {
+      if (!wd) return;
+      if (/^\s+$/.test(wd)) { rt.appendChild(document.createTextNode(wd)); return; }
+      var rw = document.createElement("span"); rw.className = "rw";
+      for (var ch of wd) { var rl = document.createElement("span"); rl.className = "rl"; rl.textContent = ch; rw.appendChild(rl); }
+      rt.appendChild(rw);
     });
   }
-  function wrapAll() { document.querySelectorAll(RGB_SEL).forEach(wrap); }
-  function unwrap() {
-    RECS.forEach(function (r) {
-      var first = r.made[0];
-      if (first && first.parentNode) { first.parentNode.insertBefore(r.orig, first); r.made.forEach(function (m) { if (m.parentNode) m.parentNode.removeChild(m); }); }
-      if (r.host.isConnected) r.host.removeAttribute("data-rgbw");
+  function wrapText(tn) {
+    if (tn._rgb || !/\S/.test(tn.nodeValue || "")) return;
+    var p = tn.parentElement; if (!p || p.closest(EXCL)) return;
+    var rt = document.createElement("span"); rt.className = "rt";
+    var rec = { tn: tn, rt: rt, text: tn.nodeValue };
+    fill(rt, rec.text);
+    p.insertBefore(rt, tn.nextSibling);
+    tn._rgb = rec; tn.nodeValue = "";
+    p.setAttribute("data-rgbw", "");
+    RECS.add(rec);
+  }
+  function wrapIn(node) {
+    if (node.nodeType === 3) { wrapText(node); return; }
+    if (node.nodeType !== 1 || (node.closest && node.closest(EXCL))) return;
+    var w = document.createTreeWalker(node, NodeFilter.SHOW_TEXT, null), list = [], n;
+    while ((n = w.nextNode())) list.push(n);
+    list.forEach(wrapText);
+  }
+  function dropRec(rec) { if (rec.rt.parentNode) rec.rt.parentNode.removeChild(rec.rt); rec.tn._rgb = null; RECS.delete(rec); }
+  var mo = new MutationObserver(function (muts) {
+    muts.forEach(function (m) {
+      if (m.type === "characterData") {
+        var rec = m.target._rgb;
+        if (rec && m.target.nodeValue !== "") { rec.text = m.target.nodeValue; fill(rec.rt, rec.text); m.target.nodeValue = ""; }
+        return;
+      }
+      m.removedNodes.forEach(function (n) { if (n.nodeType === 3 && n._rgb) dropRec(n._rgb); });
+      if (rgbOn) m.addedNodes.forEach(function (n) { if (n.nodeType === 1 && n.classList && n.classList.contains("rt")) return; if (n.isConnected) wrapIn(n); });
     });
-    RECS = [];
+  });
+  function wrapAll() { wrapIn(document.body); mo.observe(document.body, { childList: true, subtree: true, characterData: true }); }
+  function unwrap() {
+    mo.disconnect();
+    RECS.forEach(function (rec) { if (rec.tn.nodeValue === "") rec.tn.nodeValue = rec.text; dropRec(rec); });
+    RECS.clear();
     document.querySelectorAll("[data-rgbw]").forEach(function (el) { el.removeAttribute("data-rgbw"); });
   }
   var hue = 0, lastHit = null;
@@ -247,7 +309,7 @@ function install(): Eggs {
     if (next === rgbOn && !next) return;
     rgbOn = next;
     root.classList.toggle("is-rgb", rgbOn);
-    if (rgbOn) { wrapAll(); burst(from); E.toast(matchMedia("(pointer:coarse)").matches ? "Color mode on. Drag across the words." : "Color mode on. Move across the words."); }
+    if (rgbOn) { wrapAll(); burst(from); E.toast(COARSE ? "Color mode on. Drag across the words." : "Color mode on. Move across the words."); }
     else { lastHit = null; unwrap(); }
     emit();
   }
@@ -257,23 +319,27 @@ function install(): Eggs {
     var ox = br.left + br.width / 2, oy = br.top + br.height / 2, max = 0;
     var ring = document.createElement("div"); ring.className = "rgb-ring"; ring.style.left = ox + "px"; ring.style.top = oy + "px"; document.body.appendChild(ring);
     setTimeout(function () { ring.remove(); }, 1900);
+    /* read every position first, then write, so the wave costs one layout instead of one per letter */
+    var hits = [];
     document.querySelectorAll(".rl").forEach(function (s) {
-      var r = s.getBoundingClientRect(); if (r.bottom < -200 || r.top > innerHeight + 200) return;
+      var r = s.getBoundingClientRect(); if (r.bottom < -200 || r.top > innerHeight + 200 || (!r.width && !r.height)) return;
       var d = Math.hypot(r.left + r.width / 2 - ox, r.top + r.height / 2 - oy); if (d > max) max = d;
-      var c = 1 + (Math.floor(d / 70) % 6); s.style.setProperty("--d", (d * 0.55) + "ms"); s.style.setProperty("--wc", "var(--rgb" + c + ")");
-      s.classList.remove("wave"); void s.offsetWidth; s.classList.add("wave");
+      hits.push([s, d]);
     });
+    hits.forEach(function (h) { var c = 1 + (Math.floor(h[1] / 70) % 6); h[0].style.setProperty("--d", (h[1] * 0.55) + "ms"); h[0].style.setProperty("--wc", "var(--rgb" + c + ")"); h[0].classList.remove("wave"); });
+    void document.body.offsetWidth;
+    hits.forEach(function (h) { h[0].classList.add("wave"); });
     setTimeout(function () { document.querySelectorAll(".rl.wave").forEach(function (s) { s.classList.remove("wave"); }); }, max * 0.55 + 1800);
   }
-  document.addEventListener("pointermove", rgbMove);
+  document.addEventListener("pointermove", rgbMove, { passive: true });
   document.addEventListener("touchmove", function (e) { if (rgbOn && e.touches[0]) rgbMove(e.touches[0]); }, { passive: true });
   document.addEventListener("touchstart", function (e) { if (rgbOn && e.touches[0]) rgbMove(e.touches[0]); }, { passive: true });
 
-  /* route change (client-side navigation): drop the x-ray (layout changed), re-wrap new text for color mode */
+  /* route change (client-side navigation): drop the x-ray (layout changed); color mode re-wraps via its observer, this is a safety pass */
   E.routeChange = function () {
     if (E._layer && !E._layer.closed) E._layer.close();
     if (viewOn) view(false);
-    if (rgbOn) { RECS = RECS.filter(function (r) { return r.host.isConnected; }); wrapAll(); }
+    if (rgbOn) { RECS.forEach(function (r) { if (!r.rt.isConnected) dropRec(r); }); wrapIn(document.body); }
   };
 
   installIcons(E);
@@ -585,7 +651,17 @@ function installMirror(E) {
       var W = cv.width, H = cv.height; if (!W) { raf = requestAnimationFrame(frame); return; }
       var t = (performance.now() - T0) / 1000;
       if (mode === 3) {
-        g.save(); g.globalAlpha = first ? 1 : RM ? 0.5 : 0.13; g.filter = "grayscale(1) contrast(1.15) brightness(1.05)"; drawSrc(g, W, H); g.restore(); first = false;
+        /* motion blur: long feedback trails that drift outward and shift hue as they fade */
+        var hueDeg = RM ? 0 : (t * 140) % 360;
+        g.save();
+        if (!first && !RM) {
+          var zx = W * 0.006, zy = H * 0.006;
+          g.globalAlpha = 0.94; g.drawImage(cv, -zx, -zy, W + zx * 2, H + zy * 2);
+          g.globalAlpha = 1; g.fillStyle = "rgba(0,0,0,.04)"; g.fillRect(0, 0, W, H);
+        }
+        g.globalAlpha = first ? 1 : RM ? 0.5 : 0.1;
+        g.filter = "grayscale(1) sepia(1) saturate(5) hue-rotate(" + hueDeg + "deg) contrast(1.2) brightness(1.15)";
+        drawSrc(g, W, H); g.restore(); first = false;
       } else {
         var sw = mode === 2 ? 120 : mode === 1 ? 180 : 260, sh = Math.round(sw * H / W);
         if (src.width !== sw || src.height !== sh) { src.width = sw; src.height = sh; prev = null; }
