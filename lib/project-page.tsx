@@ -146,18 +146,18 @@ export async function ProjectDetailPage({
 
   if (p.caseStudy) {
     return (
-      <>
+      <div className="page-root">
         <JsonLd data={projectJsonLd(p, next)} />
         <Header />
         <MobileNav />
         <CaseStudy project={p} caseStudy={p.caseStudy} next={next} />
         <Footer />
-      </>
+      </div>
     );
   }
 
   return (
-    <>
+    <div className="page-root">
       <JsonLd data={projectJsonLd(p, next)} />
       <Header />
       <MobileNav />
@@ -358,6 +358,6 @@ export async function ProjectDetailPage({
         </section>
       </main>
       <Footer />
-    </>
+    </div>
   );
 }

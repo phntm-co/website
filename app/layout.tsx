@@ -72,7 +72,7 @@ const websiteJsonLd = {
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
-    <html lang="en" className="reveal-ready" suppressHydrationWarning>
+    <html lang="en" className="reveal-ready" data-scroll-behavior="smooth" suppressHydrationWarning>
       <body suppressHydrationWarning>
         <JsonLd data={[organizationJsonLd, websiteJsonLd]} />
         {isGaEnabled() ? (

@@ -95,6 +95,9 @@ p { margin: 0; text-wrap: pretty; }
 .lede { font-size: var(--fs-lede); line-height: 1.45; font-weight: 500; letter-spacing: -0.012em; color: var(--ink-2); }
 
 /* LAYOUT */
+/* One block per page: Next.js scrolls to the top of the page's first box on navigation. With
+   a bare fragment it measured the off-screen mobile nav and scrolled the footer into view. */
+.page-root { display: block; }
 .wrap { max-width: var(--maxw); margin: 0 auto; padding-inline: var(--gutter); }
 .section { padding-block: clamp(40px, 6vw, 88px); }
 .section--tight { padding-block: clamp(26px, 4vw, 56px); }
