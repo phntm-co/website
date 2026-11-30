@@ -45,7 +45,7 @@ export default function HomePage() {
   );
 
   return (
-    <>
+    <div className="page-root">
       <Header />
       <MobileNav />
       <main>
@@ -188,6 +188,6 @@ export default function HomePage() {
         </section>
       </main>
       <Footer />
-    </>
+    </div>
   );
 }

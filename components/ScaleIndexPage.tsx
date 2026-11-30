@@ -32,7 +32,7 @@ export function ScaleIndexPage({ scale }: { scale: Scale }) {
   const copy = SCALE_COPY[scale];
 
   return (
-    <>
+    <div className="page-root">
       <Header />
       <MobileNav />
       <main>
@@ -99,6 +99,6 @@ export function ScaleIndexPage({ scale }: { scale: Scale }) {
         </section>
       </main>
       <Footer />
-    </>
+    </div>
   );
 }

@@ -19,7 +19,7 @@ export const metadata: Metadata = {
 
 export default function WorkPage() {
   return (
-    <>
+    <div className="page-root">
       <Header />
       <MobileNav />
       <main>
@@ -51,6 +51,6 @@ export default function WorkPage() {
         </section>
       </main>
       <Footer />
-    </>
+    </div>
   );
 }
