@@ -135,7 +135,8 @@ export function Footer({ hideCta = false }: { variant?: "default" | "dark"; hide
           onClick={() => setDeck((d) => !d)}
         >
           <span className="fo2-tog__l">
-            Five easter eggs are hidden across this site. Find them all.
+            <span>Five easter eggs are hidden across this site.</span>{" "}
+            <span>Find them all.</span>
           </span>
           <span className="fo2-tog__r">
             <span className="fo-found">
