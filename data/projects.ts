@@ -3251,11 +3251,53 @@ export const partners = [
 
 export const openRoles = [
   {
-    title: "Technical Director",
+    title: "Head of Hospitality",
     location: "Remote / US",
     type: "Contract",
     mailto:
-      "mailto:careers@phntm.com?subject=PHNTM%20Application%3A%20Technical%20Director",
+      "mailto:careers@phntm.com?subject=PHNTM%20Application%3A%20Head%20of%20Hospitality",
+  },
+  {
+    title: "AI Tools Director",
+    location: "Remote / US",
+    type: "Contract",
+    mailto:
+      "mailto:careers@phntm.com?subject=PHNTM%20Application%3A%20AI%20Tools%20Director",
+  },
+  {
+    title: "Business Affairs Coordinator",
+    location: "Remote / US",
+    type: "Contract",
+    mailto:
+      "mailto:careers@phntm.com?subject=PHNTM%20Application%3A%20Business%20Affairs%20Coordinator",
+  },
+  {
+    title: "Marketing Director",
+    location: "Remote / US",
+    type: "Contract",
+    mailto:
+      "mailto:careers@phntm.com?subject=PHNTM%20Application%3A%20Marketing%20Director",
+  },
+  {
+    title: "HR Director",
+    location: "Remote / US",
+    type: "Contract",
+    mailto:
+      "mailto:careers@phntm.com?subject=PHNTM%20Application%3A%20HR%20Director",
+  },
+  {
+    title: "Executive Producers",
+    location: "Remote / US",
+    type: "Contract",
+    mailto:
+      "mailto:careers@phntm.com?subject=PHNTM%20Application%3A%20Executive%20Producers",
+  },
+  {
+    title: "Client Services Leads",
+    location: "Remote / US",
+    type: "Contract",
+    mailto:
+      "mailto:careers@phntm.com?subject=PHNTM%20Application%3A%20Client%20Services%20Leads",
   },
   {
     title: "Interactive Director",
@@ -3263,33 +3305,6 @@ export const openRoles = [
     type: "Contract",
     mailto:
       "mailto:careers@phntm.com?subject=PHNTM%20Application%3A%20Interactive%20Director",
-  },
-  {
-    title: "AI Director",
-    location: "Remote / US",
-    type: "Contract",
-    mailto: "mailto:careers@phntm.com?subject=PHNTM%20Application%3A%20AI%20Director",
-  },
-  {
-    title: "Experiential Producers",
-    location: "Remote / US",
-    type: "Contract",
-    mailto:
-      "mailto:careers@phntm.com?subject=PHNTM%20Application%3A%20Experiential%20Producers",
-  },
-  {
-    title: "Vectorworks Draftsmen",
-    location: "Remote / US",
-    type: "Contract",
-    mailto:
-      "mailto:careers@phntm.com?subject=PHNTM%20Application%3A%20Vectorworks%20Draftsmen",
-  },
-  {
-    title: "2D Design Director",
-    location: "Remote / US",
-    type: "Contract",
-    mailto:
-      "mailto:careers@phntm.com?subject=PHNTM%20Application%3A%202D%20Design%20Director",
   },
 ];
 
