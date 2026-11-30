@@ -49,7 +49,8 @@ function Portal({ className = "" }: { className?: string }) {
 }
 
 // `variant` is accepted for backwards compatibility; the footer is always dark.
-export function Footer(_props: { variant?: "default" | "dark" } = {}) {
+// `hideCta` drops the headline + email (the Contact page already leads with them).
+export function Footer({ hideCta = false }: { variant?: "default" | "dark"; hideCta?: boolean } = {}) {
   const [E, state] = useEggs();
   const [deck, setDeck] = useState(false);
   const rootRef = useRef<HTMLElement>(null);
@@ -115,12 +116,16 @@ export function Footer(_props: { variant?: "default" | "dark" } = {}) {
   return (
     <footer ref={rootRef} className={`eg-foot fo${deck ? " is-deck" : ""}`}>
       <div className="wrap">
-        <h2 className="eg-foot__cta" data-rgb>
-          Tell us what you&apos;re working on.
-        </h2>
-        <a className="mono eg-foot__mail" href="mailto:hello@phntm.com">
-          hello@phntm.com
-        </a>
+        {!hideCta && (
+          <>
+            <h2 className="eg-foot__cta" data-rgb>
+              Tell us what you&apos;re working on.
+            </h2>
+            <a className="mono eg-foot__mail" href="mailto:hello@phntm.com">
+              hello@phntm.com
+            </a>
+          </>
+        )}
 
         <button
           className="fo2-tog mono"

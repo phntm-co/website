@@ -4,12 +4,12 @@ import { ScaleIndexPage } from "@/components/ScaleIndexPage";
 export const metadata: Metadata = {
   title: "Venues",
   description:
-    "Experience venues where PHNTM runs the technology that delivers night after night.",
+    "Spaces built for live experiences, with the lighting, video, and technical systems to support them.",
   alternates: { canonical: "/venues" },
   openGraph: {
     title: "Venues · PHNTM",
     description:
-      "Experience venues where PHNTM runs the technology that delivers night after night.",
+      "Spaces built for live experiences, with the lighting, video, and technical systems to support them.",
     url: "/venues",
     type: "website",
   },

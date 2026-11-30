@@ -299,3 +299,4 @@ html.egl-open{overflow:hidden}
   .eg-portal__i,.live{animation:none}
   .egl{animation:none}
 }
+.fo .wrap > .fo2-tog:first-child { margin-top:0; }
