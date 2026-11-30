@@ -111,12 +111,12 @@ export default function AboutPage() {
           </div>
         </section>
 
-        <section className="band band-dark why">
+        <section className="band why why--light">
           <svg
             className="burst"
             viewBox="492 68 556 346"
             fill="none"
-            stroke="#f4f1ea"
+            stroke="currentColor"
             strokeWidth="2.2"
             strokeLinecap="round"
             aria-hidden="true"
@@ -160,7 +160,7 @@ export default function AboutPage() {
               <span>Why we do it</span>
               <span
                 className="rule"
-                style={{ background: "var(--night-hair)" }}
+                style={{ background: "var(--hair)" }}
               ></span>
               <span>Our Point of View</span>
             </div>
@@ -182,12 +182,6 @@ export default function AboutPage() {
             <span>Work with us</span>
             <span className="r">Open roles</span>
           </div>
-          <p className="lede about-careers" data-reveal>
-            We work with people across design, production, content, and
-            technology. Explore our current openings, or send an introduction
-            and examples of your work to{" "}
-            <a href="mailto:careers@phntm.com">careers@phntm.com</a>.
-          </p>
           <div className="roles">
             {openRoles.map((role) => (
               <a
