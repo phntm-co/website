@@ -56,6 +56,7 @@ export default function HomePage() {
               Est. 2018
             </div>
           </div>
+          <Reel videoId="1099088752" hash="d5befdf3a1" />
           <div className="home-hero__intro" data-reveal data-reveal-d="1">
             <p className="lede home-hero__lede">
               We create live shows, brand experiences, festivals, and the spaces
@@ -71,7 +72,6 @@ export default function HomePage() {
               </Link>
             </div>
           </div>
-          <Reel videoId="1099088752" hash="d5befdf3a1" />
         </section>
 
         <section
