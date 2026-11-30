@@ -16,14 +16,6 @@ export const metadata: Metadata = {
   },
 };
 
-const ICONS = [
-  "icon-ppp-white.png",
-  "icon-arrows-white.png",
-  "icon-globe-white.png",
-  "icon-cluster-white.png",
-  "icon-star-white.png",
-  "icon-portal-white.png",
-];
 
 export default function ContactPage() {
   return (
@@ -31,6 +23,8 @@ export default function ContactPage() {
       <Header variant="dark" />
       <MobileNav variant="dark" />
       <main className="contact band band-dark">
+        {/* The quiet PHNTM pattern drifting slowly, as on the PHNTM HQ app selector. */}
+        <div className="contact__pattern" aria-hidden="true" />
         <div className="contact__in">
           <div className="contact__col">
             <div className="eyebrow" data-reveal>
@@ -40,26 +34,15 @@ export default function ContactPage() {
             <h1 className="contact__h" data-reveal>
               Tell us what you&apos;re working on.
             </h1>
-            <p className="lede contact__lede" data-reveal data-reveal-d="1">
-              Share the idea, the location, and the timing. Whether you&apos;re
-              starting with a brief or still figuring it out, we&apos;d like to
-              hear about it.
-            </p>
             <a className="btn contact__mail" href="mailto:hello@phntm.com" data-reveal data-reveal-d="1">
               Email hello@phntm.com <span className="arw">→</span>
             </a>
 
-            <div className="contact__more">
-              <div className="contact__work" data-reveal>
-                <h2 className="contact__h2">Work with us</h2>
-                <p>
-                  For roles and freelance opportunities, see our{" "}
-                  <Link href="/about#careers">openings</Link> or email{" "}
-                  <a href="mailto:careers@phntm.com">careers@phntm.com</a> with a
-                  short introduction and examples of your work.
-                </p>
-              </div>
-              <nav className="contact__links mono" aria-label="Elsewhere" data-reveal>
+            <div className="contact__more" data-reveal>
+              <Link className="contact__work" href="/about#careers">
+                Work with us <span className="arw">→</span>
+              </Link>
+              <nav className="contact__links mono" aria-label="Elsewhere">
                 <a href="https://www.instagram.com/phntm/" target="_blank" rel="noopener noreferrer">
                   Instagram
                 </a>
@@ -67,23 +50,10 @@ export default function ContactPage() {
                   LinkedIn
                 </a>
                 <a href="https://open.spotify.com/user/31m5yidlwkpej4whlmusas66e4om" target="_blank" rel="noopener noreferrer">
-                  Listen to our playlists
+                  Frequencies
                 </a>
               </nav>
             </div>
-          </div>
-          <div
-            className="contact-icons"
-            data-reveal
-            data-reveal-d="1"
-            aria-hidden="true"
-          >
-            {ICONS.map((icon) => (
-              <span key={icon}>
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={`/brand/${icon}`} alt="" />
-              </span>
-            ))}
           </div>
         </div>
       </main>
