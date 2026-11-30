@@ -66,7 +66,7 @@ export default function AboutPage() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               className="portal"
-              src="/brand/portal-centered.svg"
+              src="/brand/portal-t.svg"
               alt=""
             />
             <div className="portal-stage__scrim"></div>

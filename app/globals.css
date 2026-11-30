@@ -706,8 +706,8 @@ html.reveal-done [data-reveal] { opacity: 1 !important; transform: none !importa
 .about-hero .lede { margin-top: clamp(26px,3vw,36px); max-width: 52ch; }
 
 .portal-stage { position: relative; overflow: hidden; padding: 0; background: #0c0b09; }
-.portal-stage__media { position: relative; width: 100%; height: clamp(360px, 46vw, 560px); display: grid; place-items: center; overflow: hidden; }
-.portal-stage .portal { position: absolute; top: 50%; left: 50%; height: 720%; width: auto; aspect-ratio: 1 / 1; transform: translate(-50%, -50%) rotate(0deg); transform-origin: center center; opacity: 0.92; pointer-events: none; max-width: none; }
+.portal-stage__media { position: relative; width: 100%; height: clamp(360px, 46vw, 560px); display: grid; place-items: center; overflow: hidden; container-type: size; }
+.portal-stage .portal { position: absolute; top: 50%; left: 50%; width: 160%; width: calc(hypot(100cqw, 100cqh) * 1.05); height: auto; aspect-ratio: 1 / 1; transform: translate(-50%, -50%) rotate(0deg); transform-origin: center center; opacity: 0.92; pointer-events: none; max-width: none; }
 @media (prefers-reduced-motion: no-preference) {
   .portal-stage .portal { animation: portal-spin 150s linear infinite; }
 }
