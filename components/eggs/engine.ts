@@ -647,45 +647,101 @@ function installMirror(E) {
       else ctx.drawImage(video, c[0], c[1], c[2], c[3]);
       ctx.restore();
     }
+    /* brand Color Mode palette, used for motion trails and particle sparks */
+    var PAL = [[242, 165, 142], [240, 208, 138], [169, 199, 154], [147, 209, 200], [169, 184, 240], [212, 168, 222]];
+    function pal(u) { u = ((u % 6) + 6) % 6; var k = Math.floor(u), f = u - k, a = PAL[k], b = PAL[(k + 1) % 6]; return [a[0] + (b[0] - a[0]) * f, a[1] + (b[1] - a[1]) * f, a[2] + (b[2] - a[2]) * f]; }
+    /* auto levels: stretch the 2nd–98th percentile of luminance to full range, smoothed across frames */
+    var lvLo = 0, lvHi = 255, hist = new Uint32Array(256);
+    function levels(lum, n) {
+      hist.fill(0); for (var i = 0; i < n; i++) hist[lum[i] | 0]++;
+      var lo = 0, hi = 255, acc = 0, cut = n * 0.02;
+      for (i = 0; i < 256; i++) { acc += hist[i]; if (acc > cut) { lo = i; break; } }
+      acc = 0; for (i = 255; i >= 0; i--) { acc += hist[i]; if (acc > cut) { hi = i; break; } }
+      if (hi - lo < 40) { var m = (hi + lo) / 2; lo = m - 20; hi = m + 20; }
+      var k = first ? 1 : 0.12; lvLo += (lo - lvLo) * k; lvHi += (hi - lvHi) * k;
+    }
+    function lev(l) { var v = (l - lvLo) / Math.max(1, lvHi - lvLo); return v < 0 ? 0 : v > 1 ? 1 : v; }
+    /* motion blur buffers */
+    var gcv = document.createElement("canvas"), gg = gcv.getContext("2d");
+    var tcv = document.createElement("canvas"), tg = tcv.getContext("2d");
+    var mcv = document.createElement("canvas"), mg = mcv.getContext("2d", { willReadFrequently: true }), prevM = null;
+    /* particle sparks */
+    var sparks = [], lastT = performance.now();
     function frame() {
       var W = cv.width, H = cv.height; if (!W) { raf = requestAnimationFrame(frame); return; }
-      var t = (performance.now() - T0) / 1000;
+      var nowT = performance.now(), t = (nowT - T0) / 1000, dt = Math.min(0.05, (nowT - lastT) / 1000); lastT = nowT;
       if (mode === 3) {
-        /* motion blur: long feedback trails that drift outward and shift hue as they fade */
-        var hueDeg = RM ? 0 : (t * 140) % 360;
-        g.save();
-        if (!first && !RM) {
-          var zx = W * 0.006, zy = H * 0.006;
-          g.globalAlpha = 0.94; g.drawImage(cv, -zx, -zy, W + zx * 2, H + zy * 2);
-          g.globalAlpha = 1; g.fillStyle = "rgba(0,0,0,.04)"; g.fillRect(0, 0, W, H);
+        /* motion blur: the image ghosts in grayscale; color appears only in the motion trails */
+        if (gcv.width !== W || gcv.height !== H) { gcv.width = tcv.width = W; gcv.height = tcv.height = H; first = true; }
+        if (first) { gg.fillStyle = "#000"; gg.fillRect(0, 0, W, H); tg.clearRect(0, 0, W, H); prevM = null; }
+        gg.save(); gg.globalAlpha = first ? 1 : RM ? 0.5 : 0.12; gg.filter = "grayscale(1) contrast(1.1) brightness(1.05)"; drawSrc(gg, W, H); gg.restore();
+        var mw = 160, mh = Math.max(1, Math.round(mw * H / W));
+        if (mcv.width !== mw || mcv.height !== mh) { mcv.width = mw; mcv.height = mh; prevM = null; }
+        drawSrc(mg, mw, mh);
+        var mi = mg.getImageData(0, 0, mw, mh), md = mi.data, mn = mw * mh, ml = new Float32Array(mn);
+        for (var i = 0, j = 0; i < mn; i++, j += 4) {
+          var l = md[j] * 0.299 + md[j + 1] * 0.587 + md[j + 2] * 0.114; ml[i] = l;
+          var dv = prevM ? Math.abs(l - prevM[i]) : 0, a = dv < 10 ? 0 : Math.min(1, (dv - 10) / 45);
+          var c = pal(t * 0.35 + (i % mw) / mw * 1.2);
+          md[j] = c[0]; md[j + 1] = c[1]; md[j + 2] = c[2]; md[j + 3] = a * 255;
         }
-        g.globalAlpha = first ? 1 : RM ? 0.5 : 0.1;
-        g.filter = "grayscale(1) sepia(1) saturate(5) hue-rotate(" + hueDeg + "deg) contrast(1.2) brightness(1.15)";
-        drawSrc(g, W, H); g.restore(); first = false;
+        prevM = ml; mg.putImageData(mi, 0, 0);
+        tg.save();
+        tg.globalCompositeOperation = "destination-out"; tg.fillStyle = "rgba(0,0,0," + (RM ? 0.25 : 0.06) + ")"; tg.fillRect(0, 0, W, H);
+        tg.globalCompositeOperation = "source-over"; tg.imageSmoothingEnabled = true; tg.filter = "blur(3px)"; tg.drawImage(mcv, 0, 0, W, H);
+        tg.restore();
+        g.drawImage(gcv, 0, 0);
+        g.globalCompositeOperation = "screen"; g.drawImage(tcv, 0, 0); g.globalCompositeOperation = "source-over";
+        first = false;
       } else {
         var sw = mode === 2 ? 120 : mode === 1 ? 180 : 260, sh = Math.round(sw * H / W);
         if (src.width !== sw || src.height !== sh) { src.width = sw; src.height = sh; prev = null; }
         drawSrc(sg, sw, sh);
         var img = sg.getImageData(0, 0, sw, sh), d = img.data, n = sw * sh, lum = new Float32Array(n);
-        for (var i = 0, j = 0; i < n; i++, j += 4) lum[i] = d[j] * 0.299 + d[j + 1] * 0.587 + d[j + 2] * 0.114;
-        if (mode === 0 || mode === 1) {
+        for (i = 0, j = 0; i < n; i++, j += 4) lum[i] = d[j] * 0.299 + d[j + 1] * 0.587 + d[j + 2] * 0.114;
+        if (mode === 0) {
+          /* infrared: auto-levelled so the false-colour table uses its full range */
+          levels(lum, n);
           for (i = 0, j = 0; i < n; i++, j += 4) {
-            var v = mode === 0 ? Math.min(255, Math.max(0, (lum[i] - 20) * 1.25)) : (Math.sin((lum[i] / 255) * Math.PI * 3.2 + (RM ? 0 : t * 0.8)) * 0.5 + 0.5) * 255;
-            var lt = mode === 0 ? IR : CH, k = (v | 0) * 3; d[j] = lt[k]; d[j + 1] = lt[k + 1]; d[j + 2] = lt[k + 2];
+            var v = Math.pow(lev(lum[i]), 0.8) * 255, k = (v | 0) * 3; d[j] = IR[k]; d[j + 1] = IR[k + 1]; d[j + 2] = IR[k + 2];
+          }
+          sg.putImageData(img, 0, 0);
+          g.imageSmoothingEnabled = true; g.imageSmoothingQuality = "high"; g.drawImage(src, 0, 0, W, H);
+          first = false;
+        } else if (mode === 1) {
+          for (i = 0, j = 0; i < n; i++, j += 4) {
+            var v1 = (Math.sin((lum[i] / 255) * Math.PI * 3.2 + (RM ? 0 : t * 0.8)) * 0.5 + 0.5) * 255, k1 = (v1 | 0) * 3; d[j] = CH[k1]; d[j + 1] = CH[k1 + 1]; d[j + 2] = CH[k1 + 2];
           }
           sg.putImageData(img, 0, 0);
           g.imageSmoothingEnabled = true; g.imageSmoothingQuality = "high"; g.drawImage(src, 0, 0, W, H);
         } else {
+          /* particles: auto-levelled dot field; movement throws off sparks in the brand palette */
+          levels(lum, n);
           g.fillStyle = "#0b0a09"; g.fillRect(0, 0, W, H);
           var cs = W / sw;
           for (var y = 0; y < sh; y++) for (var x = 0; x < sw; x++) {
-            var q = y * sw + x, b = lum[q] / 255, mv = prev ? Math.min(1, Math.abs(lum[q] - prev[q]) / 40) : 0;
-            if (b < 0.08 && mv < 0.1) continue;
-            var jit = RM ? 0 : mv * cs * 2.2;
-            g.fillStyle = mv > 0.25 ? "rgba(255,160,110," + (0.5 + mv * 0.5) + ")" : "rgba(244,241,234," + (0.25 + b * 0.75) + ")";
-            g.beginPath(); g.arc((x + 0.5) * cs + (Math.random() - 0.5) * jit, (y + 0.5) * cs + (Math.random() - 0.5) * jit, Math.max(0.6, b * cs * 0.48), 0, 6.283); g.fill();
+            var q = y * sw + x, b = Math.pow(lev(lum[q]), 0.7), mv = prev ? Math.min(1, Math.abs(lum[q] - prev[q]) / 36) : 0;
+            if (b < 0.06 && mv < 0.1) continue;
+            var cx = (x + 0.5) * cs, cy = (y + 0.5) * cs;
+            if (mv > 0.25) {
+              var pc = pal(t * 0.4 + x / sw * 2);
+              g.fillStyle = "rgba(" + (pc[0] | 0) + "," + (pc[1] | 0) + "," + (pc[2] | 0) + "," + (0.55 + mv * 0.45) + ")";
+              if (!RM && sparks.length < 1800 && Math.random() < mv * 0.22) sparks.push({ x: cx, y: cy, vx: (Math.random() - 0.5) * 160 * mv, vy: -30 - Math.random() * 140 * mv, life: 1, dec: 0.6 + Math.random() * 0.7, c: pc });
+            } else g.fillStyle = "rgba(244,241,234," + (0.35 + b * 0.65) + ")";
+            g.beginPath(); g.arc(cx, cy, Math.max(0.8, b * cs * 0.56 + mv * cs * 0.2), 0, 6.283); g.fill();
           }
-          prev = lum;
+          if (sparks.length) {
+            g.globalCompositeOperation = "lighter";
+            sparks = sparks.filter(function (s) {
+              s.life -= s.dec * dt; if (s.life <= 0) return false;
+              s.x += s.vx * dt; s.y += s.vy * dt; s.vx *= 0.985; s.vy -= 25 * dt;
+              g.fillStyle = "rgba(" + (s.c[0] | 0) + "," + (s.c[1] | 0) + "," + (s.c[2] | 0) + "," + s.life + ")";
+              g.beginPath(); g.arc(s.x, s.y, 1 + s.life * cs * 0.35, 0, 6.283); g.fill();
+              return true;
+            });
+            g.globalCompositeOperation = "source-over";
+          }
+          prev = lum; first = false;
         }
       }
       raf = requestAnimationFrame(frame);
