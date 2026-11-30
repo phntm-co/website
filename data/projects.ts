@@ -205,24 +205,40 @@ const _projectsRaw: Project[] = [
     name: "USMNT WC26 Roster Reveal",
     client: "US Soccer",
     scale: "moments",
-    venue: "Brooklyn · Broadcast",
+    venue: "Pier 17 · New York",
     year: "2026",
     yearLabel: "’26",
     scope: "U.S. Soccer · Broadcast",
     heroImage: "/photos/usmnt-roster-reveal.jpg",
-    heroImageAlt: "USMNT WC26 Roster Reveal at the Brooklyn waterfront",
+    heroImageAlt: "USMNT WC26 Roster Reveal on the Pier 17 rooftop, New York",
     heroImagePosition: "center 78%",
     outcome:
-      "The U.S. men's national team roster for a home World Cup, revealed live to 2.7 million people at once.",
+      "Event production and staging for U.S. Soccer's roster reveal on the Pier 17 rooftop.",
     caseStudy: {
       title: "USMNT World Cup 2026 Roster Reveal",
-      lede: "The U.S. men's national team roster for a home World Cup, revealed live to 2.7 million people at once.",
-      eyebrowRight: "Live on FOX Sports",
+      lede: "Production and staging for the U.S. men's World Cup roster reveal, broadcast live from New York's Pier 17.",
+      eyebrowRight: "Pier 17 · New York",
       meta: [
-        { key: "Client", value: "US Soccer" },
-        { key: "Scale", value: "Moments" },
-        { key: "Broadcast", value: "FOX Sports" },
-        { key: "Year", value: "2026" },
+        {
+          key: "Client",
+          value: "U.S. Soccer",
+        },
+        {
+          key: "Location",
+          value: "Pier 17 rooftop, Manhattan, New York",
+        },
+        {
+          key: "Date",
+          value: "May 26, 2026",
+        },
+        {
+          key: "Broadcaster",
+          value: "FOX",
+        },
+        {
+          key: "Services",
+          value: "Event production · Technical drawings · Staging and scenic · Print production · Site operations · Stage management",
+        },
       ],
       // hero image was shot at 1077:876, preserve the framing
       heroAspectRatio: "1077 / 876",
@@ -232,19 +248,12 @@ const _projectsRaw: Project[] = [
       sections: [
         {
           kind: "block",
-          label: "01 · The moment",
+          label: "",
           prose: [
             {
               size: "big",
               runs: [
-                "The 2026 World Cup is on home soil, and the roster reveal was the moment the country met the team.",
-              ],
-            },
-            {
-              runs: [
-                "US Soccer made it broadcast television: ",
-                { type: "hl", text: "live on FOX Sports, presented by Google" },
-                ", with a performance by Gunna.",
+                "U.S. Soccer revealed its 2026 men's World Cup roster on the roof of Pier 17, with fans in front of the stage and the Brooklyn Bridge behind it. We handled event production and site operations for the afternoon, which included a fan program and a live broadcast on FOX.",
               ],
             },
           ],
@@ -274,19 +283,16 @@ const _projectsRaw: Project[] = [
         },
         {
           kind: "block",
-          label: "02 · End to end",
+          label: "",
           prose: [
             {
-              size: "big",
               runs: [
-                "M+C Saatchi brought in PHNTM to produce the event and run it on the ground.",
+                "Working from U.S. Soccer and its agency's creative direction, we developed the technical drawings and built the staging and scenic elements. Players walked out through fabric tunnels onto a white riser. Our work also included camera platforms, host positions, printed graphics, and signs across the roof and entrance areas.",
               ],
             },
             {
               runs: [
-                "PHNTM handled it end to end: creative production, print, fabrication, AV, and site operations, then integrated directly with US Soccer and FOX Sports to ",
-                { type: "hl", text: "take it live to air" },
-                ".",
+                "Before the reveal, fans could make custom T-shirts and try a ball-control game. We coordinated the build, power, crews, and site setup, then managed the stage in communication with FOX and U.S. Soccer throughout the one-hour broadcast.",
               ],
             },
           ],
@@ -309,12 +315,6 @@ const _projectsRaw: Project[] = [
             alt: "A Roster Reveal 2026 scarf held up against the city skyline",
           },
         },
-        {
-          kind: "stat",
-          num: "2.7M",
-          unit: ".",
-          caption: "People watched the reveal live, at once.",
-        },
       ],
     },
   },
@@ -329,33 +329,38 @@ const _projectsRaw: Project[] = [
     heroImage: "/photos/fanatics-live/hero.jpg",
     heroImageAlt: "Fanatics Live, live shopping built for sports fans",
     outcome:
-      "From 1,100 followers to over 150,000 in under a year.",
+      "Social strategy and daily content for Fanatics Live, built from the sports-card community's livestreams and stories.",
     caseStudy: {
       title: "Fanatics Live Social Campaigns",
-      lede: "From 1,100 followers to over 150,000 in under a year.",
+      lede: "Daily clips, graphics, and campaigns brought moments from Fanatics Live's sports-card streams to its social channels.",
       eyebrowRight: "Social · Fanatics Live",
       meta: [
-        { key: "Client", value: "Fanatics Live" },
-        { key: "Scale", value: "Moments" },
-        { key: "Channel", value: "Social" },
-        { key: "Year", value: "2024" },
+        {
+          key: "Client",
+          value: "Fanatics Live",
+        },
+        {
+          key: "Channels",
+          value: "Instagram · X · TikTok",
+        },
+        {
+          key: "Dates",
+          value: "August 2023–April 2024",
+        },
+        {
+          key: "Services",
+          value: "Social strategy · Content editing · Graphic design · Publishing · Community management · Performance reporting",
+        },
       ],
       sections: [
         {
           kind: "block",
-          label: "01 · The challenge",
+          label: "",
           prose: [
             {
               size: "big",
               runs: [
-                "Fanatics Live was a new name in a crowded space: live shopping built for sports fans.",
-              ],
-            },
-            {
-              runs: [
-                "The account started at ",
-                { type: "hl", text: "1,100 followers" },
-                ", with everything still to prove.",
+                "Fanatics Live is a live-shopping app for sports cards and collectibles. From August 2023 to April 2024, PHNTM worked with its marketing team on social strategy, daily content, posting, and community management across Instagram, X, and TikTok.",
               ],
             },
           ],
@@ -374,19 +379,11 @@ const _projectsRaw: Project[] = [
         },
         {
           kind: "block",
-          label: "02 · The model",
+          label: "",
           prose: [
             {
-              size: "big",
               runs: [
-                "PHNTM built a lean team that owned the full pipeline, embedded inside the Fanatics and Fanatics Live marketing team, close enough to operate as one group.",
-              ],
-            },
-            {
-              runs: [
-                "Build, shoot, edit, post. All in-house, all cut into live moments while they still mattered. In under a year the account went from ",
-                { type: "hl", text: "1,100 followers to more than 150,000" },
-                ".",
+                "Much of the content began on the app. We edited live card-opening streams into short clips, adding captions and graphics for social. Alongside those highlights, we developed product-drop campaigns, profiles of card sellers, and an illustrated guide explaining how the app works. A shared content calendar and weekly reporting kept the work connected to Fanatics Live's priorities.",
               ],
             },
           ],
@@ -420,22 +417,14 @@ const _projectsRaw: Project[] = [
         },
         {
           kind: "block",
-          label: "03 · Embedded",
+          label: "",
           prose: [
             {
-              size: "big",
               runs: [
-                "By the end, the work was far enough inside the business that part of the PHNTM team moved in-house at Fanatics.",
+                "During a period that also included paid campaigns, the Instagram account grew from 18,187 followers in the September 8, 2023 weekly report to 26,260 in the November 6 report, an increase of about 44%.",
               ],
             },
           ],
-        },
-        {
-          kind: "stat",
-          num: "150K",
-          unit: "+",
-          caption:
-            "Followers in under a year, up from 1,100 at the start.",
         },
       ],
     },
@@ -445,23 +434,43 @@ const _projectsRaw: Project[] = [
     name: "GQ Super Bowl Party",
     client: "GQ Sports · FARFETCH",
     scale: "moments",
-    venue: "Nomad Library · Las Vegas",
+    venue: "NoMad Library · Las Vegas",
     year: "2024",
     yearLabel: "’24",
     scope: "Super Bowl LVIII · Las Vegas",
     heroImage: "/photos/gq-super-bowl.webp",
     heroImageAlt: "GQ Super Bowl Party, DJ set in a library lounge",
     outcome:
-      "One party on the most crowded weekend in entertainment, and the right people came.",
+      "Scenic design and event production for GQ Sports and FARFETCH's Super Bowl party at the NoMad Library.",
     caseStudy: {
       title: "GQ x FARFETCH Super Bowl Party",
-      lede: "One party on the most crowded weekend in entertainment, and the right people came.",
-      eyebrowRight: "Super Bowl LVIII · Las Vegas",
+      lede: "A party for GQ Sports and FARFETCH, with a mirrored photo entrance and a carved ice bottle at the bar.",
+      eyebrowRight: "NoMad Library · Las Vegas",
       meta: [
-        { key: "Client", value: "GQ Sports · FARFETCH" },
-        { key: "Scale", value: "Moments" },
-        { key: "Venue", value: "Nomad Library" },
-        { key: "Year", value: "2024" },
+        {
+          key: "Client",
+          value: "GQ Sports",
+        },
+        {
+          key: "Presenting partner",
+          value: "FARFETCH",
+        },
+        {
+          key: "Location",
+          value: "NoMad Library, Park MGM, Las Vegas",
+        },
+        {
+          key: "Date",
+          value: "February 9, 2024",
+        },
+        {
+          key: "Services",
+          value: "Scenic design and fabrication coordination · Florals and decor · Lighting and AV · Event production",
+        },
+        {
+          key: "Collaborators",
+          value: "Condé Nast / GQ · FARFETCH · 1800 Tequila · Park MGM / NoMad",
+        },
       ],
       heroImage: "/photos/gq-super-bowl/hero.jpg",
       heroImageAlt:
@@ -469,19 +478,12 @@ const _projectsRaw: Project[] = [
       sections: [
         {
           kind: "block",
-          label: "01 · The weekend",
+          label: "",
           prose: [
             {
               size: "big",
               runs: [
-                "Super Bowl LVIII weekend in Las Vegas is the most competitive few days on the events calendar.",
-              ],
-            },
-            {
-              runs: [
-                "Every brand throws a party, and all of them fight for the same guests and the same attention. GQ Sports and FARFETCH wanted theirs to be ",
-                { type: "hl", text: "the one people actually showed up to." },
-                " PHNTM produced it, at the Nomad Library.",
+                "GQ Sports and FARFETCH hosted their Super Bowl LVIII party at the NoMad Library in Las Vegas on February 9, 2024. PHNTM designed and produced the event's scenic elements, decor, lighting, and AV within the library's existing wood-paneled interior.",
               ],
             },
           ],
@@ -492,24 +494,21 @@ const _projectsRaw: Project[] = [
           alt: "The DJ booth in the wood-panelled library, the room moving",
           caption: {
             index: "02",
-            text: "The Nomad Library, turned into a GQ room for the night.",
+            text: "The NoMad Library, turned into a GQ room for the night.",
           },
         },
         {
           kind: "block",
-          label: "02 · What PHNTM ran",
+          label: "",
           prose: [
             {
-              size: "big",
               runs: [
-                "PHNTM ran the whole event: the design and layout, the step-and-repeat, the photo moments, the florals, and the AV.",
+                "At the entrance, angled mirrors, slate-effect panels, and light strips framed the GQ Sports and FARFETCH logos for guest photos. Inside, tall floral arrangements dressed the room, while a carved 1800 Tequila bottle made of ice anchored a separate bar.",
               ],
             },
             {
               runs: [
-                "All built to ",
-                { type: "hl", text: "look like GQ, not just another Vegas party." },
-                " Travis Scott, Offset, Vic Mensa, Odell Beckham Jr., and players from across the NFL came through. GQ Sports and Vogue covered it.",
+                "The library was serving dinner before the party, so the production was staged in an adjoining room and installed before the 11 PM opening. GQ managed the venue relationship, guest list, talent, and photography; PHNTM coordinated the physical production, suppliers, and crew.",
               ],
             },
           ],
@@ -532,7 +531,7 @@ const _projectsRaw: Project[] = [
           alt: "Two guests throw up peace signs in the crowd",
           caption: {
             index: "05",
-            text: "The right room: athletes, artists, and the people GQ wanted there.",
+            text: "Guests at the GQ x FARFETCH party.",
           },
         },
         {
@@ -546,12 +545,6 @@ const _projectsRaw: Project[] = [
             alt: "Bowls of mac and cheese passed on a tray",
           },
         },
-        {
-          kind: "stat",
-          num: "500",
-          unit: ".",
-          caption: "Guests in the room, on the most crowded weekend of the year.",
-        },
       ],
     },
   },
@@ -560,22 +553,35 @@ const _projectsRaw: Project[] = [
     name: "Rabbit r1 Keynote",
     client: "Rabbit",
     scale: "moments",
-    venue: "CES 2024 · Los Angeles",
+    venue: "Los Angeles",
     year: "2024",
     yearLabel: "’24",
-    scope: "CES 2024 · Los Angeles",
+    scope: "Product keynote · CES 2024",
     heroImage: "/photos/rabbit-r1.jpg",
     heroImageAlt: "Rabbit r1 device held in hand",
     outcome:
-      "A startup's product keynote, watched nearly 15 million times in its first week.",
+      "A filmed launch keynote for the Rabbit r1, produced in Los Angeles for CES 2024.",
     caseStudy: {
-      lede: "A startup's product keynote, watched nearly 15 million times in its first week.",
-      eyebrowRight: "CES 2024 · Los Angeles",
+      title: "Rabbit r1 Keynote",
+      lede: "A filmed product keynote introducing the Rabbit r1, recorded in Los Angeles for CES 2024.",
+      eyebrowRight: "Product keynote · CES 2024",
       meta: [
-        { key: "Client", value: "Rabbit" },
-        { key: "Scale", value: "Moments" },
-        { key: "Format", value: "Product Keynote" },
-        { key: "Year", value: "2024" },
+        {
+          key: "Client",
+          value: "Rabbit",
+        },
+        {
+          key: "Location",
+          value: "Los Angeles, for CES 2024",
+        },
+        {
+          key: "Date",
+          value: "January 2024",
+        },
+        {
+          key: "Services",
+          value: "Keynote production · LED stage and playback · Multicamera filming · Editing · Presentation consulting",
+        },
       ],
       heroImage: "/photos/rabbit-r1/hero.jpg",
       heroImageAlt:
@@ -583,18 +589,12 @@ const _projectsRaw: Project[] = [
       sections: [
         {
           kind: "block",
-          label: "01 · The brief",
+          label: "",
           prose: [
             {
               size: "big",
               runs: [
-                "Rabbit was a small company launching the r1, an AI device, at CES 2024, the most crowded week on the tech calendar.",
-              ],
-            },
-            {
-              runs: [
-                "It needed a keynote that could stand next to the biggest names in the building. ",
-                { type: "hl", text: "PHNTM conceived and produced the whole thing." },
+                "Rabbit introduced its r1 handheld AI device with a filmed keynote released for CES 2024. PHNTM produced the presentation in Los Angeles, where CEO Jesse Lyu demonstrated the device in front of an LED wall.",
               ],
             },
           ],
@@ -616,18 +616,16 @@ const _projectsRaw: Project[] = [
         },
         {
           kind: "block",
-          label: "02 · On the volume",
+          label: "",
           prose: [
             {
-              size: "big",
               runs: [
-                "PHNTM built the keynote on its own LED volume, with the motion graphics and product visuals running across the wall as CEO Jesse Lyu walked through the device.",
+                "We handled the stage, screen playback, filming and edit, and advised on the script and presentation. Graphics played behind Jesse as he spoke, so the speaker and background were recorded together. The setup also let him display his laptop on the wall for demonstrations.",
               ],
             },
             {
               runs: [
-                "A multi-cam shoot with Steadicam kept the long-form program moving, and PHNTM advised on the script and performance to hold attention the whole way through. ",
-                { type: "hl", text: "Concept to filmed keynote in 30 days, with a 48-hour post turnaround." },
+                "We lit the stage and filmed the keynote in one day on January 3. Multiple cameras and a Steadicam provided different views of the presentation, giving the edit a way to move between the speaker, product and demonstrations.",
               ],
             },
           ],
@@ -657,18 +655,12 @@ const _projectsRaw: Project[] = [
           },
         },
         {
-          kind: "stat",
-          num: "14.8M",
-          unit: ".",
-          caption: "Views in the first week. 10.5M on X, 4.3M on YouTube.",
-        },
-        {
           kind: "bleed",
           src: "/photos/rabbit-r1/bleed-thank-you.jpg",
           alt: "Jesse Lyu on the volume before a 'thank you, rabbit' end card, camera in foreground",
           caption: {
             index: "07",
-            text: "One filmed keynote, set next to the biggest names in the building.",
+            text: "The filmed keynote, released during CES 2024.",
           },
         },
       ],
@@ -687,24 +679,42 @@ const _projectsRaw: Project[] = [
     heroImageAlt:
       "Coca-Cola Y3000 iridescent fluid simulation wrapping the Sphere in Las Vegas",
     outcome:
-      "Coca-Cola's flavor from the future, launched on the largest screen on earth.",
+      "A Sphere film, Jonas Brothers hologram content, and a launch event for Coca-Cola Y3000.",
     caseStudy: {
-      lede: "Coca-Cola's flavor from the future, launched on the largest screen on earth.",
+      title: "Coca-Cola Y3000 Sphere",
+      lede: "A film for the Sphere, Jonas Brothers hologram content, and a launch party for Coca-Cola Y3000.",
+      eyebrowRight: "Sphere · Las Vegas",
+      meta: [
+        {
+          key: "Client",
+          value: "Coca-Cola",
+        },
+        {
+          key: "Location",
+          value: "Sphere and Boingo Innovation Center, Las Vegas",
+        },
+        {
+          key: "Date",
+          value: "November 2023",
+        },
+        {
+          key: "Services",
+          value: "Creative direction · Animation and motion design · Hologram content · Event design and production · Photography and film",
+        },
+        {
+          key: "Collaborators",
+          value: "Sphere · PROTO",
+        },
+      ],
       sections: [
         {
           kind: "block",
-          label: "01 · The canvas",
+          label: "",
           prose: [
             {
               size: "big",
               runs: [
-                "Coca-Cola Y3000 is a flavor crafted with AI, built to taste like the future. To launch it, Coca-Cola brought it to the Exosphere in Las Vegas.",
-              ],
-            },
-            {
-              runs: [
-                { type: "hl", text: "580,000 square feet of programmable LED" },
-                ", the largest digital canvas anywhere. PHNTM made all of it, from the first storyboard to the live capture.",
+                "Coca-Cola launched its Y3000 flavor in Las Vegas with a film across the outside of the Sphere and a party overlooking it. We produced the 90-second film, filmed the Jonas Brothers for a hologram at the event, and designed and ran the launch party.",
               ],
             },
           ],
@@ -717,19 +727,11 @@ const _projectsRaw: Project[] = [
         },
         {
           kind: "block",
-          label: "02 · The film",
+          label: "",
           prose: [
             {
-              size: "big",
               runs: [
-                "It started as storyboards and became a 90-second film: a pastel future city wrapped around the largest animated fluid simulation ever rendered.",
-              ],
-            },
-            {
-              runs: [
-                "A Coca-Cola pour made of ",
-                { type: "hl", text: "billions of particles" },
-                " in RealFlow and Cinema 4D. Getting it onto the dome meant solving nighttime visibility and writing new workflows for a surface no one had animated before.",
+                "The animation imagined Las Vegas in the year 3000, with a Coca-Cola pour filling the Sphere before revealing a future city. We built and previewed the film for the curved screen, using slow movement and continuous transitions so it could be seen from different points around the city.",
               ],
             },
           ],
@@ -742,12 +744,11 @@ const _projectsRaw: Project[] = [
         },
         {
           kind: "block",
-          label: "03 · On the ground",
+          label: "",
           prose: [
             {
-              size: "big",
               runs: [
-                "PHNTM produced a tasting party in full view of the Sphere with the Jonas Brothers, and ran live capture across the night.",
+                "Inside the venue, guests tasted Y3000, took photos in branded mirrors, and saw recorded, life-size holograms of the Jonas Brothers. The event design carried the film's colors and shapes into the room, with the real Sphere visible through the windows. We also captured the launch from the ground and the air and made recap films and social edits for Coca-Cola and the band.",
               ],
             },
           ],
@@ -771,18 +772,12 @@ const _projectsRaw: Project[] = [
           alt: "The crowd lifting phones to capture the Coca-Cola pour on the Sphere",
           caption: { index: "05", text: "The room, phones up, the moment captured and shared in real time." },
         },
-        {
-          kind: "stat",
-          num: "720K",
-          unit: ".",
-          caption: "Views in 72 hours, shared from the Jonas Brothers' Instagram.",
-        },
       ],
     },
   },
   {
     slug: "bose-stevie-soundbar",
-    name: "Bose Stevie Soundbar",
+    name: "Bose Smart Ultra Soundbar",
     client: "Bose",
     scale: "moments",
     year: "2023",
@@ -790,17 +785,34 @@ const _projectsRaw: Project[] = [
     scope: "Product Launch",
     heroImage: "/photos/bose-stevie.jpg",
     heroImageAlt:
-      "Bose Stevie Soundbar in a cinematic horror-themed living room set",
+      "Bose Smart Ultra Soundbar in a cinematic horror-themed living room set",
     outcome:
-      "A soundbar launch, built as a film about what sound does to a room.",
+      "A launch film and stills for the Bose Smart Ultra Soundbar, shot on an LED stage.",
     caseStudy: {
-      lede: "A soundbar launch, built as a film about what sound does to a room.",
-      eyebrowRight: "Film · LED Volume",
+      title: "Bose Smart Ultra Soundbar",
+      lede: "A launch film for the Bose Smart Ultra Soundbar, shot across three living-room sets on an LED stage.",
+      eyebrowRight: "Product film · Los Angeles",
       meta: [
-        { key: "Client", value: "Bose" },
-        { key: "Scale", value: "Moments" },
-        { key: "Format", value: "60-second film" },
-        { key: "Year", value: "2023" },
+        {
+          key: "Client",
+          value: "Bose",
+        },
+        {
+          key: "Location",
+          value: "Los Angeles",
+        },
+        {
+          key: "Date",
+          value: "July 2023 shoot; fall 2023 launch",
+        },
+        {
+          key: "Services",
+          value: "Film production · LED stage and screen content · Cinematography · Stills",
+        },
+        {
+          key: "Collaborators",
+          value: "Director DA “Danny” Yirgou",
+        },
       ],
       heroAspectRatio: "3 / 2",
       heroImage: "/photos/bose-stevie/hero.jpg",
@@ -809,19 +821,12 @@ const _projectsRaw: Project[] = [
       sections: [
         {
           kind: "block",
-          label: "01 · The idea",
+          label: "",
           prose: [
             {
               size: "big",
               runs: [
-                "Bose was launching the Stevie Smart Ultra Soundbar and wanted the campaign to show what the product does, not describe it.",
-              ],
-            },
-            {
-              runs: [
-                "PHNTM built it as a ",
-                { type: "hl", text: "60-second film shot on an LED volume" },
-                ".",
+                "Bose’s creative team wanted to show how its Smart Ultra Soundbar changes the experience of watching a film. We produced the campaign shoot in Los Angeles, with a living-room set for each of three genres: horror, romance and action.",
               ],
             },
           ],
@@ -830,26 +835,15 @@ const _projectsRaw: Project[] = [
           kind: "film",
           videoId: "871935647",
           hash: "23af773276",
-          title: "Bose Stevie Soundbar · hero film",
+          title: "Bose Smart Ultra Soundbar · hero film",
         },
         {
           kind: "block",
-          label: "02 · Three genres",
+          label: "",
           prose: [
             {
-              size: "big",
               runs: [
-                "The idea was simple: sound changes a room. The film moved through three genres, each with its own set, color, and talent.",
-              ],
-            },
-            {
-              runs: [
-                "Horror, romance, and action. It opened in darkness, and when the soundbar switched on the room filled with color and motion, ",
-                {
-                  type: "hl",
-                  text: "the screen doing on camera what the soundbar does to a real one",
-                },
-                ".",
+                "Each scene began with the television lighting the room. As the soundbar switched on, color and movement spread across the LED wall behind the set. We created the screen content for each genre, from warm gradients for romance to fast-moving backgrounds for action.",
               ],
             },
           ],
@@ -877,19 +871,11 @@ const _projectsRaw: Project[] = [
         },
         {
           kind: "block",
-          label: "03 · The product",
+          label: "",
           prose: [
             {
-              size: "big",
               runs: [
-                "PHNTM produced the hero spot and the retouched stills for Bose's launch.",
-              ],
-            },
-            {
-              runs: [
-                "Out ",
-                { type: "hl", text: "October 2, 2023" },
-                ".",
+                "Directed by Danny Yirgou, the shoot ran over three days in July 2023 and included still photography. The camera moved from close-ups of the soundbar’s grille to a sweeping orbit around the horror audience. The campaign included a 45-second main film and three 15-second versions.",
               ],
             },
           ],
@@ -900,7 +886,7 @@ const _projectsRaw: Project[] = [
           alt: "The Bose Smart Ultra Soundbar in close-up, warm light behind",
           caption: {
             index: "05",
-            text: "The Stevie Smart Ultra Soundbar, the hero of every frame.",
+            text: "The Bose Smart Ultra Soundbar, at the center of each scene.",
           },
         },
         {
@@ -915,13 +901,6 @@ const _projectsRaw: Project[] = [
             alt: "The Bose app in hand, setting up a new product",
           },
         },
-        {
-          kind: "stat",
-          num: "10M",
-          unit: ".",
-          caption:
-            "Views across the launch: horror, romance, action, one room.",
-        },
       ],
     },
   },
@@ -931,38 +910,51 @@ const _projectsRaw: Project[] = [
     client: "Reebok",
     scale: "moments",
     venue: "Shanghai",
-    year: "2018",
-    yearLabel: "’18",
+    year: "2019",
+    yearLabel: "’19",
     scope: "Shanghai Fashion Week",
-    heroImage: "/photos/reebok-other-side.jpg",
-    heroImageAlt:
-      "Reebok runway show with mirrored stage and beams of light",
+    heroImage: "/photos/reebok-other-side/cover-runway.jpg",
+    heroImageAlt: "A model in white walks the mirrored Reebok runway through fanned beams of light",
     outcome:
-      "Reebok's first show at Shanghai Fashion Week, built out of light and reflection.",
+      "A runway and performance set for Reebok at Shanghai Fashion Week, built around light and reflection.",
     caseStudy: {
       title: "Reebok: The Other Side",
-      lede: "Reebok's first show at Shanghai Fashion Week, built out of light and reflection.",
-      eyebrowRight: "Shanghai Fashion Week",
-      heroAspectRatio: "1242 / 821",
-      heroImage: "/photos/reebok-other-side/hero.jpg",
-      heroImageAlt:
-        "A lone model walks a mirrored runway between monoliths under radial beams of light",
+      lede: "A runway show for Reebok at Shanghai Fashion Week, with mirrored sets, changing light and live performances.",
+      eyebrowRight: "Shanghai Fashion Week · Shanghai",
+      heroAspectRatio: "3 / 2",
+      heroImage: "/photos/reebok-other-side/cover-runway.jpg",
+      heroImageAlt: "A model in white walks the mirrored Reebok runway through fanned beams of light",
+      meta: [
+        {
+          key: "Client",
+          value: "Reebok",
+        },
+        {
+          key: "Location",
+          value: "Shanghai Fashion Week, Shanghai",
+        },
+        {
+          key: "Date",
+          value: "March 2019",
+        },
+        {
+          key: "Services",
+          value: "Runway and experience design · Technical production · Interactive lighting and programming · Live show production · Event management",
+        },
+        {
+          key: "Collaborators",
+          value: "Michael Yu, creative director",
+        },
+      ],
       sections: [
         {
           kind: "block",
-          label: "01 · The invitation",
+          label: "",
           prose: [
             {
               size: "big",
               runs: [
-                "Reebok was the first American brand invited to Shanghai Fashion Week, and the show had to carry that.",
-              ],
-            },
-            {
-              runs: [
-                "Working with creative director Michael Yu, PHNTM designed, built, and ran ",
-                { type: "hl", text: "\"The Other Side,\" a 15-minute runway in five acts" },
-                ".",
+                "Reebok presented The Other Side at Shanghai Fashion Week in March 2019. Working with creative director Michael Yu, we developed the runway production and lighting for a 15-minute show in five acts, followed by performances from Future and William Chan.",
               ],
             },
           ],
@@ -975,19 +967,11 @@ const _projectsRaw: Project[] = [
         },
         {
           kind: "block",
-          label: "02 · The room was the set",
+          label: "",
           prose: [
             {
-              size: "big",
               runs: [
-                "LED floors, two-way mirror monoliths, reflective ceilings, and archways of suspended light.",
-              ],
-            },
-            {
-              runs: [
-                "All of it shifting across the five acts, so ",
-                { type: "hl", text: "the space itself changed as the show moved" },
-                ".",
+                "A mirrored runway ran between tall reflective structures, with LED flooring below and lighting suspended from archways overhead. Reflections extended the beams across the room, while changing lighting and video gave each act its own look. The set framed the models and collection as they moved down the runway.",
               ],
             },
           ],
@@ -1015,17 +999,11 @@ const _projectsRaw: Project[] = [
         },
         {
           kind: "block",
-          label: "03 · On the ground",
+          label: "",
           prose: [
             {
-              size: "big",
-              runs: ["Future and William Chan performed."],
-            },
-            {
               runs: [
-                "PHNTM handled the experiential design, technical production, interactive lighting and coding, and ",
-                { type: "hl", text: "ran the event on the ground in Shanghai" },
-                ".",
+                "Our work covered the technical plans, lighting programming and on-site production. The same space then became the stage for the closing performances, with Future moving out toward the audience.",
               ],
             },
           ],
@@ -1048,14 +1026,14 @@ const _projectsRaw: Project[] = [
           alt: "Wide view of the runway, teal beams raking across the full crowd",
           caption: {
             index: "07",
-            text: "The space, re-made for each of the five acts.",
+            text: "The runway, set for a show in five acts.",
           },
         },
         {
           kind: "stat",
           num: "5",
           unit: ".",
-          caption: "Acts in one 15-minute show, the room re-made for each.",
+          caption: "Acts in one 15-minute runway show.",
         },
       ],
     },
@@ -1072,16 +1050,32 @@ const _projectsRaw: Project[] = [
     heroImage: "/photos/free-larry-hoover.jpg",
     heroImageAlt:
       "Free Larry Hoover benefit concert, lone figure on a vast stage in fog",
-    outcome: "A stadium show and a global broadcast, built in 18 days.",
+    outcome: "Stage production and a live broadcast for Kanye West and Drake's benefit concert at the Coliseum.",
     caseStudy: {
       title: "Free Larry Hoover Benefit Concert",
-      lede: "A stadium show and a global broadcast, built in 18 days.",
-      eyebrowRight: "LA Memorial Coliseum",
+      lede: "Stage production and a live broadcast for Kanye West and Drake's benefit concert at the Los Angeles Memorial Coliseum.",
+      eyebrowRight: "Los Angeles Memorial Coliseum",
       meta: [
-        { key: "Show", value: "Free Larry Hoover" },
-        { key: "Scale", value: "Moments" },
-        { key: "Venue", value: "LA Coliseum" },
-        { key: "Year", value: "2021" },
+        {
+          key: "Client",
+          value: "Kanye West",
+        },
+        {
+          key: "Location",
+          value: "Los Angeles Memorial Coliseum, Los Angeles",
+        },
+        {
+          key: "Date",
+          value: "December 9, 2021",
+        },
+        {
+          key: "Services",
+          value: "Technical drawings · Stage build coordination · Lighting and projection coordination · Special effects coordination · Broadcast production",
+        },
+        {
+          key: "Collaborators",
+          value: "Sub Global · Springboard Productions · Amazon Music · IMAX",
+        },
       ],
       heroAspectRatio: "3 / 2",
       heroImage: "/photos/free-larry-hoover/hero.jpg",
@@ -1090,19 +1084,12 @@ const _projectsRaw: Project[] = [
       sections: [
         {
           kind: "block",
-          label: "01 · 18 days",
+          label: "",
           prose: [
             {
               size: "big",
               runs: [
-                "In December 2021, the LA Memorial Coliseum hosted a one-night benefit for prison and sentencing reform, headlined by Kanye West and Drake.",
-              ],
-            },
-            {
-              runs: [
-                "From first call to doors, the entire production had ",
-                { type: "hl", text: "18 days" },
-                ". A full stadium. A worldwide broadcast. One night, no second show.",
+                "Kanye West and Drake performed at the Los Angeles Memorial Coliseum on December 9, 2021, for a benefit supporting prison and sentencing reform. At the center of the field stood the Mound, a round concrete stage surrounded by shifting light and colored smoke.",
               ],
             },
           ],
@@ -1124,19 +1111,11 @@ const _projectsRaw: Project[] = [
         },
         {
           kind: "block",
-          label: "02 · The Mound",
+          label: "",
           prose: [
             {
-              size: "big",
               runs: [
-                "PHNTM built it. Working with creative director Niklas Bildstein Zaar, PHNTM made the centerpiece real: \"The Mound,\" a 200-foot-wide concrete stage.",
-              ],
-            },
-            {
-              runs: [
-                "It took ",
-                { type: "hl", text: "400,000 pounds of poured concrete" },
-                " to build. 72 projectors wrapped the stadium in light, smoke, and shifting color, turning a football field into one continuous environment.",
+                "PHNTM worked with creative director Niklas Bildstein Zaar and Sub Global to turn the stage concept into drawings and build plans. We coordinated the staging, lighting, projection, and effects teams around a shared plan, including the camera positions needed to film the show.",
               ],
             },
           ],
@@ -1167,22 +1146,11 @@ const _projectsRaw: Project[] = [
         },
         {
           kind: "block",
-          label: "03 · The broadcast",
+          label: "",
           prose: [
             {
-              size: "big",
               runs: [
-                "The night couldn't only belong to the people in the seats.",
-              ],
-            },
-            {
-              runs: [
-                "PHNTM ran the global livestream across Amazon Music, Prime Video, and Twitch, and built the ",
-                {
-                  type: "hl",
-                  text: "first live concert broadcast ever shown in IMAX theaters",
-                },
-                ", putting the show on the biggest screens in the world while it happened.",
+                "Alongside our broadcast partners, we produced the livestream for Prime Video, the Amazon Music app, and Twitch, with the concert also shown live in IMAX theaters. The stage production and camera plan were developed together for the audience in the stadium and the people watching elsewhere.",
               ],
             },
           ],
@@ -1221,13 +1189,6 @@ const _projectsRaw: Project[] = [
             alt: "A lone figure, arms outstretched, enveloped in pale blue smoke",
           },
         },
-        {
-          kind: "stat",
-          num: "6.9M",
-          unit: ".",
-          caption:
-            "People reached across 22 countries, all of it built in eighteen days.",
-        },
       ],
     },
   },
@@ -1244,36 +1205,46 @@ const _projectsRaw: Project[] = [
     heroImageAlt:
       "DONDA 2 listening event, burning house set reflected in water",
     outcome:
-      "A replica of his childhood home, floating on water, burning to open the show.",
+      "A house, a water stage, and a live broadcast for Kanye West's album debut in Miami.",
     caseStudy: {
-      lede: "A replica of his childhood home, floating on water, burning to open the show.",
+      title: "Donda 2 Listening Party",
+      lede: "A replica of Kanye West's childhood home stood in water and burned as the show opened.",
       eyebrowRight: "LoanDepot Park · Miami",
       meta: [
-        { key: "Show", value: "Donda 2" },
-        { key: "Scale", value: "Moments" },
-        { key: "Venue", value: "LoanDepot Park" },
-        { key: "Year", value: "2022" },
+        {
+          key: "Client",
+          value: "Kanye West",
+        },
+        {
+          key: "Location",
+          value: "LoanDepot Park, Miami",
+        },
+        {
+          key: "Date",
+          value: "February 22, 2022",
+        },
+        {
+          key: "Services",
+          value: "Technical drawings · Stage and vendor coordination · On-site production · Special effects coordination · Broadcast production",
+        },
+        {
+          key: "Collaborators",
+          value: "Sub Global · FKB · Production Plus · FFP · Springboard Productions · IMAX",
+        },
       ],
       heroImage: "/photos/donda-2/hero.jpg",
       heroImageAlt:
-        "A to-scale replica of a house on fire, floating on water, a cross on its roof",
+        "A to-scale replica of a house on fire, standing in a pool, a cross on its roof",
       heroImagePosition: "center 42%",
       sections: [
         {
           kind: "block",
-          label: "01 · 22 days",
+          label: "",
           prose: [
             {
               size: "big",
               runs: [
-                "In February 2022, Kanye West debuted Donda 2 at LoanDepot Park in Miami. The centerpiece was the house he grew up in, rebuilt to scale on a pond.",
-              ],
-            },
-            {
-              runs: [
-                "Set on fire as the show opened, left smoldering on the water as it closed. The whole thing came together in ",
-                { type: "hl", text: "22 days, under heavy public scrutiny" },
-                ".",
+                "For the Donda 2 debut at LoanDepot Park in Miami, Kanye West and Sub Global placed a replica of his childhood home in a shallow pool across the ballpark field. Fire, smoke, and performers moving through the water formed the setting for the show on February 22, 2022.",
               ],
             },
           ],
@@ -1290,24 +1261,16 @@ const _projectsRaw: Project[] = [
           alt: "Ranks of helmeted performers face the house across the flooded field",
           caption: {
             index: "02",
-            text: "A full crowd, the field turned to water around the house.",
+            text: "A full crowd, with the house standing in a pool on the field.",
           },
         },
         {
           kind: "block",
-          label: "02 · The build",
+          label: "",
           prose: [
             {
-              size: "big",
               runs: [
-                "Working with creative director Niklas Bildstein Zaar, PHNTM engineered and built it.",
-              ],
-            },
-            {
-              runs: [
-                "A ",
-                { type: "hl", text: "300,000-gallon pool" },
-                " inside the ballpark, the to-scale house sitting on top of it, and the special effects to burn it down in a controlled way, live, in front of a full crowd.",
+                "PHNTM coordinated the technical plans and on-site production. FKB engineered and built the pool stage, Production Plus built the house, and FFP delivered the fire effects. We brought those elements into one production plan, with lighting and camera positions designed around the water and the performers.",
               ],
             },
           ],
@@ -1337,22 +1300,11 @@ const _projectsRaw: Project[] = [
         },
         {
           kind: "block",
-          label: "03 · The broadcast",
+          label: "",
           prose: [
             {
-              size: "big",
               runs: [
-                "PHNTM also built the broadcast. A live heartbeat feed, pulled from Ye in real time through custom biometric monitoring, ran to theaters and streaming as he performed.",
-              ],
-            },
-            {
-              runs: [
-                "The show went out as the ",
-                {
-                  type: "hl",
-                  text: "first live concert broadcast across 60 IMAX theaters, in 15 cities at once",
-                },
-                ".",
+                "Working with our broadcast partners, we also produced the livestream and live IMAX presentation. Cameras above the field and alongside the pool followed the performance for audiences outside the stadium. The show played in 60 IMAX theaters across 15 cities and streamed worldwide.",
               ],
             },
           ],
@@ -1378,13 +1330,6 @@ const _projectsRaw: Project[] = [
             text: "The house, lit blue in the smoke, between acts.",
           },
         },
-        {
-          kind: "stat",
-          num: "5.9M",
-          unit: ".",
-          caption:
-            "Viewers across 60 IMAX screens in 15 cities, all built in 22 days.",
-        },
       ],
     },
   },
@@ -1393,40 +1338,53 @@ const _projectsRaw: Project[] = [
     name: "Chase Sapphire Speedway",
     client: "Chase Sapphire",
     scale: "moments",
-    venue: "Las Vegas",
+    venue: "Las Vegas Motor Speedway",
     year: "2023",
     yearLabel: "’23",
-    scope: "Las Vegas Grand Prix",
+    scope: "F1 race week · Las Vegas",
     heroImage: "/photos/chase-sapphire-speedway.jpg",
     heroImageAlt:
       "Chase Sapphire Speedway, Ferrari and supercars under brand lighting",
     outcome:
-      "A cardholder lounge built inside the garages of F1's first Las Vegas Grand Prix.",
+      "A cardholder event with track experiences, a racing exhibit, and dinner in the speedway's garages.",
     caseStudy: {
-      lede: "A cardholder lounge built inside the garages of F1's first Las Vegas Grand Prix.",
-      eyebrowRight: "Las Vegas Grand Prix",
+      title: "Chase Sapphire Speedway",
+      lede: "Two garages at Las Vegas Motor Speedway became a race-week gathering for Chase Sapphire Reserve cardholders.",
+      eyebrowRight: "Las Vegas Motor Speedway · Las Vegas",
       heroImage: "/photos/chase-sapphire-speedway/hero.jpg",
       heroImageAlt:
         "Cardholders in helmets watch the track at night under the Sapphire Reserve arch",
+      meta: [
+        {
+          key: "Client",
+          value: "Chase Sapphire Reserve",
+        },
+        {
+          key: "Location",
+          value: "Las Vegas Motor Speedway, Las Vegas",
+        },
+        {
+          key: "Date",
+          value: "November 16, 2023",
+        },
+        {
+          key: "Services",
+          value: "Experience and graphic design · Fabrication management · Lighting and AV · Event production · Content capture",
+        },
+        {
+          key: "Collaborators",
+          value: "CAA · Las Vegas Motor Speedway · Dream Racing · Chef Eros · Las Lap",
+        },
+      ],
       sections: [
         {
           kind: "block",
-          label: "01 · Inside the weekend",
+          label: "",
           prose: [
             {
               size: "big",
               runs: [
-                "Formula 1 came to Las Vegas for the first time, and Chase Sapphire Reserve wanted its cardholders inside the weekend, not watching from the stands.",
-              ],
-            },
-            {
-              runs: [
-                "PHNTM built Sapphire Speedway: ",
-                {
-                  type: "hl",
-                  text: "the garages at the Las Vegas Motor Speedway turned into a Chase lounge",
-                },
-                " for the race.",
+                "During Formula 1 race week in November 2023, Chase Sapphire Reserve hosted a cardholder event at Las Vegas Motor Speedway. Guests took part in driving experiences on the track, explored a supercar and racing-gear exhibit, and sat down for dinner before a fireworks finale.",
               ],
             },
           ],
@@ -1451,19 +1409,16 @@ const _projectsRaw: Project[] = [
         },
         {
           kind: "block",
-          label: "02 · Concept to build",
+          label: "",
           prose: [
             {
-              size: "big",
-              runs: ["PHNTM owned it from the concept through the build."],
+              runs: [
+                "Working with CAA, PHNTM designed the spaces and managed fabrication, lighting, AV, and on-site production. One garage became a lounge and exhibition, with vintage race suits and helmets on display and a station for customizing racing jackets. The second became a dining room, with long tables and brass pendant lights set beneath the garage's steel trusses.",
+              ],
             },
             {
               runs: [
-                "Driving on a working track, supercars on display, F1 gear shown like a museum, celebrity-chef dinners, and the whole space wrapped in hundreds of custom brand pieces. ",
-                {
-                  type: "hl",
-                  text: "From the idea to the last asset on the wall, PHNTM designed and ran all of it.",
-                },
+                "We also designed the signs, screen graphics, and printed materials that carried Chase Sapphire Reserve through the venue. Dream Racing and the speedway's operators ran the driving experiences, while Chef Eros provided dinner and Las Lap handled cocktails.",
               ],
             },
           ],
@@ -1488,12 +1443,6 @@ const _projectsRaw: Project[] = [
             text: "Cardholders inside the weekend, not watching from the stands.",
           },
         },
-        {
-          kind: "stat",
-          num: "5.1M",
-          unit: ".",
-          caption: "Views across socials from one weekend on the track.",
-        },
       ],
     },
   },
@@ -1509,15 +1458,32 @@ const _projectsRaw: Project[] = [
     heroImage: "/photos/aku-world.jpg",
     heroImageAlt:
       "Aku World, immersive projection-mapped helmet installation",
-    outcome: "A digital character you could walk inside.",
+    outcome: "Projection, interactive installations, and live performances inside the world of Micah Johnson's astronaut character.",
     caseStudy: {
-      lede: "A digital character you could walk inside.",
+      title: "Aku World",
+      lede: "Micah Johnson's astronaut character became a place to explore, with projected landscapes and avatars made from guest scans.",
       eyebrowRight: "Wynwood · Miami",
       meta: [
-        { key: "Project", value: "Aku" },
-        { key: "Scale", value: "Moments" },
-        { key: "Venue", value: "Wynwood, Miami" },
-        { key: "Year", value: "2021" },
+        {
+          key: "Client",
+          value: "Aku / Micah Johnson",
+        },
+        {
+          key: "Location",
+          value: "Wynwood Arts 29, Miami",
+        },
+        {
+          key: "Date",
+          value: "December 2–4, 2021",
+        },
+        {
+          key: "Services",
+          value: "Technical production · Scenic build management · Projection mapping · Interactive media · Avatar scanning · Motion graphics",
+        },
+        {
+          key: "Collaborators",
+          value: "Matte Projects · Imaginex · Rise · PopShap",
+        },
       ],
       heroImage: "/photos/aku-world/hero.jpg",
       heroImageAlt:
@@ -1525,19 +1491,12 @@ const _projectsRaw: Project[] = [
       sections: [
         {
           kind: "block",
-          label: "01 · The character",
+          label: "",
           prose: [
             {
               size: "big",
               runs: [
-                "Aku began as an NFT by artist Micah Johnson: a young Black boy in an astronaut's helmet, wondering if someone like him could go to space.",
-              ],
-            },
-            {
-              runs: [
-                "He lived on screens, and his fans wanted to be near him. So PHNTM built him ",
-                { type: "hl", text: "a world you could walk into" },
-                ".",
+                "During Art Basel week in 2021, Aku World opened in Wynwood, Miami, for three days of exhibitions, interactive installations, and performances. Visitors moved through a light tunnel and subway-style lobby into rooms built around artist Micah Johnson's young astronaut character, Aku.",
               ],
             },
           ],
@@ -1559,22 +1518,11 @@ const _projectsRaw: Project[] = [
         },
         {
           kind: "block",
-          label: "02 · The world",
+          label: "",
           prose: [
             {
-              size: "big",
               runs: [
-                "In a 30,000 square foot space in Wynwood, Miami, working with Matte Projects, PHNTM turned the building into Aku's universe.",
-              ],
-            },
-            {
-              runs: [
-                "Futuristic subway cars, projection mapping across the rooms, an NFT gallery and a retail space built into the story instead of bolted onto it. PHNTM handled the ",
-                {
-                  type: "hl",
-                  text: "interactive media and coding, experiential design, XR and virtual production, and the motion graphics",
-                },
-                " that held the digital and physical halves together.",
+                "Working with Matte Projects, which led the creative and design, PHNTM handled technical production and coordinated the scenic build. A 10-foot Aku helmet stood at the center of the main room, with animation projected onto its surface and the surrounding walls. In another room, guests stepped into a scanning pod to create their own digital avatars.",
               ],
             },
           ],
@@ -1602,22 +1550,11 @@ const _projectsRaw: Project[] = [
         },
         {
           kind: "block",
-          label: "03 · The workshop",
+          label: "",
           prose: [
             {
-              size: "big",
               runs: [
-                "The part fans remember is the 4D-scanning workshop. You stepped in, got scanned, and walked out as a custom avatar placed inside Aku's world.",
-              ],
-            },
-            {
-              runs: [
-                "That was the whole idea of the place: ",
-                {
-                  type: "hl",
-                  text: "something that only lived on a screen, turned into somewhere you could stand",
-                },
-                ".",
+                "We integrated the lighting, sound, projection, and interactive systems, then ran the technical production on site. The venue also hosted opening-night performances by Haleek Maul, AJ Mitchell, and Kehlani.",
               ],
             },
           ],
@@ -1643,13 +1580,6 @@ const _projectsRaw: Project[] = [
             text: "A character that only lived on a screen, turned into somewhere you could stand.",
           },
         },
-        {
-          kind: "stat",
-          num: "6K",
-          unit: ".",
-          caption:
-            "People through the doors. Few studios had taken an NFT character off the screen and built it into a place you could visit.",
-        },
       ],
     },
   },
@@ -1665,16 +1595,28 @@ const _projectsRaw: Project[] = [
     heroImage: "/photos/cartier-met-gala.jpg",
     heroImageAlt:
       "Cartier at the Met Gala, portrait in diamonds amid refracted light",
-    outcome: "One hotel room at The Mark, turned into five worlds.",
+    outcome: "A virtual production set for Cartier’s Met Gala guests at The Mark Hotel.",
     caseStudy: {
       title: "Cartier at the Met Gala",
-      lede: "One hotel room at The Mark, turned into five worlds.",
-      eyebrowRight: "The Mark Hotel · NYC",
+      lede: "A photo and film set inside The Mark Hotel for Cartier’s 2021 Met Gala guests.",
+      eyebrowRight: "The Mark Hotel · New York",
       meta: [
-        { key: "Client", value: "Cartier" },
-        { key: "Scale", value: "Moments" },
-        { key: "Venue", value: "The Mark Hotel" },
-        { key: "Year", value: "2021" },
+        {
+          key: "Client",
+          value: "Cartier",
+        },
+        {
+          key: "Location",
+          value: "The Mark Hotel, New York",
+        },
+        {
+          key: "Date",
+          value: "September 2021",
+        },
+        {
+          key: "Services",
+          value: "Virtual production stage design · Technical production · Real-time content · LED and camera-tracking integration",
+        },
       ],
       heroImage: "/photos/cartier-met-gala/hero.jpg",
       heroImageAlt:
@@ -1682,22 +1624,12 @@ const _projectsRaw: Project[] = [
       sections: [
         {
           kind: "block",
-          label: "01 · The moment",
+          label: "",
           prose: [
             {
               size: "big",
               runs: [
-                "On the night of the 2021 Met Gala, Cartier wanted a moment for the talent at The Mark Hotel, where much of the guest list gets ready before the Met steps.",
-              ],
-            },
-            {
-              runs: [
-                "PHNTM built it inside a single furnished hotel room: ",
-                {
-                  type: "hl",
-                  text: "a virtual production photobooth that dropped whoever stepped in into a different world",
-                },
-                ".",
+                "For the 2021 Met Gala, Cartier invited its guests into a photo and film set at The Mark Hotel in New York. PHNTM built and ran the virtual production stage, surrounding guests with digital scenes drawn from Cartier’s diamonds, city lights and archive.",
               ],
             },
           ],
@@ -1719,18 +1651,11 @@ const _projectsRaw: Project[] = [
         },
         {
           kind: "block",
-          label: "02 · Five worlds",
+          label: "",
           prose: [
             {
-              size: "big",
               runs: [
-                "Five of them, each built from Cartier's own language of diamonds, gold, and celestial shapes, blended with archival footage and run in real time so the room reacted live.",
-              ],
-            },
-            {
-              runs: [
-                "Billie Eilish, Leon Bridges, and Troye Sivan stepped through them on their way to the gala. ",
-                { type: "hl", text: "One ordinary room, five places that didn't exist." },
+                "The installation had to fit inside a hotel room with low ceilings and limited power. We designed an LED backdrop around those constraints and connected it to a tracked camera. As the camera moved, the digital background changed perspective, making the guests appear to stand inside each scene.",
               ],
             },
           ],
@@ -1760,17 +1685,11 @@ const _projectsRaw: Project[] = [
         },
         {
           kind: "block",
-          label: "03 · Concept to build",
+          label: "",
           prose: [
             {
-              size: "big",
-              runs: ["PHNTM owned it from concept through build."],
-            },
-            {
               runs: [
-                "The experiential design, the real-time virtual production, the motion graphics, and ",
-                { type: "hl", text: "the interactive system that made it run" },
-                ".",
+                "Billie Eilish, FINNEAS, Leon Bridges, Troye Sivan, Maisie Williams and Dan Levy were photographed and filmed in the set during Met Gala weekend. The same room could switch between Cartier’s scenes without changing the physical set.",
               ],
             },
           ],
@@ -1800,13 +1719,6 @@ const _projectsRaw: Project[] = [
             alt: "A second world inside the room, walls mapped with a diamond kaleidoscope",
           },
         },
-        {
-          kind: "stat",
-          num: "50M",
-          unit: "+",
-          caption:
-            "Impressions from the content the talent shared from inside the room.",
-        },
       ],
     },
   },
@@ -1822,16 +1734,28 @@ const _projectsRaw: Project[] = [
     heroImage: "/photos/yeezy-gap.jpg",
     heroImageAlt:
       "Yeezy Gap, blue jacket projected on the Guggenheim Museum facade",
-    outcome: "A giant jacket on landmarks in four cities, built in 18 hours.",
+    outcome: "Mobile projections on US landmarks and a 3D billboard in Tokyo for the Round Jacket launch.",
     caseStudy: {
       title: "Yeezy Gap Round Jacket Launch",
-      lede: "A giant jacket on landmarks in four cities, built in 18 hours.",
-      eyebrowRight: "Four cities · one night",
+      lede: "The blue Round Jacket appeared on landmark buildings and a Tokyo billboard as part of its launch campaign.",
+      eyebrowRight: "Projection and Billboard · 2021",
       meta: [
-        { key: "Client", value: "Yeezy Gap" },
-        { key: "Scale", value: "Moments" },
-        { key: "Built in", value: "18 hours" },
-        { key: "Year", value: "2021" },
+        {
+          key: "Client",
+          value: "Yeezy Gap",
+        },
+        {
+          key: "Locations",
+          value: "New York · Los Angeles · Miami · Tokyo",
+        },
+        {
+          key: "Dates",
+          value: "June 2021 (US projections); 2021 (Tokyo billboard)",
+        },
+        {
+          key: "Services",
+          value: "Projection content · Equipment and crew coordination · 3D billboard content · Photo and video capture",
+        },
       ],
       heroImage: "/photos/yeezy-gap/hero.jpg",
       heroImageAlt:
@@ -1839,19 +1763,12 @@ const _projectsRaw: Project[] = [
       sections: [
         {
           kind: "block",
-          label: "01 · 18 hours",
+          label: "",
           prose: [
             {
               size: "big",
               runs: [
-                "Yeezy Gap was dropping the Round Jacket and wanted noise in the real world, not just the feed.",
-              ],
-            },
-            {
-              runs: [
-                "PHNTM had ",
-                { type: "hl", text: "18 hours from the idea to projectors going live" },
-                ".",
+                "For Yeezy Gap's 2021 Round Jacket launch, PHNTM produced projection content and coordinated mobile projection crews in US cities. The jacket appeared with the YZY GAP logo and a scannable QR code on buildings including New York's Guggenheim Museum, Walt Disney Concert Hall in Los Angeles, and Miami's Adrienne Arsht Center.",
               ],
             },
           ],
@@ -1873,21 +1790,16 @@ const _projectsRaw: Project[] = [
         },
         {
           kind: "block",
-          label: "02 · Idea to live",
+          label: "",
           prose: [
             {
-              size: "big",
               runs: [
-                "In that window, PHNTM built the content, a 3D Round Jacket with logos and a scannable QR code, and put a 46-person team on the ground across New York, Miami, Los Angeles, and Chicago.",
+                "We sourced the projectors, trucks, power, and crew, and adapted the content for the building facades. The mobile setups let teams move between sites, while photographers and filmmakers captured the installations for use online.",
               ],
             },
             {
               runs: [
-                "Rolling projection units threw the jacket onto landmark buildings in all four cities at once. ",
-                {
-                  type: "hl",
-                  text: "PHNTM ran the media buys and the content, all of it.",
-                },
+                "For the campaign's Tokyo billboard, PHNTM created a separate version of the jacket for a curved LED screen in Shinjuku. The animation was designed to look three-dimensional from the street, without glasses.",
               ],
             },
           ],
@@ -1922,12 +1834,6 @@ const _projectsRaw: Project[] = [
             alt: "The same building screen in daylight, crowds at the crossing below",
           },
         },
-        {
-          kind: "stat",
-          num: "50K",
-          unit: ".",
-          caption: "Units sold. The jacket sold out in pre-sale.",
-        },
       ],
     },
   },
@@ -1943,16 +1849,32 @@ const _projectsRaw: Project[] = [
     heroImage: "/photos/sunday-service.jpg",
     heroImageAlt:
       "Kanye Sunday Service, choir in a single beam of light",
-    outcome: "A Sunday Service turned into a memorial for Virgil Abloh.",
+    outcome: "Space preparation, lighting, and weekly production for Sunday Service in a Los Angeles warehouse.",
     caseStudy: {
-      title: "Sunday Service: In Memory of Virgil Abloh",
-      lede: "A Sunday Service turned into a memorial for Virgil Abloh.",
+      title: "Kanye West Sunday Service",
+      lede: "A warehouse became a setting for weekly choir performances, with black walls, close seating, and beams of light.",
       eyebrowRight: "1360 Conway · Los Angeles",
       meta: [
-        { key: "Client", value: "Kanye West" },
-        { key: "Scale", value: "Moments" },
-        { key: "Venue", value: "1360 Conway, LA" },
-        { key: "Year", value: "2021" },
+        {
+          key: "Client",
+          value: "Kanye West",
+        },
+        {
+          key: "Location",
+          value: "1360 Conway, Los Angeles",
+        },
+        {
+          key: "Dates",
+          value: "November 2021",
+        },
+        {
+          key: "Services",
+          value: "Space preparation and scenic coordination · Lighting coordination · Technical production · Site operations",
+        },
+        {
+          key: "Collaborators",
+          value: "Clair · Felix Lighting",
+        },
       ],
       heroImage: "/photos/sunday-service/hero.jpg",
       heroImageAlt:
@@ -1960,19 +1882,12 @@ const _projectsRaw: Project[] = [
       sections: [
         {
           kind: "block",
-          label: "01 · The service",
+          label: "",
           prose: [
             {
               size: "big",
               runs: [
-                "In late November 2021, Virgil Abloh died suddenly. He had been the creative director of Donda and one of Kanye West's closest friends.",
-              ],
-            },
-            {
-              runs: [
-                "Kanye dedicated a Sunday Service to him, and PHNTM built and ran it: at 1360 Conway in Los Angeles, and for everyone watching around the world. PHNTM created the live show, designed the space and the lighting that set its tone, handled the technical production and the event, and produced the ",
-                { type: "hl", text: "global livestream" },
-                " so the room reached far past the people inside it.",
+                "In November 2021, Kanye West's Sunday Service gathered in a warehouse at 1360 Conway in Los Angeles. PHNTM prepared the space and ran the on-site production through a series of weekly services, which were also livestreamed.",
               ],
             },
           ],
@@ -1994,16 +1909,16 @@ const _projectsRaw: Project[] = [
         },
         {
           kind: "block",
-          label: "02 · The program",
+          label: "",
           prose: [
             {
-              size: "big",
-              runs: ["The program held tribute and music together."],
+              runs: [
+                "We blacked out the room, built and dressed seating, and coordinated lighting and audio around the choir and congregation. Narrow beams of light cut through haze while much of the room remained in shadow. Pews and bleachers placed the audience around the performers.",
+              ],
             },
             {
               runs: [
-                "The MUSYCA Children's Choir opened with 'Donda' and 'Jesus Lord.' The Sunday Service Choir sang 'Hurricane,' 'Moon,' and songs from their 'Emmanuel' EP. The tribute came with Adele's 'Easy On Me' and ",
-                { type: "hl", text: "one line on the screen." },
+                "The work continued from one service to the next. PHNTM coordinated crew and suppliers, prepared the site for rehearsals, and managed the weekly setup and load-out. The production included audio from Clair and lighting supplied by Felix Lighting.",
               ],
             },
           ],
@@ -2053,15 +1968,32 @@ const _projectsRaw: Project[] = [
     heroImageAlt:
       "Red Bull Enigma 185, LED-visor performers in blue light",
     outcome:
-      "A party hosted by an AI, for the people who host everyone else.",
+      "An AI-themed night for hospitality workers, designed and produced across three lounges at Avant Gardner.",
     caseStudy: {
-      lede: "A party hosted by an AI, for the people who host everyone else.",
+      title: "Red Bull Enigma 185",
+      lede: "An AI-themed party for New York’s hospitality workers, with three lounges of light, video and performance.",
       eyebrowRight: "Avant Gardner · Brooklyn",
       meta: [
-        { key: "Client", value: "Red Bull" },
-        { key: "Scale", value: "Moments" },
-        { key: "Venue", value: "Avant Gardner, BK" },
-        { key: "Year", value: "2021" },
+        {
+          key: "Client",
+          value: "Red Bull",
+        },
+        {
+          key: "Location",
+          value: "Avant Gardner, Brooklyn, New York",
+        },
+        {
+          key: "Date",
+          value: "December 6, 2021",
+        },
+        {
+          key: "Services",
+          value: "Concept and narrative · Spatial design · Screen content · Lighting and projection design · Technical production · Event management",
+        },
+        {
+          key: "Collaborators",
+          value: "House of Yes",
+        },
       ],
       heroImage: "/photos/redbull-enigma-185/hero.jpg",
       heroImageAlt:
@@ -2069,19 +2001,12 @@ const _projectsRaw: Project[] = [
       sections: [
         {
           kind: "block",
-          label: "01 · The night",
+          label: "",
           prose: [
             {
               size: "big",
               runs: [
-                "Red Bull's Red Monday series throws a night for New York's service industry, the bartenders and nightlife workers who spend every weekend making other people's nights.",
-              ],
-            },
-            {
-              runs: [
-                "For this one, PHNTM conceived Enigma 185: ",
-                { type: "hl", text: "a party run by an artificial intelligence," },
-                " named for Alan Turing and the Enigma code. Thirty days before doors, the venue changed, and PHNTM rebuilt the whole concept for Avant Gardner in Brooklyn without losing it.",
+                "Red Bull’s Red Monday series gives bartenders, servers and nightlife staff a night out of their own. For Enigma 185, we created a party built around a fictional AI host at Avant Gardner in Brooklyn, designing the space and producing the event.",
               ],
             },
           ],
@@ -2098,23 +2023,21 @@ const _projectsRaw: Project[] = [
           alt: "Suspended neon LED letter panels glowing over the crowd and a food cart",
           caption: {
             index: "02",
-            text: "The technology ran the party instead of decorating it.",
+            text: "Lighting, screens and an AI-themed host shaped the room.",
           },
         },
         {
           kind: "block",
-          label: "02 · Three lounges",
+          label: "",
           prose: [
             {
-              size: "big",
               runs: [
-                "Inside, PHNTM split the space into three lounges, Byte, Cura, and Nexus, and used LED walls, projection, and holograms to make it feel like the AI was hosting the room.",
+                "The story played out across three lounges: Byte, Cura and Nexus. We made content for the screens throughout the venue, using neon-style signs in Byte, LED globes in Cura and video across Nexus’s walls and columns. A projected entrance hallway led guests into the party, where DJs and performers from House of Yes shared the space with food vendors.",
               ],
             },
             {
               runs: [
-                "Guests moved through AI Integration Stations and live performance art, ",
-                { type: "hl", text: "with the technology running the party instead of decorating it." },
+                "The event moved from the Jane Hotel to Avant Gardner about a month before opening, so we redesigned it for the larger venue. Our work covered the layout, lighting, video, projection and on-site production for the December 6, 2021 event.",
               ],
             },
           ],
@@ -2143,12 +2066,6 @@ const _projectsRaw: Project[] = [
             alt: "A custom Red Bull dispenser glowing on the floor",
           },
         },
-        {
-          kind: "stat",
-          num: "250M",
-          unit: ".",
-          caption: "Images used to train the AI that hosted the room.",
-        },
       ],
     },
   },
@@ -2165,15 +2082,32 @@ const _projectsRaw: Project[] = [
     heroImageAlt:
       "Dakar Rally Closing Ceremony, fireworks over a stage and crowd",
     outcome:
-      "A mountain in the Saudi desert turned into a stage, in 31 days.",
+      "Site and stage design, technical direction and show programming for Dakar's desert closing ceremony and concert.",
     caseStudy: {
-      lede: "A mountain in the Saudi desert turned into a stage, in 31 days.",
-      eyebrowRight: "Tuwaiq Mountain · Saudi Arabia",
+      title: "Dakar Rally Closing Ceremony",
+      lede: "A rally closing ceremony and concert at Qiddiya, with the Tuwaiq cliff as its backdrop.",
+      eyebrowRight: "Tuwaiq cliff · Qiddiya",
       meta: [
-        { key: "Client", value: "Dakar · Qiddiya" },
-        { key: "Scale", value: "Moments" },
-        { key: "Venue", value: "Tuwaiq Mountain" },
-        { key: "Year", value: "2020" },
+        {
+          key: "Client",
+          value: "Qiddiya · Saudi General Sports Authority, for Dakar Rally",
+        },
+        {
+          key: "Location",
+          value: "Qiddiya, near Riyadh, Saudi Arabia",
+        },
+        {
+          key: "Date",
+          value: "January 17, 2020",
+        },
+        {
+          key: "Services",
+          value: "Site and stage design · Creative direction · Technical direction · Lighting, video and effects design · Show programming · Artist production coordination",
+        },
+        {
+          key: "Collaborators",
+          value: "Live Nation Middle East · Dakar Rally organisers · mediaPro",
+        },
       ],
       heroImage: "/photos/dakar-rally-closing/hero.jpg",
       heroImageAlt:
@@ -2181,18 +2115,12 @@ const _projectsRaw: Project[] = [
       sections: [
         {
           kind: "block",
-          label: "01 · The night",
+          label: "",
           prose: [
             {
               size: "big",
               runs: [
-                "To close the 2020 Dakar Rally and launch Qiddiya to the world, PHNTM turned a mountain in the open Saudi desert into a stage.",
-              ],
-            },
-            {
-              runs: [
-                "Wiz Khalifa and DJ Snake performed for more than 40,000 people. The ceremony closed with a projection-mapped story across the cliff and ",
-                { type: "hl", text: "more than 13,000 fireworks over the desert." },
+                "The 2020 Dakar Rally finished at Qiddiya, an open desert site outside Riyadh. PHNTM designed the site and stage and led technical direction and show programming for the closing celebration, working alongside Live Nation and the Dakar team.",
               ],
             },
           ],
@@ -2226,19 +2154,11 @@ const _projectsRaw: Project[] = [
         },
         {
           kind: "block",
-          label: "02 · The screen in the rock",
+          label: "",
           prose: [
             {
-              size: "big",
               runs: [
-                "PHNTM made the mountain the stage. Working with Martin Professional Middle East, PHNTM laser-scanned the cliff and installed 84 Barco projectors across nine sites, housed in custom marine containers to survive the desert.",
-              ],
-            },
-            {
-              runs: [
-                "It turned ",
-                { type: "hl", text: "32,000 square meters of mountain into a projection canvas" },
-                ", the largest permanent projection mapping installation in the world, a Guinness World Record, built as the backdrop for one night.",
+                "We designed a stage with a stone finish and a central cavern opening to echo the surrounding landscape. The site also included the winners' podium, entrance and VIP areas. Projection covered the cliff above the crowd, extending the ceremony into the landscape.",
               ],
             },
           ],
@@ -2262,22 +2182,16 @@ const _projectsRaw: Project[] = [
           title: "Dakar, projection mapping recap",
           label: {
             left: "The projection, up close",
-            right: "Guinness World Record",
+            right: "Tuwaiq cliff",
           },
         },
         {
           kind: "block",
-          label: "03 · 31 days",
+          label: "",
           prose: [
             {
-              size: "big",
               runs: [
-                "Live Nation and PHNTM had 31 days, from first call to doors, to build it all in open desert with the cliff face behind and nothing else around.",
-              ],
-            },
-            {
-              runs: [
-                "On the night, more than 400 lighting elements, a full special effects package, and the projection system all ran as one.",
+                "Wiz Khalifa and DJ Snake performed after the ceremony, with lighting, video, lasers and effects coordinated through the show's technical plans. Our work covered those plans, artist requirements and on-site delivery, from the first site drawings to the closing fireworks.",
               ],
             },
           ],
@@ -2290,13 +2204,6 @@ const _projectsRaw: Project[] = [
             index: "07",
             text: "The finish podium and stage, built into open desert in 31 days.",
           },
-        },
-        {
-          kind: "stat",
-          num: "32K",
-          unit: ".",
-          caption:
-            "Square meters of mountain, turned into the world's largest permanent projection canvas. The screen stayed, and still runs Qiddiya's events today.",
         },
       ],
     },
@@ -2313,15 +2220,32 @@ const _projectsRaw: Project[] = [
     heroImage: "/photos/electric-forest/hero.jpg",
     heroImageAlt:
       "Ranch Arena under a fan of blue and teal beams, the crowd packed wall to wall",
-    outcome: "Four stages, a decade running.",
+    outcome: "Stage lighting design, programming and onsite lighting direction for Electric Forest.",
     caseStudy: {
-      lede: "Four stages, a decade running.",
-      eyebrowRight: "Sherwood Forest · Michigan",
+      title: "Electric Forest",
+      lede: "Lighting design and show programming for Electric Forest’s stages, adapted to each year’s artists and set designs.",
+      eyebrowRight: "Rothbury, Michigan",
       meta: [
-        { key: "Client", value: "Electric Forest" },
-        { key: "Scale", value: "Moments" },
-        { key: "Stages", value: "Four" },
-        { key: "Running", value: "A decade" },
+        {
+          key: "Client",
+          value: "Electric Forest",
+        },
+        {
+          key: "Location",
+          value: "Double JJ Resort, Rothbury, Michigan",
+        },
+        {
+          key: "Date",
+          value: "PHNTM engagements documented 2019–2026; lead designer involved since 2016",
+        },
+        {
+          key: "Services",
+          value: "Lighting design · Video layout · Scenic design for Carousel Club · Show programming and technical requirements · Onsite lighting direction",
+        },
+        {
+          key: "Collaborators",
+          value: "Electric Forest production team and stage vendors",
+        },
       ],
       heroImage: "/photos/electric-forest/hero.jpg",
       heroImageAlt:
@@ -2329,18 +2253,12 @@ const _projectsRaw: Project[] = [
       sections: [
         {
           kind: "block",
-          label: "01 · Four stages",
+          label: "",
           prose: [
             {
               size: "big",
               runs: [
-                "Electric Forest is one of the most production-forward festivals in the country, a Michigan forest turned into a world for a long weekend.",
-              ],
-            },
-            {
-              runs: [
-                "PHNTM designs, builds, and runs the shows across four of its stages: ",
-                { type: "hl", text: "Ranch Arena, Sherwood Court, Tripolee, and Carousel Club." },
+                "Electric Forest brings electronic music and jam bands to Rothbury, Michigan. We design stage lighting, prepare the programming and supply lighting directors for the festival. Our lead designer, Michael Smalley, began working on its main stages in 2016, before PHNTM was founded.",
               ],
             },
           ],
@@ -2362,19 +2280,11 @@ const _projectsRaw: Project[] = [
         },
         {
           kind: "block",
-          label: "02 · Each its own world",
+          label: "",
           prose: [
             {
-              size: "big",
               runs: [
-                "Each stage is its own world, from the scale of Ranch Arena to the close quarters of Carousel Club.",
-              ],
-            },
-            {
-              runs: [
-                "PHNTM designs each one to fit, with the ",
-                { type: "hl", text: "lighting, video, and laser systems built around the music and the space" },
-                " rather than dropped in. On top of the stages, PHNTM runs the technical production for the artists playing them.",
+                "Each design has to work for the headliners and the other artists sharing the stage. We plan around their requirements, the set structures and the video screens. Our work has included Ranch Arena, Sherwood Court and Tripolee, along with Jubilee and Carousel Club in different years. In 2022, we also developed a new scenic design for Carousel Club, from its entrance arch to the lighting overhead.",
               ],
             },
           ],
@@ -2405,12 +2315,11 @@ const _projectsRaw: Project[] = [
         },
         {
           kind: "block",
-          label: "03 · A decade running",
+          label: "",
           prose: [
             {
-              size: "big",
               runs: [
-                "Electric Forest has brought PHNTM back to do all of it for a decade running.",
+                "We prepare the drawings, technical requirements and lighting files that visiting artists use during the festival. Equipment suppliers install the systems, and our lighting directors work on site to run them. The 2026 engagement covered Ranch Arena, Sherwood Court and Tripolee.",
               ],
             },
           ],
@@ -2421,14 +2330,8 @@ const _projectsRaw: Project[] = [
           alt: "The ornate gold Ranch Arena stage in daylight, the forest behind a sea of fans",
           caption: {
             index: "07",
-            text: "The same forest, every year, built new.",
+            text: "The forest after dark.",
           },
-        },
-        {
-          kind: "stat",
-          num: "10",
-          unit: ".",
-          caption: "Years running. Four stages designed, built, and run, every edition.",
         },
       ],
     },
@@ -2446,15 +2349,32 @@ const _projectsRaw: Project[] = [
     heroImageAlt:
       "The mirrored Coke Studio room, the virtual pop star Yameii in wireframe, a 00:48 countdown on red LED walls",
     outcome:
-      "A virtual pop star, a mirrored room, and every guest's phone wired into the same show.",
+      "A mirrored LED room for Coca-Cola's virtual concert, designed, built and operated across both Coachella weekends.",
     caseStudy: {
-      lede: "A virtual pop star, a mirrored room, and every guest's phone wired into the same show.",
-      eyebrowRight: "Coachella · Coca-Cola",
+      title: "Coca-Cola CokeChella",
+      lede: "A room of curved screens and reflections for Coca-Cola's virtual concert at Coachella.",
+      eyebrowRight: "Coachella · Indio",
       meta: [
-        { key: "Client", value: "Coca-Cola" },
-        { key: "Scale", value: "Moments" },
-        { key: "Venue", value: "Coachella" },
-        { key: "Year", value: "2023" },
+        {
+          key: "Client",
+          value: "Coca-Cola",
+        },
+        {
+          key: "Location",
+          value: "Coachella, Indio, California",
+        },
+        {
+          key: "Date",
+          value: "April 2023",
+        },
+        {
+          key: "Services",
+          value: "Spatial and scenic design · LED integration · Fabrication management · Playback and show control · Event production",
+        },
+        {
+          key: "Collaborators",
+          value: "Tool, content and AR · Monolith, LED · LA Fabricators, scenic · Goldenvoice",
+        },
       ],
       heroImage: "/photos/coca-cola-coachella/hero.jpg",
       heroImageAlt:
@@ -2462,19 +2382,12 @@ const _projectsRaw: Project[] = [
       sections: [
         {
           kind: "block",
-          label: "01 · The room",
+          label: "",
           prose: [
             {
               size: "big",
               runs: [
-                "At Coachella, Coca-Cola wanted its \"Real Magic\" world to be somewhere people stepped into, not just walked past.",
-              ],
-            },
-            {
-              runs: [
-                "PHNTM conceived and built it: a 2,000 square foot Coke Studio with 13-foot LED walls, mirrored ceilings, and reflective floors that turned the room into a ",
-                { type: "hl", text: "360-degree world of light and sound," },
-                " with the virtual pop star Yameii Online performing inside it.",
+                "For Coachella 2023, Coca-Cola invited festivalgoers into Coke Studio, a room where virtual pop star Yameii performed across curved LED walls. PHNTM designed the space, managed the build and ran playback through both festival weekends.",
               ],
             },
           ],
@@ -2487,18 +2400,16 @@ const _projectsRaw: Project[] = [
         },
         {
           kind: "block",
-          label: "02 · Every phone, part of the show",
+          label: "",
           prose: [
             {
-              size: "big",
               runs: [
-                "The room wasn't the whole show. PHNTM built it so every guest's phone became part of it, triggering AR animations during the performance.",
+                "A mirrored ceiling and reflective floor extended the screens above and below the crowd. We developed the drawings, coordinated the LED and scenic installation, and tested the show content before it reached the festival. Guests watched the performance from inside the ring of screens, then tried Coca-Cola products at the exit.",
               ],
             },
             {
               runs: [
-                "All of it synced in real time across the screens and the crowd's devices at once. ",
-                { type: "hl", text: "One moment dropped the whole room into the feeling of floating in space." },
+                "Tool created the screen content and augmented-reality experience, which added visuals guests could view on their phones. Our crew coordinated playback with Tool's show cues and kept the room operating across six festival days. During the first weekend, the activation welcomed more than 1,500 visitors a day.",
               ],
             },
           ],
@@ -2523,13 +2434,6 @@ const _projectsRaw: Project[] = [
             text: "Mirrored ceiling, reflective floor, a 360-degree world around the crowd.",
           },
         },
-        {
-          kind: "stat",
-          num: "9,200",
-          unit: "+",
-          caption:
-            "Guests across both Coachella weekends, who shared what they saw nearly four times each.",
-        },
       ],
     },
   },
@@ -2543,54 +2447,114 @@ const _projectsRaw: Project[] = [
     venue: "Downtown Minneapolis",
     year: "2026",
     yearLabel: "’26",
-    scope: "The World's Photography Festival",
-    heroImage: "/photos/mode-festival.webp",
-    heroImageAlt: "MODE by Flickr, The World's Photography Festival",
+    scope: "Photography festival · Flickr",
+    heroImage: "/photos/mode-festival/cover-silhouette.jpg",
+    heroImageAlt: "A visitor in silhouette inside a blue laser light installation at MODE",
     outcome:
-      "Three days in Minneapolis for everything photographers love, and love to shoot.",
+      "Photography, art, and live programming across downtown Minneapolis, created with Flickr.",
     caseStudy: {
-      title: "MODE: The World's Photography Festival",
-      lede: "Three days in Minneapolis for everything photographers love, and love to shoot.",
-      eyebrowRight: "MODE by Flickr",
+      title: "MODE Festival by Flickr",
+      lede: "Flickr's photography festival, with installations, exhibitions, classes, and live music across downtown Minneapolis.",
+      eyebrowRight: "Minneapolis",
       meta: [
-        { key: "Scale", value: "Platforms" },
-        { key: "Partner", value: "Flickr" },
-        { key: "City", value: "Minneapolis" },
-        { key: "Dates", value: "Sept 18–20, 2026" },
+        {
+          key: "Partner",
+          value: "Flickr",
+        },
+        {
+          key: "Location",
+          value: "Downtown Minneapolis",
+        },
+        {
+          key: "Date",
+          value: "September 18–20, 2026",
+        },
+        {
+          key: "Services",
+          value: "Festival identity · Site and experience design · Installation curation and production · Programming · Partnerships · Festival operations",
+        },
+        {
+          key: "Identity collaborator",
+          value: "Physical Education",
+        },
       ],
       when: [
-        { label: "When", value: "Sept 18–20, 2026" },
-        { label: "Where", value: "Downtown Minneapolis" },
+        {
+          label: "When",
+          value: "September 18–20, 2026",
+        },
+        {
+          label: "Where",
+          value: "Downtown Minneapolis",
+        },
       ],
       cta: {
-        primary: { label: "Buy passes", href: "https://modefestival.com/passes" },
-        secondary: { label: "Visit modefestival.com", href: "https://modefestival.com" },
+        primary: {
+          label: "Visit modefestival.com",
+          href: "https://modefestival.com",
+        },
       },
       heroAspectRatio: "3 / 2",
-      heroImage: "/photos/mode-festival/hero.webp",
-      heroImageAlt: "MODE by Flickr, The World's Photography Festival",
+      heroImage: "/photos/mode-festival/cover-silhouette.jpg",
+      heroImageAlt: "A visitor in silhouette inside a blue laser light installation at MODE",
       sections: [
         {
           kind: "block",
-          label: "What it is",
+          label: "",
           prose: [
             {
               size: "big",
               runs: [
-                "MODE is a three-day festival for photographers and the people who love the image.",
-              ],
-            },
-            {
-              runs: [
-                "Live music, performances, keynotes, and classes. ",
-                {
-                  type: "hl",
-                  text: "PHNTM partners with Flickr to design, build, and run it",
-                },
-                ", the moment, made a property, one that returns every year.",
+                "MODE brought photographers together to learn, make images, and explore Minneapolis. Its first edition ran September 18–20, 2026, across six blocks of Nicollet Mall and ten venues. We worked with Flickr on the festival's identity, site design, installations, programming, and production.",
               ],
             },
           ],
+        },
+        {
+          kind: "vrow",
+          film: { videoId: "1232543729", hash: "d445d672f1", title: "MODE 2026 \u00b7 Recap 1" },
+          photo: { src: "/photos/mode-festival/spheres.jpg", alt: "Visitors walking through an arch of pink mirrored spheres on Nicollet Mall" },
+        },
+        {
+          kind: "block",
+          label: "",
+          prose: [
+            {
+              runs: [
+                "The streets became places to take photographs. Visitors walked through a mirror maze, looked through a pavilion of lenses, and shared images on a digital Memory Wall. Nearby, three floors of City Center held light and sound installations and photography exhibitions. Classes, workshops, and photo walks ran alongside the art, with music and After Dark events extending the program into the evening.",
+              ],
+            },
+          ],
+        },
+        {
+          kind: "duo",
+          variant: "h",
+          left: { src: "/photos/mode-festival/gallery.jpg", alt: "A visitor pointing at the MODE Photographers Gallery screens" },
+          right: { src: "/photos/mode-festival/laser-ring.jpg", alt: "A ring of rainbow laser light cutting through haze in a MODE installation" },
+        },
+        {
+          kind: "block",
+          label: "",
+          prose: [
+            {
+              runs: [
+                "Our work connected the festival's design to the practical demands of running it across a city. We developed the identity with Physical Education, planned the sites and installations, and coordinated venues, permits, partners, and crews. Free outdoor areas let people explore without a pass, while ticketed sessions offered more time with photographers and their work. The festival recorded 12,257 visitors to its free areas over three days.",
+              ],
+            },
+          ],
+        },
+        {
+          kind: "trio",
+          items: [
+            { src: "/photos/mode-festival/umbrella.jpg", alt: "A model with a clear umbrella among hanging gold and silver reflector discs" },
+            { src: "/photos/mode-festival/tubes.jpg", alt: "Diagonal light tubes receding through haze in a MODE light installation" },
+            { src: "/photos/mode-festival/speaker.jpg", alt: "A photographer speaking on stage in front of an iceberg image" },
+          ],
+        },
+        {
+          kind: "vrow",
+          film: { videoId: "1232543630", hash: "88abb46951", title: "MODE 2026 \u00b7 Recap 2" },
+          photo: { src: "/photos/mode-festival/mirrors.jpg", alt: "Photographers reflected in a convex mirror at the MODE mirror maze" },
         },
         {
           kind: "poster",
@@ -2602,11 +2566,11 @@ const _projectsRaw: Project[] = [
           alt: "MODE 2026 lineup, Vince Staples, Tycho, Cory Wong, and dozens of photographers across three days in Minneapolis",
           href: "https://modefestival.com",
         },
-        {
+              {
           kind: "ctaBand",
-          heading: "Three days in Minneapolis. Get your passes.",
-          primary: { label: "Buy passes", href: "https://modefestival.com/passes" },
-          secondary: { label: "modefestival.com", href: "https://modefestival.com" },
+          heading: "Big announcements are coming for 2027.",
+          sub: "MODE's first edition in 2026 filled six blocks of Nicollet Mall and ten venues with installations, exhibitions, classes and photo walks, and welcomed 12,257 visitors to its free areas. Next year, it grows.",
+          primary: { label: "Visit modefestival.com", href: "https://modefestival.com" },
         },
       ],
     },
@@ -2616,54 +2580,119 @@ const _projectsRaw: Project[] = [
     name: "Renegade",
     client: "PHNTM",
     scale: "platforms",
-    venue: "New York City",
-    year: "2026",
-    yearLabel: "’26",
-    scope: "New York City",
-    heroImage: "/photos/renegade.png",
-    heroImageAlt: "Club Renegade, red-lit warehouse DJ set",
+    venue: "Los Angeles",
+    year: "2025",
+    yearLabel: "’25",
+    scope: "Live music · Los Angeles",
+    heroImage: "/photos/renegade/sunglasses.jpg",
+    heroImageAlt: "The Club Renegade sign reflected in a guest's sunglasses",
+    heroImagePosition: "center 30%",
     outcome:
-      "NYC's leading culture-driven nightlife experience: music, dance, and the city's off-grid spaces.",
+      "Event production for Renegade, from a battery-powered skate park show to a night of fights and live music.",
     caseStudy: {
-      lede: "NYC's leading culture-driven nightlife experience: music, dance, and the city's off-grid spaces.",
-      eyebrowRight: "New York City",
+      title: "Renegade",
+      lede: "Live music in unexpected places, from a Venice Beach skate park to a Los Angeles motorcycle shop.",
+      eyebrowRight: "Live music · Los Angeles",
       meta: [
-        { key: "Scale", value: "Platforms" },
-        { key: "City", value: "New York" },
-        { key: "Discipline", value: "Nightlife · Culture" },
-        { key: "Status", value: "Ongoing" },
+        {
+          key: "Client",
+          value: "Renegade",
+        },
+        {
+          key: "Location",
+          value: "Venice Beach Skate Park and The Bike Shed, Los Angeles",
+        },
+        {
+          key: "Date",
+          value: "2024 · 2025",
+        },
+        {
+          key: "Services",
+          value: "Event production · Technical production · Event management · Brand partnerships",
+        },
+        {
+          key: "Collaborators",
+          value: "FNT · Harley-Davidson · SOLARPUNKS · Pure Filth Sound",
+        },
       ],
       cta: {
         primary: { label: "Follow for events", href: "https://www.instagram.com/renegade.nyc/" },
         secondary: { label: "Visit renegade.website", href: "https://www.renegade.website/" },
       },
       heroAspectRatio: "3 / 2",
-      heroImage: "/photos/renegade/hero.png",
+      heroImage: "/photos/renegade/sunglasses.jpg",
       heroImageAlt:
-        "Renegade, a red-lit warehouse dancefloor in New York City",
+        "The Club Renegade sign reflected in a guest's sunglasses",
+      heroImagePosition: "center 30%",
       sections: [
         {
           kind: "block",
-          label: "What it is",
+          label: "",
           prose: [
             {
               size: "big",
               runs: [
-                "Born during the global lockdown, Renegade emerged from underground New York City gatherings that united people through music, dance, and culture in the city's off-grid spaces.",
-              ],
-            },
-            {
-              runs: [
-                "Today it's the leading culture-driven experience in NYC, with roots in the city's arts, music, and fashion, and a relentless commitment to authenticity. ",
-                { type: "hl", text: "PHNTM partners to design, build, and run it" },
-                ", the moment, made a property.",
+                "Renegade is a music and nightlife series that started in New York. PHNTM has produced events with Renegade in Los Angeles, handling the practical work of putting a show into spaces built for something else.",
               ],
             },
           ],
         },
         {
+          kind: "bleed",
+          src: "/photos/renegade/venice-aerial.jpg",
+          alt: "Aerial view of the crowd gathered around the bowls at Venice Beach Skate Park at sunset",
+        },
+        {
+          kind: "block",
+          label: "",
+          prose: [
+            {
+              runs: [
+                "At Venice Beach Skate Park, Chase & Status played to a crowd gathered around the bowls. We arranged the sound around the park and worked with SOLARPUNKS and Pure Filth Sound on a battery-powered system that ran without diesel generators.",
+              ],
+            },
+          ],
+        },
+        {
+          kind: "duo",
+          variant: "v",
+          left: {
+            src: "/photos/renegade/neon-sign.jpg",
+            alt: "The Club Renegade neon sign hanging from truss against palm trees at dusk",
+          },
+          right: {
+            src: "/photos/renegade/cover-fred-again.jpg",
+            alt: "Fred again.. leaning out of the truck beneath the Club Renegade neon sign",
+          },
+        },
+        {
+          kind: "block",
+          label: "",
+          prose: [
+            {
+              runs: [
+                "For FNT x Renegade at The Bike Shed, we managed production and event operations and worked with Harley-Davidson as presenting partner. A boxing ring sat inside the motorcycle venue for a night of fights, DJs and live performances by Kal Banx and YG. We coordinated the show schedule, technical setup and brand partnerships, including a motorcycle reveal during the event.",
+              ],
+            },
+          ],
+        },
+        {
+          kind: "bleed",
+          src: "/photos/renegade/lasers.jpg",
+          alt: "Red lasers fanning out over a costumed crowd beneath a chandelier",
+        },
+        {
+          kind: "trio",
+          items: [
+            { src: "/photos/renegade/park-stage.jpg", alt: "A Club Renegade DJ set in a park amphitheater, hands raised in the crowd" },
+            { src: "/photos/renegade/bridge-crowd.jpg", alt: "A packed daytime Club Renegade crowd beneath a bridge" },
+            { src: "/photos/renegade/warehouse.jpg", alt: "A warehouse crowd facing the Club Renegade truck stage" },
+          ],
+        },
+              {
           kind: "ctaBand",
-          heading: "Follow Renegade for the next event.",
+          heading: "Renegade is going everywhere in 2027.",
+          sub: "So far, Renegade has taken over Venice Beach Skate Park with a battery-powered show and turned The Bike Shed into a night of fights, DJs and live performances. Next, Renegades popping up in cities all over.",
           primary: { label: "@renegade.nyc", href: "https://www.instagram.com/renegade.nyc/" },
           secondary: { label: "renegade.website", href: "https://www.renegade.website/" },
         },
@@ -2675,30 +2704,55 @@ const _projectsRaw: Project[] = [
     name: "Martin Garrix World Tour",
     client: "Martin Garrix",
     scale: "platforms",
-    venue: "The Americas",
+    venue: "Worldwide",
     year: "2026",
     yearLabel: "’26",
-    scope: "Touring show · Since 2015",
+    scope: "Touring show",
     heroImage: "/photos/martin-garrix.webp",
     heroImageAlt: "Martin Garrix performing on a towering scaffold stage",
     outcome:
-      "We've produced Martin Garrix's world tour since 2015. Right now he's on the biggest run of his career, across the Americas through the rest of 2026.",
+      "Show design and touring production support for Martin Garrix, from festival stages to full arena shows.",
     caseStudy: {
-      lede: "We've produced Martin Garrix's world tour since 2015. Right now he's on the biggest run of his career, across the Americas through the rest of 2026.",
-      eyebrowRight: "Touring show · Since 2015",
+      title: "Martin Garrix World Tour",
+      lede: "Show design, programming and tour production support for Martin Garrix across arenas, festivals and residencies.",
+      eyebrowRight: "Touring show · Team relationship since 2015",
       meta: [
-        { key: "Artist", value: "Martin Garrix" },
-        { key: "Scale", value: "Platforms" },
-        { key: "Shows", value: "1,000+" },
-        { key: "Countries", value: "126" },
+        {
+          key: "Client",
+          value: "Martin Garrix",
+        },
+        {
+          key: "Location",
+          value: "Worldwide",
+        },
+        {
+          key: "Date",
+          value: "2026 · founding team since 2015",
+        },
+        {
+          key: "Services",
+          value: "Show design · Lighting and video programming · Video system design · Production planning · Tour coordination",
+        },
+        {
+          key: "Collaborators",
+          value: "All of it Now",
+        },
       ],
       when: [
-        { label: "Now", value: "The Americas · 2026" },
-        { label: "With PHNTM", value: "Since 2015" },
+        {
+          label: "Show",
+          value: "Point of View · 2026",
+        },
+        {
+          label: "Team",
+          value: "Founding team since 2015",
+        },
       ],
       cta: {
-        primary: { label: "Get tickets", href: "https://martingarrix.com/tour/" },
-        secondary: { label: "See tour dates", href: "https://martingarrix.com/tour/" },
+        primary: {
+          label: "See tour dates",
+          href: "https://martingarrix.com/tour/",
+        },
       },
       heroAspectRatio: "3 / 2",
       heroImage: "/photos/martin-garrix-world-tour/hero.webp",
@@ -2707,18 +2761,22 @@ const _projectsRaw: Project[] = [
       sections: [
         {
           kind: "block",
-          label: "What it is",
+          label: "",
           prose: [
             {
               size: "big",
               runs: [
-                "One show, built to travel anywhere and land the same every night.",
+                "Our founding team has worked on Martin Garrix’s live show since 2015, before PHNTM was founded. The relationship spans show design, lighting and video programming, and the production planning that takes the show between venues.",
               ],
             },
             {
               runs: [
-                { type: "hl", text: "PHNTM designs, builds, and runs the Martin Garrix world tour" },
-                ", the stage, the lighting, the show, and the production that moves it from city to city. Ten years in, the partnership has put on more than 1,000 shows across 126 countries.",
+                "For the 2026 Point of View show, we developed a system that could adapt to a full touring stage or a festival setup. Lighting, video, lasers and live cameras were programmed around a common set of show cues, with different versions for each stage configuration.",
+              ],
+            },
+            {
+              runs: [
+                "With All of it Now, we designed the video system in layers, from a back wall to Garrix’s plus-shaped screens and a three-dimensional LED grid. The touring work also includes technical requirements for each venue, coordination with local production teams and crew planning.",
               ],
             },
           ],
@@ -2730,7 +2788,7 @@ const _projectsRaw: Project[] = [
           position: "center 30%",
           caption: {
             index: "02",
-            text: "One stage, run the same every night, anywhere in the world.",
+            text: "One show system, adapted for arena and festival stages.",
           },
         },
         {
@@ -2764,21 +2822,8 @@ const _projectsRaw: Project[] = [
           position: "center 40%",
           caption: {
             index: "07",
-            text: "Every night, a full room, anywhere in the world.",
+            text: "The Point of View show in an arena setting.",
           },
-        },
-        {
-          kind: "stat",
-          num: "1,000",
-          unit: "+",
-          caption:
-            "Shows across 126 countries, produced with PHNTM since 2015.",
-        },
-        {
-          kind: "ctaBand",
-          heading: "On the road across the Americas. Get tickets.",
-          primary: { label: "Get tickets", href: "https://martingarrix.com/tour/" },
-          secondary: { label: "martingarrix.com", href: "https://martingarrix.com/tour/" },
         },
       ],
     },
@@ -2788,34 +2833,109 @@ const _projectsRaw: Project[] = [
     name: "TenderFest",
     client: "TenderFest",
     scale: "platforms",
-    venue: "Coming Soon",
+    venue: "Los Angeles · Chicago",
     year: "2026",
     yearLabel: "’26",
-    scope: "Coming Soon",
-    heroImage: "/photos/tenderfest.png",
-    heroImageAlt: "TenderFest, festival entrance",
-    outcome: "Crowning America's Greatest Tender.",
+    scope: "Food festival",
+    heroImage: "/photos/tenderfest/inflatable-chicken.jpg",
+    heroImageAlt: "A giant inflatable TenderFest chicken above the entry line at Navy Pier, Chicago",
+    outcome: "Festival design and production for TenderFest's 2026 events in Los Angeles and Chicago.",
     caseStudy: {
-      lede: "Crowning America's Greatest Tender.",
-      eyebrowRight: "Coming Soon",
+      title: "TenderFest",
+      lede: "A chicken tender festival with chef competitions, sauce tastings, and local restaurants in Los Angeles and Chicago.",
+      eyebrowRight: "Los Angeles and Chicago",
       meta: [
-        { key: "Scale", value: "Platforms" },
-        { key: "Property", value: "TenderFest" },
-        { key: "Status", value: "Coming Soon" },
-        { key: "Follow", value: "@tenderfest" },
+        {
+          key: "Platform",
+          value: "TenderFest",
+        },
+        {
+          key: "Location",
+          value: "The Wallis, Beverly Hills · Navy Pier, Chicago",
+        },
+        {
+          key: "Dates",
+          value: "September 19 and October 10, 2026",
+        },
+        {
+          key: "Services",
+          value: "Brand and website design · Site design · Festival production · Food and vendor operations · Programming and talent · Sponsor experiences · Content and reporting",
+        },
+        {
+          key: "Partners",
+          value: "Live Nation in Chicago · Heinz · Bilt · Cash App and Square · EJ Gallo",
+        },
       ],
       cta: {
         primary: { label: "Follow @tenderfest", href: "https://www.instagram.com/tenderfest/" },
       },
       heroAspectRatio: "3 / 2",
-      heroImage: "/photos/tenderfest.png",
-      heroImageAlt: "TenderFest, festival entrance",
+      heroImage: "/photos/tenderfest/inflatable-chicken.jpg",
+      heroImageAlt: "A giant inflatable TenderFest chicken above the entry line at Navy Pier, Chicago",
       sections: [
         {
+          kind: "block",
+          label: "",
+          prose: [
+            {
+              size: "big",
+              runs: [
+                "TenderFest brings chefs, restaurants, and chicken tender fans together for a day of food and competition. In 2026, we produced its events at The Wallis in Beverly Hills and Navy Pier in Chicago, working with the TenderFest team on the brand, site design, programming, and operations.",
+              ],
+            },
+          ],
+        },
+        {
+          kind: "bleed",
+          src: "/photos/tenderfest/navy-pier-aerial.jpg",
+          alt: "TenderFest tents and crowds on Navy Pier beside Lake Michigan",
+        },
+        {
+          kind: "block",
+          label: "",
+          prose: [
+            {
+              runs: [
+                "At the center of each event was the conTENDER Cup, with chefs competing for the judges' pick and guests voting for a separate crowd favorite. Around it were restaurant stalls, sauce tastings, music, and partner experiences. In Chicago, guests could visit the Sauce Vault or take home a Heinz bottle dipped in wax.",
+              ],
+            },
+          ],
+        },
+        {
+          kind: "trio",
+          items: [
+            { src: "/photos/tenderfest/la-chickens.jpg", alt: "TenderFest chickens and roller-skating performers on the red carpet in Beverly Hills" },
+            { src: "/photos/tenderfest/la-stilt-walker.jpg", alt: "A stilt walker and chicken mascot beside a Heinz TenderFest sculpture at The Wallis" },
+            { src: "/photos/tenderfest/la-vip.jpg", alt: "Two VIP guests tasting tenders in front of the Chimmelier stall in Los Angeles" },
+          ],
+        },
+        {
+          kind: "duo",
+          variant: "h",
+          left: { src: "/photos/tenderfest/heinz-box.jpg", alt: "A TenderFest tasting box with four Heinz sauces" },
+          right: { src: "/photos/tenderfest/chicago-performers.jpg", alt: "Two TenderFest performers posing on a flower-lined wall in Chicago" },
+        },
+        {
+          kind: "block",
+          label: "",
+          prose: [
+            {
+              runs: [
+                "We managed the production behind each stop, from vendor coordination and site plans to hosts, judges, crews, and sponsor installations. The brand and event format stayed consistent while the restaurants and lineup changed with the city. Chef Jaz of Jitlada won the Los Angeles Cup; Manny's Deli took the title in Chicago, where we worked with Live Nation.",
+              ],
+            },
+          ],
+        },
+        {
+          kind: "bleed",
+          src: "/photos/tenderfest/chicago-crowd.jpg",
+          alt: "Fans cheering at the barrier during the conTENDER Cup in Chicago",
+        },
+              {
           kind: "ctaBand",
-          heading: "Big announcement coming soon.",
-          sub: "Follow us on Instagram.",
-          primary: { label: "@tenderfest", href: "https://www.instagram.com/tenderfest/" },
+          heading: "Next stop: a full national tour.",
+          sub: "In 2026, TenderFest brought the conTENDER Cup to The Wallis in Beverly Hills and Navy Pier in Chicago, with chefs, restaurants, sauce tastings and partners including Heinz. In 2027, the conTENDER Cup hits the road, city by city.",
+          primary: { label: "Follow @tenderfest", href: "https://www.instagram.com/tenderfest/" },
         },
       ],
     },
@@ -2825,27 +2945,58 @@ const _projectsRaw: Project[] = [
     name: "CAMP",
     client: "PHNTM",
     scale: "platforms",
-    venue: "Las Vegas → Global",
+    venue: "Illuminarium · Las Vegas",
     year: "2024",
     yearLabel: "’24",
-    scope: "Returning · 2027",
+    scope: "Dining experience · Alchemist",
     heroImage: "/photos/camp.jpg",
     heroImageAlt:
       "CAMP, violinist in a projection-mapped waveform environment",
     outcome:
-      "A dining experience in partnership with the world's best chefs. We're bringing it back, bigger, in 2027.",
+      "A dining experience with Alchemist, with changing projections, live performance and an interactive floor.",
     caseStudy: {
-      lede: "A dining experience in partnership with the world's best chefs. We're bringing it back, bigger, in 2027.",
-      eyebrowRight: "Returning · 2027",
+      title: "CAMP",
+      lede: "A three-night dining experience with Alchemist, in a room that changed around each course.",
+      eyebrowRight: "Illuminarium · Las Vegas",
       meta: [
-        { key: "Property", value: "CAMP" },
-        { key: "Scale", value: "Platforms" },
-        { key: "Debut", value: "Las Vegas" },
-        { key: "Returns", value: "2027" },
+        {
+          key: "Platform",
+          value: "CAMP",
+        },
+        {
+          key: "Chef partner",
+          value: "Alchemist, Copenhagen",
+        },
+        {
+          key: "Location",
+          value: "Illuminarium, Las Vegas",
+        },
+        {
+          key: "Date",
+          value: "February 8–10, 2024",
+        },
+        {
+          key: "Services",
+          value: "Experience design · Room and furniture design · Interactive content · Show direction · Kitchen and hospitality production",
+        },
+        {
+          key: "Collaborators",
+          value: "Alchemist · Illuminarium · DarkMatter · Allsets / HotStrike",
+        },
       ],
       when: [
-        { label: "Debut", value: "Super Bowl · Las Vegas" },
-        { label: "Returns", value: "2027 · Global" },
+        {
+          label: "Debut",
+          value: "Super Bowl · Las Vegas",
+        },
+        {
+          label: "Dates",
+          value: "February 8–10, 2024",
+        },
+        {
+          label: "Returns",
+          value: "2027",
+        },
       ],
       cta: {
         primary: { label: "See past editions", href: "https://www.instagram.com/its.just.camp/" },
@@ -2858,19 +3009,12 @@ const _projectsRaw: Project[] = [
       sections: [
         {
           kind: "block",
-          label: "What it is",
+          label: "",
           prose: [
             {
               size: "big",
               runs: [
-                "Every CAMP is a custom-built edition, designed end-to-end for the chef, the room, and the night.",
-              ],
-            },
-            {
-              runs: [
-                "Each one is made with ",
-                { type: "hl", text: "the world's best chefs" },
-                ", the menu composed to the room, each course timed to a change in light, sound, and space. The first edition debuted at the Las Vegas Super Bowl with The Alchemist; CAMP returns in 2027 across cities around the world.",
+                "CAMP's first edition brought Copenhagen's Alchemist to Las Vegas for three nights over Super Bowl weekend. PHNTM developed the guest experience and produced the event at Illuminarium, designing the room, custom tables and show around the restaurant's menu.",
               ],
             },
           ],
@@ -2903,17 +3047,16 @@ const _projectsRaw: Project[] = [
         },
         {
           kind: "block",
-          label: "The kitchen",
+          label: "",
           prose: [
             {
-              size: "big",
               runs: [
-                "Every edition is built in partnership with the world's best chefs.",
+                "Using Illuminarium's existing projection system, we adapted Alchemist's visuals and sound to the space and developed an interactive floor with DarkMatter. Underwater scenes and cherry blossoms surrounded the tables, while parts of the floor responded to guests and servers moving through the room.",
               ],
             },
             {
               runs: [
-                "The menu is composed to the room. Each course is timed to a change in light, sound, and space, so the food and the show move together.",
+                "We timed the changing scenes, live music and dance performances to the kitchen's service. We also coordinated kitchen production, hospitality and travel for the Alchemist team. The evening moved from cocktails in the lounge to dinner, ending with a glowing cocktail served in the dark.",
               ],
             },
           ],
@@ -2930,10 +3073,10 @@ const _projectsRaw: Project[] = [
             alt: "The dining room set within a deep violet starfield projection",
           },
         },
-        {
+              {
           kind: "ctaBand",
-          heading: "More soon. Stay tuned.",
-          sub: "Global relaunch in 2027. See previous editions on Instagram.",
+          heading: "CAMP relaunches in 2027.",
+          sub: "CAMP pairs a celebrated restaurant with a room built around its menu: projection, sound, live music, dance and an interactive floor, all timed to the kitchen's service. Its debut brought Alchemist to Las Vegas for Super Bowl weekend. Next year it comes back with a new room, a new menu, and dinner served as a show.",
           primary: { label: "Follow @its.just.camp", href: "https://www.instagram.com/its.just.camp/" },
         },
       ],
@@ -2952,15 +3095,32 @@ const _projectsRaw: Project[] = [
     scope: "Los Angeles · Permanent",
     heroImage: "/photos/riot-games-arena.webp",
     heroImageAlt: "Riot Games Arena, League of Legends broadcast stage",
-    outcome: "One arena, two esports, a two-hour switch between them.",
+    outcome: "Arena and studio design for League of Legends and Valorant in Los Angeles.",
     caseStudy: {
-      lede: "One arena, two esports, a two-hour switch between them.",
-      eyebrowRight: "Los Angeles · Permanent",
+      title: "Riot Games Arena",
+      lede: "An arena and broadcast studios designed to host League of Legends and Valorant.",
+      eyebrowRight: "Los Angeles",
       meta: [
-        { key: "Client", value: "Riot Games" },
-        { key: "Scale", value: "Venues" },
-        { key: "Location", value: "Los Angeles" },
-        { key: "Switch", value: "~2 hours" },
+        {
+          key: "Client",
+          value: "Riot Games",
+        },
+        {
+          key: "Location",
+          value: "Los Angeles",
+        },
+        {
+          key: "Date",
+          value: "September 2022–June 2023",
+        },
+        {
+          key: "Services",
+          value: "Arena and studio design · Lighting design and programming · LED integration · Fabrication management · Installation and technical handover",
+        },
+        {
+          key: "Collaborators",
+          value: "Riot Games creative and production teams",
+        },
       ],
       heroImage: "/photos/riot-games-arena/hero.jpg",
       heroImageAlt:
@@ -2968,18 +3128,12 @@ const _projectsRaw: Project[] = [
       sections: [
         {
           kind: "block",
-          label: "01 · Two games, one room",
+          label: "",
           prose: [
             {
               size: "big",
               runs: [
-                "Riot needed its Los Angeles arena to host two different esports leagues out of the same room: League of Legends and Valorant's VCT Americas.",
-              ],
-            },
-            {
-              runs: [
-                "The two games run on different layouts, broadcast setups, and technical demands, down to capturing the in-game footsteps Valorant broadcasts depend on. ",
-                { type: "hl", text: "The arena had to be both, and change between them fast." },
+                "Riot Games needed its Los Angeles arena to host both the League of Legends Championship Series and Valorant’s VCT Americas. Each league needed its own stage layout, lighting and on-screen identity. PHNTM redesigned the arena and its supporting studios so the space could accommodate both.",
               ],
             },
           ],
@@ -3001,19 +3155,11 @@ const _projectsRaw: Project[] = [
         },
         {
           kind: "block",
-          label: "02 · The build",
+          label: "",
           prose: [
             {
-              size: "big",
               runs: [
-                "PHNTM handled the integration end to end: feasibility and 3D visualization up front, then custom fabrication, hardware integration, and system commissioning.",
-              ],
-            },
-            {
-              runs: [
-                "The build is an 18-foot stage and ",
-                { type: "hl", text: "more than 1,000 LED screens" },
-                ", designed as one modular system that reconfigures between the two games instead of two separate setups.",
+                "Working with Riot’s creative team, we developed the designs and technical drawings, then managed fabrication and installation of the stage, lighting and LED systems. Player desks could change position, and separate lighting and video setups gave each league a distinct look. The work also covered the analyst studio and designs for the features room.",
               ],
             },
           ],
@@ -3043,18 +3189,11 @@ const _projectsRaw: Project[] = [
         },
         {
           kind: "block",
-          label: "03 · The switch",
+          label: "",
           prose: [
             {
-              size: "big",
               runs: [
-                "PHNTM trained a crew of 12 to 16 to flip the entire venue in about two hours.",
-              ],
-            },
-            {
-              runs: [
-                "The system is engineered to bring that down to one. The result is one room that runs two major leagues, switches between them in roughly two hours, and ",
-                { type: "hl", text: "carries multiple language broadcasts at the same time." },
+                "The LCS opened its 2023 season in the new arena on January 26. We supplied drawings, programming files and operating documentation for Riot’s crew, then continued with VCT programming and additional installations through June.",
               ],
             },
           ],
@@ -3068,12 +3207,6 @@ const _projectsRaw: Project[] = [
             index: "07",
             text: "The same room, hours later, running Valorant for a different crowd.",
           },
-        },
-        {
-          kind: "stat",
-          num: "100M",
-          unit: "+",
-          caption: "Views per year, across two leagues run from one room.",
         },
       ],
     },
@@ -3141,11 +3274,53 @@ export const partners = [
 
 export const openRoles = [
   {
-    title: "Technical Director",
+    title: "Head of Hospitality",
     location: "Remote / US",
     type: "Contract",
     mailto:
-      "mailto:careers@phntm.com?subject=PHNTM%20Application%3A%20Technical%20Director",
+      "mailto:careers@phntm.com?subject=PHNTM%20Application%3A%20Head%20of%20Hospitality",
+  },
+  {
+    title: "AI Tools Director",
+    location: "Remote / US",
+    type: "Contract",
+    mailto:
+      "mailto:careers@phntm.com?subject=PHNTM%20Application%3A%20AI%20Tools%20Director",
+  },
+  {
+    title: "Business Affairs Coordinator",
+    location: "Remote / US",
+    type: "Contract",
+    mailto:
+      "mailto:careers@phntm.com?subject=PHNTM%20Application%3A%20Business%20Affairs%20Coordinator",
+  },
+  {
+    title: "Marketing Director",
+    location: "Remote / US",
+    type: "Contract",
+    mailto:
+      "mailto:careers@phntm.com?subject=PHNTM%20Application%3A%20Marketing%20Director",
+  },
+  {
+    title: "HR Director",
+    location: "Remote / US",
+    type: "Contract",
+    mailto:
+      "mailto:careers@phntm.com?subject=PHNTM%20Application%3A%20HR%20Director",
+  },
+  {
+    title: "Executive Producers",
+    location: "Remote / US",
+    type: "Contract",
+    mailto:
+      "mailto:careers@phntm.com?subject=PHNTM%20Application%3A%20Executive%20Producers",
+  },
+  {
+    title: "Client Services Leads",
+    location: "Remote / US",
+    type: "Contract",
+    mailto:
+      "mailto:careers@phntm.com?subject=PHNTM%20Application%3A%20Client%20Services%20Leads",
   },
   {
     title: "Interactive Director",
@@ -3153,33 +3328,6 @@ export const openRoles = [
     type: "Contract",
     mailto:
       "mailto:careers@phntm.com?subject=PHNTM%20Application%3A%20Interactive%20Director",
-  },
-  {
-    title: "AI Director",
-    location: "Remote / US",
-    type: "Contract",
-    mailto: "mailto:careers@phntm.com?subject=PHNTM%20Application%3A%20AI%20Director",
-  },
-  {
-    title: "Experiential Producers",
-    location: "Remote / US",
-    type: "Contract",
-    mailto:
-      "mailto:careers@phntm.com?subject=PHNTM%20Application%3A%20Experiential%20Producers",
-  },
-  {
-    title: "Vectorworks Draftsmen",
-    location: "Remote / US",
-    type: "Contract",
-    mailto:
-      "mailto:careers@phntm.com?subject=PHNTM%20Application%3A%20Vectorworks%20Draftsmen",
-  },
-  {
-    title: "2D Design Director",
-    location: "Remote / US",
-    type: "Contract",
-    mailto:
-      "mailto:careers@phntm.com?subject=PHNTM%20Application%3A%202D%20Design%20Director",
   },
 ];
 

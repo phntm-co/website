@@ -6,24 +6,16 @@ import { Footer } from "@/components/Footer";
 
 export const metadata: Metadata = {
   title: "Contact",
-  description: "Tell us what you're working on. hello@phntm.com",
+  description: "Tell us what you're working on: the idea, the location, and the timing. Email hello@phntm.com.",
   alternates: { canonical: "/contact" },
   openGraph: {
     title: "Contact · PHNTM",
-    description: "Tell us what you're working on. hello@phntm.com",
+    description: "Tell us what you're working on: the idea, the location, and the timing. Email hello@phntm.com.",
     url: "/contact",
     type: "website",
   },
 };
 
-const ICONS = [
-  "icon-ppp-white.png",
-  "icon-arrows-white.png",
-  "icon-globe-white.png",
-  "icon-cluster-white.png",
-  "icon-star-white.png",
-  "icon-portal-white.png",
-];
 
 export default function ContactPage() {
   return (
@@ -31,6 +23,8 @@ export default function ContactPage() {
       <Header variant="dark" />
       <MobileNav variant="dark" />
       <main className="contact band band-dark">
+        {/* The quiet PHNTM pattern drifting slowly, as on the PHNTM HQ app selector. */}
+        <div className="contact__pattern" aria-hidden="true" />
         <div className="contact__in">
           <div className="contact__col">
             <div className="eyebrow" data-reveal>
@@ -70,22 +64,9 @@ export default function ContactPage() {
               </a>
             </nav>
           </div>
-          <div
-            className="contact-icons"
-            data-reveal
-            data-reveal-d="1"
-            aria-hidden="true"
-          >
-            {ICONS.map((icon) => (
-              <span key={icon}>
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={`/brand/${icon}`} alt="" />
-              </span>
-            ))}
-          </div>
         </div>
       </main>
-      <Footer variant="dark" />
+      <Footer />
     </div>
   );
 }

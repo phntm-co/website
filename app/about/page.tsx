@@ -9,12 +9,12 @@ import { openRoles, partners } from "@/data/projects";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "An experience company. We make spectacle, aimed at a feeling.",
+    "PHNTM is an experience company working with brands, artists, and partners on live shows, festivals, campaigns, and venues.",
   alternates: { canonical: "/about" },
   openGraph: {
     title: "About · PHNTM",
     description:
-      "An experience company. We make spectacle, aimed at a feeling.",
+      "PHNTM is an experience company working with brands, artists, and partners on live shows, festivals, campaigns, and venues.",
     url: "/about",
     type: "website",
   },
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
 
 export default function AboutPage() {
   return (
-    <>
+    <div className="page-root">
       <Header />
       <MobileNav />
       <main>
@@ -49,16 +49,18 @@ export default function AboutPage() {
               SD / NY / LV
             </span>
           </div>
-          <h1 data-reveal>
-            <span className="nowrap">We make spectacle,</span>
-            <br />
-            aimed at a feeling.
-          </h1>
-          <p className="lede" data-reveal data-reveal-d="1">
-            PHNTM is an experience company. We design, build, and run the biggest
-            live moments in entertainment: the creative, the technology, and the
-            production that make them work.
-          </p>
+          <h1 data-reveal>We make experiences happen.</h1>
+          <div className="about-intro" data-reveal data-reveal-d="1">
+            <p className="lede">
+              PHNTM is an experience company working with brands, artists, and
+              partners on live shows, festivals, campaigns, and venues.
+            </p>
+            <p className="lede">
+              We bring creative, design, content, technology, and production into
+              the same conversation. That means the people shaping an idea work
+              closely with the people responsible for making it happen.
+            </p>
+          </div>
         </section>
 
         <section className="band band-dark portal-stage">
@@ -66,7 +68,7 @@ export default function AboutPage() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               className="portal"
-              src="/brand/portal-centered.svg"
+              src="/brand/portal-t.svg"
               alt=""
             />
             <div className="portal-stage__scrim"></div>
@@ -79,17 +81,28 @@ export default function AboutPage() {
 
         <section className="wrap section">
           <div className="seclabel" data-reveal>
-            <span>What we do</span>
-            <span className="r">From Idea to Live</span>
+            <span>How we work</span>
+            <span className="r">From idea to delivery</span>
           </div>
-          <WhatWeDo />
+          <div className="about-how" data-reveal>
+            <p>
+              Our background is in live shows. We think about what an audience
+              sees and hears, how the experience unfolds, and what it takes to run
+              it well.
+            </p>
+            <p>
+              We can develop a project from the start or join an existing team for
+              a defined part of the work. We agree on the scope, bring the right
+              people together, and follow through on delivery.
+            </p>
+          </div>
         </section>
 
         <section className="band band-dark">
           <div className="wrap section">
             <div className="seclabel" data-reveal>
-              <span>Who we do it with</span>
-              <span className="r">Trusted Partners</span>
+              <span>Partners</span>
+              <span className="r">Some of the people we work with</span>
             </div>
             <div className="pgrid" data-reveal>
               {partners.map((name) => (
@@ -101,76 +114,10 @@ export default function AboutPage() {
 
         <section className="wrap section">
           <div className="seclabel" data-reveal>
-            <span>Where we do it</span>
-            <span className="r">Three scales</span>
+            <span>What we do</span>
+            <span className="r">From idea to opening day</span>
           </div>
-          <div className="scalelist">
-            <div className="scalerow scalerow--link" data-reveal>
-              <span className="n">01</span>
-              <span className="nm">
-                <Link
-                  className="scalerow__link"
-                  href="/moments"
-                  aria-label="See Moments work"
-                >
-                  Moments
-                </Link>
-              </span>
-              <span className="ds">
-                One night that has to land: a launch, a show, a reveal. We design,
-                build, and run it end to end, with no second take.
-              </span>
-              <span className="ex">
-                <Link href="/moments/coca-cola-y3000-sphere">Coca-Cola Y3000</Link>
-                <br />
-                <Link href="/moments/cartier-met-gala">Cartier · Met Gala</Link>
-                <br />
-                <Link href="/moments/donda-2">Donda 2</Link>
-              </span>
-            </div>
-            <div className="scalerow scalerow--link" data-reveal>
-              <span className="n">02</span>
-              <span className="nm">
-                <Link
-                  className="scalerow__link"
-                  href="/platforms"
-                  aria-label="See Platforms work"
-                >
-                  Platforms
-                </Link>
-              </span>
-              <span className="ds">
-                A moment worth repeating, turned into a property you own and we
-                operate to last.
-              </span>
-              <span className="ex">
-                <Link href="/platforms/mode-festival">MODE</Link>
-                <br />
-                <Link href="/platforms/tenderfest">TenderFest</Link>
-                <br />
-                <Link href="/platforms/camp">CAMP</Link>
-              </span>
-            </div>
-            <div className="scalerow scalerow--link" data-reveal>
-              <span className="n">03</span>
-              <span className="nm">
-                <Link
-                  className="scalerow__link"
-                  href="/venues"
-                  aria-label="See Venues work"
-                >
-                  Venues
-                </Link>
-              </span>
-              <span className="ds">
-                When the experience is the building, we run the technology behind
-                it, so every night delivers for years.
-              </span>
-              <span className="ex">
-                <Link href="/venues/riot-games-arena">Riot Games Arena</Link>
-              </span>
-            </div>
-          </div>
+          <WhatWeDo />
         </section>
 
         <section className="band band-dark why">
@@ -226,15 +173,11 @@ export default function AboutPage() {
               ></span>
               <span>Our Point of View</span>
             </div>
-            <h2 data-reveal>Live is the last real thing.</h2>
+            <h2 data-reveal>Experiences give people something to share.</h2>
             <p className="sub" data-reveal data-reveal-d="1">
-              In a world becoming more generated, filtered, and fake by the day,
-              a live moment is the opposite: it happens once, and it can&rsquo;t
-              be paused, re-shot, deleted, or edited. One room, one second,
-              everyone in it feeling the same thing, and then it&rsquo;s gone.
-              No screen in the way. No second take. As the rest of the world
-              gets easier to counterfeit, the real thing only gets more
-              valuable.
+              A show, a space, or a story can bring people together. We care
+              about what they experience in the room and what reaches the people
+              watching elsewhere.
             </p>
           </div>
         </section>
@@ -245,8 +188,8 @@ export default function AboutPage() {
           style={{ paddingBottom: "clamp(36px,5vw,72px)", scrollMarginTop: "84px" }}
         >
           <div className="seclabel" data-reveal>
-            <span>Open roles</span>
-            <span className="r">We&apos;re hiring</span>
+            <span>Work with us</span>
+            <span className="r">Open roles</span>
           </div>
           <div className="roles">
             {openRoles.map((role) => (
@@ -259,25 +202,13 @@ export default function AboutPage() {
                 <span className="t">{role.title}</span>
                 <span className="loc">{role.location}</span>
                 <span className="type">{role.type}</span>
-                <span className="go">Apply →</span>
+                <span className="go">Apply by email →</span>
               </a>
             ))}
           </div>
         </section>
-
-        <section className="band band-dark cta-band">
-          <div className="pat"></div>
-          <div className="cta-band__in">
-            <h2 data-reveal>Tell us what you&apos;re working on.</h2>
-            <div data-reveal data-reveal-d="1">
-              <span className="mail" data-copy-email="hello@phntm.com">
-                hello@phntm.com
-              </span>
-            </div>
-          </div>
-        </section>
       </main>
       <Footer />
-    </>
+    </div>
   );
 }

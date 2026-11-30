@@ -5,7 +5,7 @@ import { Footer } from "@/components/Footer";
 
 export default function NotFound() {
   return (
-    <>
+    <div className="page-root">
       <Header />
       <MobileNav />
       <main>
@@ -47,6 +47,6 @@ export default function NotFound() {
         </section>
       </main>
       <Footer />
-    </>
+    </div>
   );
 }

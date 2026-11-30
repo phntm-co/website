@@ -1,10 +1,12 @@
 import "./globals.css";
+import "./eggs.css";
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import { Suspense } from "react";
 import { SiteEffects } from "@/components/SiteEffects";
 import { Preloader } from "@/components/Preloader";
 import { PageTransition } from "@/components/PageTransition";
+import { EasterEggs } from "@/components/eggs/EasterEggs";
 import { JsonLd } from "@/components/JsonLd";
 import { Analytics } from "@vercel/analytics/next";
 import { GoogleAnalytics } from "@/components/GoogleAnalytics";
@@ -12,7 +14,7 @@ import { GA_MEASUREMENT_ID, isGaEnabled } from "@/lib/analytics";
 import { SITE_URL } from "@/lib/paths";
 
 const SITE_DESCRIPTION =
-  "PHNTM designs, builds, and runs the biggest live moments in entertainment.";
+  "PHNTM creates live shows, brand experiences, festivals, and the spaces that host them, working with brands and artists from the first idea through delivery.";
 
 export const metadata: Metadata = {
   title: {
@@ -70,7 +72,7 @@ const websiteJsonLd = {
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
-    <html lang="en" className="reveal-ready" suppressHydrationWarning>
+    <html lang="en" className="reveal-ready" data-scroll-behavior="smooth" suppressHydrationWarning>
       <body suppressHydrationWarning>
         <JsonLd data={[organizationJsonLd, websiteJsonLd]} />
         {isGaEnabled() ? (
@@ -86,6 +88,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         <Suspense fallback={null}>
           <PageTransition />
         </Suspense>
+        <EasterEggs />
         <Analytics />
       </body>
     </html>

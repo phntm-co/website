@@ -7,11 +7,11 @@ import { projects } from "@/data/projects";
 
 export const metadata: Metadata = {
   title: "Work",
-  description: "Selected work across Moments, Platforms, and Venues.",
+  description: "Live shows, brand experiences, recurring events, and venues, and what PHNTM contributed to each.",
   alternates: { canonical: "/work" },
   openGraph: {
     title: "Work · PHNTM",
-    description: "Selected work across Moments, Platforms, and Venues.",
+    description: "Live shows, brand experiences, recurring events, and venues, and what PHNTM contributed to each.",
     url: "/work",
     type: "website",
   },
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
 
 export default function WorkPage() {
   return (
-    <>
+    <div className="page-root">
       <Header />
       <MobileNav />
       <main>
@@ -30,7 +30,7 @@ export default function WorkPage() {
             <span>2018 to 2026</span>
           </div>
           <h1 data-reveal style={{ marginTop: "clamp(22px,3vw,34px)" }}>
-            The work.
+            Our work.
           </h1>
           <p
             className="lede"
@@ -38,7 +38,8 @@ export default function WorkPage() {
             data-reveal-d="1"
             style={{ maxWidth: "none" }}
           >
-            Moments, platforms, and venues, designed, built, and run end to end.
+            Live shows, brand experiences, recurring events, and venues. Explore
+            the projects and what we contributed to each one.
           </p>
         </section>
 
@@ -50,6 +51,6 @@ export default function WorkPage() {
         </section>
       </main>
       <Footer />
-    </>
+    </div>
   );
 }
