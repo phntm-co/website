@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Header } from "@/components/Header";
 import { MobileNav } from "@/components/MobileNav";
 import { Footer } from "@/components/Footer";
+import { WhatWeDo } from "@/components/WhatWeDo";
 import { openRoles, partners } from "@/data/projects";
 
 export const metadata: Metadata = {
@@ -111,12 +112,20 @@ export default function AboutPage() {
           </div>
         </section>
 
-        <section className="band why why--light">
+        <section className="wrap section">
+          <div className="seclabel" data-reveal>
+            <span>What we do</span>
+            <span className="r">From idea to opening day</span>
+          </div>
+          <WhatWeDo />
+        </section>
+
+        <section className="band band-dark why">
           <svg
             className="burst"
             viewBox="492 68 556 346"
             fill="none"
-            stroke="currentColor"
+            stroke="#f4f1ea"
             strokeWidth="2.2"
             strokeLinecap="round"
             aria-hidden="true"
@@ -160,7 +169,7 @@ export default function AboutPage() {
               <span>Why we do it</span>
               <span
                 className="rule"
-                style={{ background: "var(--hair)" }}
+                style={{ background: "var(--night-hair)" }}
               ></span>
               <span>Our Point of View</span>
             </div>
