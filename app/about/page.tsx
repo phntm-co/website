@@ -264,18 +264,6 @@ export default function AboutPage() {
             ))}
           </div>
         </section>
-
-        <section className="band band-dark cta-band">
-          <div className="pat"></div>
-          <div className="cta-band__in">
-            <h2 data-reveal>Tell us what you&apos;re working on.</h2>
-            <div data-reveal data-reveal-d="1">
-              <span className="mail" data-copy-email="hello@phntm.com">
-                hello@phntm.com
-              </span>
-            </div>
-          </div>
-        </section>
       </main>
       <Footer />
     </>
