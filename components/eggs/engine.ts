@@ -647,7 +647,7 @@ function installMirror(E) {
       else ctx.drawImage(video, c[0], c[1], c[2], c[3]);
       ctx.restore();
     }
-    /* brand Color Mode palette, used for motion trails and particle sparks */
+    /* brand Color Mode palette, used for the motion trails */
     var PAL = [[242, 165, 142], [240, 208, 138], [169, 199, 154], [147, 209, 200], [169, 184, 240], [212, 168, 222]];
     function pal(u) { u = ((u % 6) + 6) % 6; var k = Math.floor(u), f = u - k, a = PAL[k], b = PAL[(k + 1) % 6]; return [a[0] + (b[0] - a[0]) * f, a[1] + (b[1] - a[1]) * f, a[2] + (b[2] - a[2]) * f]; }
     /* auto levels: stretch the 2nd–98th percentile of luminance to full range, smoothed across frames */
@@ -665,8 +665,7 @@ function installMirror(E) {
     var gcv = document.createElement("canvas"), gg = gcv.getContext("2d");
     var tcv = document.createElement("canvas"), tg = tcv.getContext("2d");
     var mcv = document.createElement("canvas"), mg = mcv.getContext("2d", { willReadFrequently: true }), prevM = null;
-    /* particle sparks */
-    var sparks = [], lastT = performance.now();
+    var lastT = performance.now();
     function frame() {
       var W = cv.width, H = cv.height; if (!W) { raf = requestAnimationFrame(frame); return; }
       var nowT = performance.now(), t = (nowT - T0) / 1000, dt = Math.min(0.05, (nowT - lastT) / 1000); lastT = nowT;
@@ -700,10 +699,10 @@ function installMirror(E) {
         var img = sg.getImageData(0, 0, sw, sh), d = img.data, n = sw * sh, lum = new Float32Array(n);
         for (i = 0, j = 0; i < n; i++, j += 4) lum[i] = d[j] * 0.299 + d[j + 1] * 0.587 + d[j + 2] * 0.114;
         if (mode === 0) {
-          /* infrared: auto-levelled so the false-colour table uses its full range */
+          /* infrared: halfway between the original mapping and an auto-levelled one */
           levels(lum, n);
           for (i = 0, j = 0; i < n; i++, j += 4) {
-            var v = Math.pow(lev(lum[i]), 0.8) * 255, k = (v | 0) * 3; d[j] = IR[k]; d[j + 1] = IR[k + 1]; d[j + 2] = IR[k + 2];
+            var v0 = Math.min(255, Math.max(0, (lum[i] - 20) * 1.25)), v = (v0 + Math.pow(lev(lum[i]), 0.8) * 255) / 2, k = (v | 0) * 3; d[j] = IR[k]; d[j + 1] = IR[k + 1]; d[j + 2] = IR[k + 2];
           }
           sg.putImageData(img, 0, 0);
           g.imageSmoothingEnabled = true; g.imageSmoothingQuality = "high"; g.drawImage(src, 0, 0, W, H);
@@ -715,31 +714,15 @@ function installMirror(E) {
           sg.putImageData(img, 0, 0);
           g.imageSmoothingEnabled = true; g.imageSmoothingQuality = "high"; g.drawImage(src, 0, 0, W, H);
         } else {
-          /* particles: auto-levelled dot field; movement throws off sparks in the brand palette */
-          levels(lum, n);
+          /* particles (original) */
           g.fillStyle = "#0b0a09"; g.fillRect(0, 0, W, H);
           var cs = W / sw;
           for (var y = 0; y < sh; y++) for (var x = 0; x < sw; x++) {
-            var q = y * sw + x, b = Math.pow(lev(lum[q]), 0.7), mv = prev ? Math.min(1, Math.abs(lum[q] - prev[q]) / 36) : 0;
-            if (b < 0.06 && mv < 0.1) continue;
-            var cx = (x + 0.5) * cs, cy = (y + 0.5) * cs;
-            if (mv > 0.25) {
-              var pc = pal(t * 0.4 + x / sw * 2);
-              g.fillStyle = "rgba(" + (pc[0] | 0) + "," + (pc[1] | 0) + "," + (pc[2] | 0) + "," + (0.55 + mv * 0.45) + ")";
-              if (!RM && sparks.length < 1800 && Math.random() < mv * 0.22) sparks.push({ x: cx, y: cy, vx: (Math.random() - 0.5) * 160 * mv, vy: -30 - Math.random() * 140 * mv, life: 1, dec: 0.6 + Math.random() * 0.7, c: pc });
-            } else g.fillStyle = "rgba(244,241,234," + (0.35 + b * 0.65) + ")";
-            g.beginPath(); g.arc(cx, cy, Math.max(0.8, b * cs * 0.56 + mv * cs * 0.2), 0, 6.283); g.fill();
-          }
-          if (sparks.length) {
-            g.globalCompositeOperation = "lighter";
-            sparks = sparks.filter(function (s) {
-              s.life -= s.dec * dt; if (s.life <= 0) return false;
-              s.x += s.vx * dt; s.y += s.vy * dt; s.vx *= 0.985; s.vy -= 25 * dt;
-              g.fillStyle = "rgba(" + (s.c[0] | 0) + "," + (s.c[1] | 0) + "," + (s.c[2] | 0) + "," + s.life + ")";
-              g.beginPath(); g.arc(s.x, s.y, 1 + s.life * cs * 0.35, 0, 6.283); g.fill();
-              return true;
-            });
-            g.globalCompositeOperation = "source-over";
+            var q = y * sw + x, b = lum[q] / 255, mv = prev ? Math.min(1, Math.abs(lum[q] - prev[q]) / 40) : 0;
+            if (b < 0.08 && mv < 0.1) continue;
+            var jit = RM ? 0 : mv * cs * 2.2;
+            g.fillStyle = mv > 0.25 ? "rgba(255,160,110," + (0.5 + mv * 0.5) + ")" : "rgba(244,241,234," + (0.25 + b * 0.75) + ")";
+            g.beginPath(); g.arc((x + 0.5) * cs + (Math.random() - 0.5) * jit, (y + 0.5) * cs + (Math.random() - 0.5) * jit, Math.max(0.6, b * cs * 0.48), 0, 6.283); g.fill();
           }
           prev = lum; first = false;
         }
