@@ -470,9 +470,9 @@ html.reveal-done [data-reveal] { opacity: 1 !important; transform: none !importa
 .home-hero h1 { font-size: clamp(20px, 4.4vw, 45px); font-weight: 600; letter-spacing: -0.03em; white-space: nowrap; }
 .home-hero__meta { font-family: var(--font-mono); font-size: var(--fs-label); letter-spacing: 0.14em; text-transform: uppercase; color: var(--gray); text-align: right; line-height: 1.9; white-space: nowrap; }
 .home-hero__lede { max-width: 52ch; }
-.home-hero__intro { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px 40px; flex-wrap: wrap; margin: calc(clamp(28px,3.6vw,46px) * -0.4) 0 clamp(28px,3.6vw,46px); }
+.home-hero__intro { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px 40px; flex-wrap: wrap; margin-top: clamp(24px,3vw,40px); }
 .home-hero__links { display: flex; gap: 12px 28px; flex-wrap: wrap; }
-.home-intro { max-width: 52ch; margin: 0 0 clamp(20px,2.6vw,32px); }
+.home-intro { max-width: none; text-wrap: balance; margin: 0 0 clamp(20px,2.6vw,32px); }
 
 .reel { position: relative; aspect-ratio: 16/9; }
 .reel .play { position: absolute; left: 50%; top: 50%; transform: translate(-50%,-50%); z-index: 3; display: inline-flex; align-items: center; gap: 12px; font-family: var(--font-mono); font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: #fff; background: rgba(255,255,255,0.08); backdrop-filter: blur(12px); border: 1px solid rgba(255,255,255,0.55); padding: 16px 28px; border-radius: var(--r-pill); cursor: pointer; transition: background var(--dur) var(--ease), border-color var(--dur) var(--ease); }
