@@ -301,3 +301,10 @@ html.egl-open{overflow:hidden}
   .egl{animation:none}
 }
 .fo .wrap > .fo2-tog:first-child { margin-top:0; }
+/* Edge tooltips open inward so they aren't clipped by the footer's edges */
+.fo2-strip__ico .eg-ico:first-child::after, .fo2__icons .eg-ico:first-child::after { left:0; translate:0 4px; }
+.fo2-strip__ico .eg-ico:first-child:hover::after, .fo2-strip__ico .eg-ico:first-child:focus-visible::after,
+.fo2__icons .eg-ico:first-child:hover::after, .fo2__icons .eg-ico:first-child:focus-visible::after { translate:0 0; }
+.fo2-strip .fo-portal::after, .fo2__icons .eg-ico:last-child::after { left:auto; right:0; translate:0 4px; }
+.fo2-strip .fo-portal:hover::after, .fo2-strip .fo-portal:focus-visible::after,
+.fo2__icons .eg-ico:last-child:hover::after, .fo2__icons .eg-ico:last-child:focus-visible::after { translate:0 0; }
